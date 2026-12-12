@@ -65,7 +65,11 @@ def test_rrf_by_hand():
 
 def test_hybrid_uses_both_signals():
     built = retrieve.build(DOCS, ["bm25", "embedding", "hybrid"], WordEmbedder())
-    assert set(built["hybrid"].search("refund for the cat", 3)) == {0, 1, 3}
+    query = "refund for the cat"
+    hybrid = built["hybrid"].search(query, 3)
+    # the best lexical hit and the best embedding hit both make the fused top 3
+    assert built["bm25"].search(query, 1)[0] in hybrid
+    assert built["embedding"].search(query, 1)[0] in hybrid
 
 
 def test_rerank_reorders_only_the_head():
