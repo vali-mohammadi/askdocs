@@ -1,8 +1,40 @@
 # askdocs
 
+[![CI](https://github.com/vali-mohammadi/askdocs/actions/workflows/ci.yml/badge.svg)](https://github.com/vali-mohammadi/askdocs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A support assistant that answers from your documents, shows where the answer came from, and admits it when the answer is not there. You point it at a folder of text files and ask a question. You get a short answer with the file and the passage it came from, or "the documents do not answer this".
 
 The hard part of such an assistant is the second case. A model that always answers looks good in a demo and makes things up in production. This repo measures both sides on public data: how often the answer is right, and how often the system answers when it should have refused.
+
+```text
+Q: Can I return a lamp after 40 days?
+A: After 30 days we do not accept returns
+   Source: 04-returns.md
+
+Q: How much does the Lumen lamp cost?
+A: The documents do not answer this.
+```
+
+That is part of what `askdocs demo` prints, over a made-up handbook.
+
+## Quick start
+
+```bash
+git clone https://github.com/vali-mohammadi/askdocs && cd askdocs
+uv sync
+uv run askdocs demo             # five questions over a made-up handbook, no key needed
+uv run askdocs fetch            # SQuAD 2.0 dev set, 4 MB
+uv run askdocs eval             # rebuilds the answer table from the cached replies
+```
+
+`uv sync --extra embed` adds sentence-transformers and the two small local models, which `askdocs retrieval` and the non-BM25 retrievers need. To ask your own documents:
+
+```bash
+uv run askdocs ask --docs path/to/folder "How long is the warranty?"
+```
+
+That calls the model. It uses `ANTHROPIC_API_KEY` if set, and the Claude Code CLI if not. The service needs `uv sync --extra serve` and the webhook secret in `ASKDOCS_WEBHOOK_SECRET`. Tests run with `uv run pytest`.
 
 ## Results
 
@@ -41,9 +73,9 @@ The first three rows are on all 2,604 answerable test questions. The reranker is
 
 ## Where it goes wrong
 
-I read every wrong case of `haiku, hybrid+rerank`. The notes are in [docs/errors.md](docs/errors.md).
+Every wrong case of `haiku, hybrid+rerank` was read one by one. The notes are in [docs/errors.md](docs/errors.md).
 
-- 23 answers to questions marked unanswerable. In 7 the question changes one detail and the model missed it: a negation, a swapped name, a "Six Years War" that does not exist. In 5 the model cited a different paragraph than the one the question was written for, and in 4 of those that paragraph does answer the question. In the other 11 the question's own paragraph supports the answer as I read it, for example "What did the UK ban on Sundays due to the embargo?" answered with "flying, driving and boating". So about a third of the wrong answers are clear errors, and the rest are arguments with the labels.
+- 23 answers to questions marked unanswerable. In 7 the question changes one detail and the model missed it: a negation, a swapped name, a "Six Years War" that does not exist. In 5 the model cited a different paragraph than the one the question was written for, and in 4 of those that paragraph does answer the question. In the other 11 the question's own paragraph seems to support the answer, for example "What did the UK ban on Sundays due to the embargo?" answered with "flying, driving and boating". So about a third of the wrong answers are clear errors, and the rest are arguments with the labels.
 - 18 refusals of answerable questions. In 17 the right paragraph was among the five passages. The prompt tells the model to check every detail of the question, and it is too literal: it refused "How many people died in the outbreak of 1471?", where the passage gives a share of the population and not a count.
 - 3 answers that take the wrong fact from the right paragraph, and 3 that are right but several times longer than the human answer.
 
@@ -70,27 +102,9 @@ flowchart LR
 
 `askdocs serve` runs the same thing as an HTTP service, with a GitHub webhook that re-indexes only the files that changed when the documents repository gets a push: signature check, idempotent deliveries, a SQLite job queue with retries. [docs/webhooks.md](docs/webhooks.md) explains each step.
 
-## Run it
-
-```bash
-git clone https://github.com/vali-mohammadi/askdocs && cd askdocs
-uv sync
-uv run askdocs demo             # five questions over a made-up handbook, no key needed
-uv run askdocs fetch            # SQuAD 2.0 dev set, 4 MB
-uv run askdocs eval             # rebuilds the answer table from the cached replies
-```
-
-`uv sync --extra embed` adds sentence-transformers and the two small local models, which `askdocs retrieval` and the non-BM25 retrievers need. To ask your own documents:
-
-```bash
-uv run askdocs ask --docs path/to/folder "How long is the warranty?"
-```
-
-That calls the model. It uses `ANTHROPIC_API_KEY` if set, and the Claude Code CLI if not. The service needs `uv sync --extra serve` and the webhook secret in `ASKDOCS_WEBHOOK_SECRET`. Tests run with `uv run pytest`.
-
 ## Limits
 
-- The "unanswerable" labels are noisy for this use. A SQuAD question is unanswerable from its own paragraph, and I search 1,204 of them. Of the 23 wrong answers I read, 4 were answered correctly from another paragraph and 11 more look answerable to me. So the true wrong-answer rate is lower than 15%, and I cannot say by how much without relabelling.
+- The "unanswerable" labels are noisy for this use. A SQuAD question is unanswerable from its own paragraph, and I search 1,204 of them. Of the 23 wrong answers, 4 were answered correctly from another paragraph and 11 more look answerable. So the true wrong-answer rate is lower than 15%, and I cannot say by how much without relabelling.
 - Retrieval is easy on this data. The question writers were looking at the paragraph, so questions share words with it. That is why BM25 alone does so well. On real support questions I would expect the gap between the retrievers to be larger.
 - 300 questions give intervals of about 4 points each way. The differences between the retrievers, and between Haiku and Sonnet overall, are inside that.
 - One reader judged the error cases, and "source correct" only checks that the cited passage contains the answer string.
@@ -103,4 +117,4 @@ That calls the model. It uses `ANTHROPIC_API_KEY` if set, and the Claude Code CL
 
 Data: Rajpurkar, Jia and Liang, [SQuAD 2.0](https://rajpurkar.github.io/SQuAD-explorer/) (2018), CC BY-SA 4.0, built on Wikipedia text. BM25 is from Robertson and Zaragoza (2009), reciprocal rank fusion from Cormack, Clarke and Büttcher (2009). The embedding model is [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and the reranker is [ms-marco-MiniLM-L-6-v2](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2), both Apache 2.0.
 
-MIT licence.
+MIT licence for the code. The files under `results/` quote SQuAD text and stay under CC BY-SA 4.0.

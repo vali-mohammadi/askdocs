@@ -1,6 +1,6 @@
 # The wrong cases of the best setup
 
-Setup: `haiku, hybrid+rerank`, 5 passages, test split, 300 questions. I read 47 cases: the 23 answers to questions marked unanswerable, the 18 refusals of answerable questions, and the 6 answers with F1 below 0.5. Another 28 answers overlap the human answer without matching it exactly. I did not read all of those.
+Setup: `haiku, hybrid+rerank`, 5 passages, test split, 300 questions. 47 cases were read: the 23 answers to questions marked unanswerable, the 18 refusals of answerable questions, and the 6 answers with F1 below 0.5. Another 28 answers overlap the human answer without matching it exactly. Not all of those were read.
 
 The readings below are one person's judgement. The raw rows are in `results/test/per_question.csv`. Dashes inside quoted text are written as hyphens.
 
@@ -10,7 +10,7 @@ Three kinds:
 
 - Changed detail missed (7). The question was written by changing something in the paragraph, and the model answered as if nothing had changed. These are real errors.
 - Another paragraph answers it (5, one of them arguable). The question cannot be answered from the paragraph it was written for, but the corpus holds another paragraph that does answer it, and the model cited that one. The label is wrong for a search over the whole corpus.
-- Own paragraph supports it (11). The model cited the question's own paragraph, and as I read that paragraph it does support the answer. SQuAD 2.0 marks these unanswerable, usually because one word in the question differs from the text. A support assistant that answered them would not be making things up.
+- Own paragraph supports it (11). The model cited the question's own paragraph, and that paragraph does seem to support the answer. SQuAD 2.0 marks these unanswerable, usually because one word in the question differs from the text. A support assistant that answered them would not be making things up.
 
 | # | Question | Answer given | Cited | My reading |
 |---|---|---|---|---|
