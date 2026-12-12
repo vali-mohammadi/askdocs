@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"recover the latent heat of vaporisation\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1906,
+ "output_tokens": 129,
+ "cost_usd": 0.00025509999999999997,
+ "seconds": 9.60166597366333
+}

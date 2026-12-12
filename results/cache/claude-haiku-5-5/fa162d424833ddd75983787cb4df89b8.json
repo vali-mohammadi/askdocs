@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"542 people from 2000 to 2007\", \"passage\": 1}\n\nWait, that's not right for the question. The question asks about 2010 to 2017, and the passages only give the 2000\u20132007 figure.\n\n{\"status\": \"not_in_documents\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2762,
+ "output_tokens": 93,
+ "cost_usd": 0.00032270000000000004,
+ "seconds": 6.564121961593628
+}

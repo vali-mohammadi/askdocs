@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Protesters attempted to enter the Camp Mercury nuclear test site near Las Vegas, Nevada, knowing they faced arrest. At a pre-arranged time, one at a time they stepped across the \\\"line\\\" and were immediately arrested.\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1959,
+ "output_tokens": 104,
+ "cost_usd": 0.0002479,
+ "seconds": 5.523518085479736
+}

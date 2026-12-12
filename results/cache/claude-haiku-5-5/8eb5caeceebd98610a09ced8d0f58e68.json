@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"primary law, secondary law and supplementary law\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4442,
+ "output_tokens": 97,
+ "cost_usd": 0.0004927,
+ "seconds": 3.5538551807403564
+}

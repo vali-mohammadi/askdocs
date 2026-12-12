@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the job (large-scale construction), as a supervisor\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2209,
+ "output_tokens": 464,
+ "cost_usd": 0.0004529,
+ "seconds": 9.81915807723999
+}

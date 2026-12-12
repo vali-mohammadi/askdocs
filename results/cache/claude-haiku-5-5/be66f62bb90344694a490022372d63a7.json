@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a formidable natural obstacle to the invasion of Germany\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2538,
+ "output_tokens": 42,
+ "cost_usd": 0.0002748,
+ "seconds": 5.797924041748047
+}

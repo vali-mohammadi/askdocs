@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"relatively little work is required to drive the pump, the working fluid being in its liquid phase\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2620,
+ "output_tokens": 177,
+ "cost_usd": 0.0003505,
+ "seconds": 7.449125289916992
+}

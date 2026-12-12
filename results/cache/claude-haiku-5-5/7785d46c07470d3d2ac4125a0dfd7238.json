@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pauli repulsion\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2349,
+ "output_tokens": 349,
+ "cost_usd": 0.00040940000000000003,
+ "seconds": 6.070375204086304
+}

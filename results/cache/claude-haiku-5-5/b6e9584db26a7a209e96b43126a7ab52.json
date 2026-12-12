@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Earthquake occurrence in California\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2373,
+ "output_tokens": 163,
+ "cost_usd": 0.00031880000000000005,
+ "seconds": 6.149731874465942
+}

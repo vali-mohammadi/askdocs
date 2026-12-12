@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a water pump\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2397,
+ "output_tokens": 158,
+ "cost_usd": 0.0003187,
+ "seconds": 8.53275179862976
+}

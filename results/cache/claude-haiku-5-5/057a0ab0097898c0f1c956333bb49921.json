@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A plug valve in the top of a boiler (the safety valve)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2212,
+ "output_tokens": 43,
+ "cost_usd": 0.00024270000000000002,
+ "seconds": 2.3952958583831787
+}

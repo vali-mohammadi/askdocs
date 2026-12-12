@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"not_in_documents\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2059,
+ "output_tokens": 161,
+ "cost_usd": 0.0002864,
+ "seconds": 4.045133829116821
+}

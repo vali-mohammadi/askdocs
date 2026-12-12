@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Maciot de Bethencourt\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2994,
+ "output_tokens": 150,
+ "cost_usd": 0.0003744,
+ "seconds": 5.3332929611206055
+}

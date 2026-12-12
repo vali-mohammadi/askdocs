@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"attempted to enter the test site knowing that they faced arrest\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2545,
+ "output_tokens": 258,
+ "cost_usd": 0.0003835,
+ "seconds": 4.8019890785217285
+}

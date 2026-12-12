@@ -21,6 +21,7 @@ RESULTS = Path("results")
 TUNED_PATH = RESULTS / "tuned.json"
 EMBED_CACHE = Path("data/cache")
 RETRIEVERS = ("bm25", "embedding", "hybrid", "hybrid+rerank")
+FAST = RETRIEVERS[:3]  # cheap enough to score on every question
 DEPTH = 10  # passages kept per question; recall and MRR are measured within this
 PER_CLASS = {"dev": 50, "test": 150}  # answerable and unanswerable questions for the model runs
 
@@ -29,7 +30,7 @@ K1 = (0.6, 0.9, 1.2, 1.5, 2.0)
 B = (0.4, 0.6, 0.75, 0.9)
 TOP_K = (3, 5, 10)
 
-DEFAULTS = {"max_words": 0, "with_title": True, "k1": 1.2, "b": 0.75, "rerank_depth": 30}
+DEFAULTS = {"max_words": 0, "with_title": True, "k1": 1.2, "b": 0.75, "rerank_depth": 20}
 
 
 @dataclass(frozen=True)
@@ -315,6 +316,22 @@ def save_rankings(
             out[q.id][name] = [passages[i].id for i in ranking]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(out, indent=0))
+    return out
+
+
+def sample_scores(
+    questions: list[Question], passages: list[Passage], rankings: dict[str, dict[str, list[str]]]
+) -> dict:
+    """Retrieval scores on the sampled questions, from the stored rankings."""
+    by_id = {p.id: p for p in passages}
+    answerable = [q for q in questions if q.answerable]
+    out = {}
+    for name in next(iter(rankings.values())):
+        ranks = []
+        for q in answerable:
+            shown = [by_id[i] for i in rankings[q.id][name]]
+            ranks.append(next((r for r, p in enumerate(shown, 1) if relevant(p, q)), None))
+        out[name] = {**retrieval_scores(ranks), "questions": len(answerable)}
     return out
 
 

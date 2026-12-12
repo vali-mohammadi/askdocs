@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not stated in the passages. Passage 1 gives 542 killed from 2000 to 2007, which does not cover 2010 to 2017.\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4118,
+ "output_tokens": 69,
+ "cost_usd": 0.00044630000000000006,
+ "seconds": 5.015916109085083
+}

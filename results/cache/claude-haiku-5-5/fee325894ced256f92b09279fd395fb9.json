@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Middle Rhine\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2691,
+ "output_tokens": 31,
+ "cost_usd": 0.0002846,
+ "seconds": 4.865580081939697
+}

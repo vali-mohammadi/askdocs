@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"technological progress\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2549,
+ "output_tokens": 258,
+ "cost_usd": 0.0003839,
+ "seconds": 7.957343101501465
+}

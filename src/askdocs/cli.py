@@ -44,14 +44,15 @@ def cmd_tune(args: argparse.Namespace) -> None:
     """Pick the retrieval settings on dev, then the retriever and the number of passages."""
     paragraphs, questions = data.load(data.fetch())
     dev = data.split(questions, "dev")
-    embedder, scorer = models()
-    if args.retrieval or not evaluate.TUNED_PATH.exists():
-        tuned = evaluate.tune_retrieval(paragraphs, dev, embedder)
-        evaluate.TUNED_PATH.parent.mkdir(parents=True, exist_ok=True)
-        evaluate.TUNED_PATH.write_text(json.dumps(tuned, indent=1))
+    rankings = evaluate.RESULTS / "dev" / "rankings.json"
+    if args.retrieval or not evaluate.TUNED_PATH.exists() or not rankings.exists():
+        embedder, scorer = models()
+        if args.retrieval or not evaluate.TUNED_PATH.exists():
+            tuned = evaluate.tune_retrieval(paragraphs, dev, embedder)
+            evaluate.TUNED_PATH.parent.mkdir(parents=True, exist_ok=True)
+            evaluate.TUNED_PATH.write_text(json.dumps(tuned, indent=1))
+        retrieval(paragraphs, dev, "dev", evaluate.load_tuned(), embedder, scorer)
     tuned = evaluate.load_tuned()
-    print({k: v for k, v in tuned.items() if k != "search"})
-    retrieval(paragraphs, dev, "dev", tuned, embedder, scorer)
     summary, rows = evaluate.run_answers("dev", backend(args.live), tuned)
     best = max(summary.values(), key=lambda s: s["overall"]["mean"])
     tuned.update(retriever=best["retriever"], top_k=best["k"])
@@ -61,14 +62,26 @@ def cmd_tune(args: argparse.Namespace) -> None:
 
 
 def retrieval(paragraphs, questions, split, tuned, embedder, scorer) -> None:
+    """Score the three fast retrievers on every answerable question. The reranker is slow on a
+    laptop, so it is scored on the sample that the models answer."""
     passages, retrievers = evaluate.index(paragraphs, tuned, evaluate.RETRIEVERS, embedder, scorer)
-    scores, _ = evaluate.evaluate_retrieval(passages, retrievers, questions)
+    fast = {name: retrievers[name] for name in evaluate.FAST}
+    full, _ = evaluate.evaluate_retrieval(passages, fast, questions)
     out = evaluate.RESULTS / split
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "retrieval.json").write_text(json.dumps(scores, indent=1))
     chosen = data.sample(questions, evaluate.PER_CLASS[split])
-    evaluate.save_rankings(chosen, passages, retrievers, out / "rankings.json")
-    print(evaluate.retrieval_table(scores))
+    rankings = evaluate.save_rankings(chosen, passages, retrievers, out / "rankings.json")
+    scores = {"all": full, "sample": evaluate.sample_scores(chosen, passages, rankings)}
+    (out / "retrieval.json").write_text(json.dumps(scores, indent=1))
+    print(retrieval_text(scores))
+
+
+def retrieval_text(scores: dict) -> str:
+    return (
+        f"Retrieval, all {next(iter(scores['all'].values()))['questions']} answerable questions"
+        f"\n\n{evaluate.retrieval_table(scores['all'])}\n\n"
+        f"Retrieval, the {next(iter(scores['sample'].values()))['questions']} answerable "
+        f"questions in the sample\n\n{evaluate.retrieval_table(scores['sample'])}"
+    )
 
 
 def cmd_retrieval(args: argparse.Namespace) -> None:
@@ -89,8 +102,7 @@ def write(split: str, summary: dict, rows: list[dict]) -> None:
     )
     evaluate.write_rows(rows, out / "per_question.csv")
     table = (
-        f"Retrieval, {next(iter(scores.values()))['questions']} answerable questions\n\n"
-        f"{evaluate.retrieval_table(scores)}\n\n"
+        f"{retrieval_text(scores)}\n\n"
         f"Answers, {next(iter(summary.values()))['questions']} questions\n\n"
         f"{evaluate.answer_table(summary)}\n"
     )

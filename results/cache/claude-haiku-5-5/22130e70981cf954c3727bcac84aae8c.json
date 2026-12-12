@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Know the magnitude and direction of both people's pulls, then combine them as vectors to get the net force\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2548,
+ "output_tokens": 413,
+ "cost_usd": 0.0004613,
+ "seconds": 5.430897951126099
+}

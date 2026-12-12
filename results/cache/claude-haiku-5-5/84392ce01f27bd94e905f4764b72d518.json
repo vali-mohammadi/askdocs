@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the lead melts and the steam escapes, warning the operators, who may then manually suppress the fire\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2161,
+ "output_tokens": 53,
+ "cost_usd": 0.00024260000000000002,
+ "seconds": 14.442472219467163
+}

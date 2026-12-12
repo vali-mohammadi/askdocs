@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Karakorum in Mongolia\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3209,
+ "output_tokens": 640,
+ "cost_usd": 0.0006409,
+ "seconds": 5.442412614822388
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"four divisions of graduate research\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4085,
+ "output_tokens": 135,
+ "cost_usd": 0.000476,
+ "seconds": 4.4586567878723145
+}

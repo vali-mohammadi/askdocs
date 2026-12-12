@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"economic separation\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2075,
+ "output_tokens": 575,
+ "cost_usd": 0.000495,
+ "seconds": 6.063736200332642
+}

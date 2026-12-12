@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the job (it), by supervising it\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2244,
+ "output_tokens": 692,
+ "cost_usd": 0.0005704,
+ "seconds": 14.026719331741333
+}

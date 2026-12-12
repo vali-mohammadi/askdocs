@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the neuroimmune system\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3668,
+ "output_tokens": 135,
+ "cost_usd": 0.00043430000000000004,
+ "seconds": 4.634582996368408
+}

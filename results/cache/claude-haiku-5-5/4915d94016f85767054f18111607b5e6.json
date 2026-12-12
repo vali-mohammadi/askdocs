@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"They are the five most populous counties in the state (they are counties themselves)\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3172,
+ "output_tokens": 246,
+ "cost_usd": 0.0004402,
+ "seconds": 4.866225004196167
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the courts of member states; the European Commission (which can take proceedings against a member state)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2672,
+ "output_tokens": 262,
+ "cost_usd": 0.00039820000000000003,
+ "seconds": 4.8127100467681885
+}

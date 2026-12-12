@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"commercial, scientific, and cultural growth\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2463,
+ "output_tokens": 188,
+ "cost_usd": 0.00034030000000000003,
+ "seconds": 5.45324969291687
+}

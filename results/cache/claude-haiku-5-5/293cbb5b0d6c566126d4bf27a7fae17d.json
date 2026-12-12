@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"dioxygen\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2801,
+ "output_tokens": 194,
+ "cost_usd": 0.0003771,
+ "seconds": 7.0897510051727295
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Computational complexity theory\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1736,
+ "output_tokens": 31,
+ "cost_usd": 0.0001891,
+ "seconds": 3.7347967624664307
+}

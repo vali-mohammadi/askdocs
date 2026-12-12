@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"some hormones (notably thyroid hormone activity)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2239,
+ "output_tokens": 210,
+ "cost_usd": 0.0003289,
+ "seconds": 7.47075080871582
+}

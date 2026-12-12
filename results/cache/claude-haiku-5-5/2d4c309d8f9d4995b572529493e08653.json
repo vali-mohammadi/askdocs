@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"coordinating lead authors\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3848,
+ "output_tokens": 31,
+ "cost_usd": 0.0004003,
+ "seconds": 5.068459987640381
+}

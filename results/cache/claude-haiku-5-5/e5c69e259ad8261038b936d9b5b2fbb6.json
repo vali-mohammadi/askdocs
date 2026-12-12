@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Islam\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2656,
+ "output_tokens": 174,
+ "cost_usd": 0.0003526,
+ "seconds": 4.558517217636108
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"approx. 4 kg (8.8 lb) of steam per kWh\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2450,
+ "output_tokens": 46,
+ "cost_usd": 0.000268,
+ "seconds": 6.99457311630249
+}

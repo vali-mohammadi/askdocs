@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A construction project\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3900,
+ "output_tokens": 27,
+ "cost_usd": 0.0004035,
+ "seconds": 2.453187942504883
+}

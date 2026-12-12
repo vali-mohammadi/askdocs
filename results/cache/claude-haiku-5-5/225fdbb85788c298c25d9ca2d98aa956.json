@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"commercial, scientific, and cultural\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2565,
+ "output_tokens": 433,
+ "cost_usd": 0.000473,
+ "seconds": 5.121690273284912
+}

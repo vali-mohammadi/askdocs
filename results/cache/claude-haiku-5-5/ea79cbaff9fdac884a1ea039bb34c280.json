@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Matthew Murray\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3861,
+ "output_tokens": 105,
+ "cost_usd": 0.00043860000000000004,
+ "seconds": 4.923030853271484
+}

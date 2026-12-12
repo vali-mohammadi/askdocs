@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"limited by the working fluid\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2569,
+ "output_tokens": 155,
+ "cost_usd": 0.0003344,
+ "seconds": 6.743287086486816
+}

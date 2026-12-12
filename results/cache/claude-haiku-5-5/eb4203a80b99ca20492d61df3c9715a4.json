@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"To the south\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2028,
+ "output_tokens": 99,
+ "cost_usd": 0.0002523,
+ "seconds": 13.705346822738647
+}

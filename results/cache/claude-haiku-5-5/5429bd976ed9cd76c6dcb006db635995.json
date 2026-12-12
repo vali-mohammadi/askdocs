@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"protein G, protein A, protein L\", \"passage\": 4}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4245,
+ "output_tokens": 703,
+ "cost_usd": 0.000776,
+ "seconds": 8.824408054351807
+}

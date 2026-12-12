@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Grand Canal d'Alsace\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2529,
+ "output_tokens": 135,
+ "cost_usd": 0.00032040000000000004,
+ "seconds": 4.817844867706299
+}

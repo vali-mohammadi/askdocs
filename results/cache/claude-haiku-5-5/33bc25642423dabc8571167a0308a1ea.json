@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the steam escapes, warning the operators, who may then manually suppress the fire\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3697,
+ "output_tokens": 47,
+ "cost_usd": 0.0003932,
+ "seconds": 4.669970750808716
+}

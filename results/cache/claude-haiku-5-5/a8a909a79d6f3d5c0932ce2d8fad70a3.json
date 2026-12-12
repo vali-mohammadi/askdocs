@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"sea level\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3785,
+ "output_tokens": 234,
+ "cost_usd": 0.0004955000000000001,
+ "seconds": 6.366171836853027
+}

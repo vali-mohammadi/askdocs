@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the separate condenser\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2354,
+ "output_tokens": 111,
+ "cost_usd": 0.0002909,
+ "seconds": 4.456445932388306
+}

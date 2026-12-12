@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a covalent double bond\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2076,
+ "output_tokens": 113,
+ "cost_usd": 0.0002641,
+ "seconds": 4.770202159881592
+}

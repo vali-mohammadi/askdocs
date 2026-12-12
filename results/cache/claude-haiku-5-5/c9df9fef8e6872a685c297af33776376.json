@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Ismailiyah, Egypt\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2113,
+ "output_tokens": 150,
+ "cost_usd": 0.00028629999999999997,
+ "seconds": 4.711807012557983
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Chinese physicians were brought along Mongol military campaigns as the Mongols expanded west, and techniques such as acupuncture, moxibustion, pulse diagnosis, and herbal drugs and elixirs were transmitted westward to the Middle East and the rest of the empire\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2890,
+ "output_tokens": 114,
+ "cost_usd": 0.00034600000000000006,
+ "seconds": 6.676392078399658
+}

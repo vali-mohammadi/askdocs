@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"repulsive forces of interaction between atoms at close contact\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2620,
+ "output_tokens": 262,
+ "cost_usd": 0.000393,
+ "seconds": 5.226248025894165
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pumps (such as multi-stage centrifugal pumps)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3459,
+ "output_tokens": 44,
+ "cost_usd": 0.0003679,
+ "seconds": 3.5626909732818604
+}

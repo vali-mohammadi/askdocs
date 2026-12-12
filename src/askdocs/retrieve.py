@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+import os
 import re
 from collections import Counter
 from collections.abc import Sequence
@@ -13,6 +14,7 @@ import numpy as np
 TOKEN = re.compile(r"[a-z0-9]+")
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 RERANK_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
+DEVICE = os.environ.get("ASKDOCS_DEVICE")  # for example "cpu"; unset lets torch choose
 
 
 def tokenize(text: str) -> list[str]:
@@ -76,7 +78,7 @@ class SentenceTransformerEmbedder:
     def __init__(self, name: str = EMBED_MODEL) -> None:
         from sentence_transformers import SentenceTransformer
 
-        self.model = SentenceTransformer(name)
+        self.model = SentenceTransformer(name, device=DEVICE)
 
     def encode(self, texts: Sequence[str]) -> np.ndarray:
         return self.model.encode(
@@ -145,7 +147,7 @@ class CrossEncoderScorer:
     def __init__(self, name: str = RERANK_MODEL) -> None:
         from sentence_transformers import CrossEncoder
 
-        self.model = CrossEncoder(name)
+        self.model = CrossEncoder(name, device=DEVICE)
 
     def score(self, query: str, texts: Sequence[str]) -> Sequence[float]:
         return self.model.predict([(query, t) for t in texts], show_progress_bar=False)
@@ -156,7 +158,7 @@ class Rerank:
     that reads the question and the passage together."""
 
     def __init__(
-        self, base: Retriever, texts: Sequence[str], scorer: Scorer, depth: int = 30
+        self, base: Retriever, texts: Sequence[str], scorer: Scorer, depth: int = 20
     ) -> None:
         self.base = base
         self.texts = texts
@@ -181,7 +183,7 @@ def build(
     scorer: Scorer | None = None,
     k1: float = 1.2,
     b: float = 0.75,
-    rerank_depth: int = 30,
+    rerank_depth: int = 20,
     matrix: np.ndarray | None = None,
 ) -> dict[str, Retriever]:
     """Build the named retrievers over one list of texts, sharing the parts they have in common."""

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a formidable natural obstacle\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2659,
+ "output_tokens": 135,
+ "cost_usd": 0.0003334,
+ "seconds": 5.221525192260742
+}

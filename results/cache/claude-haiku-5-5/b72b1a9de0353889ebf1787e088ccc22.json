@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"8.8 lb (approx. 4 kg)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2465,
+ "output_tokens": 168,
+ "cost_usd": 0.0003305,
+ "seconds": 4.03363299369812
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Refusing to leave the test site / stepping across the \\\"line\\\" at a pre-arranged time to enter the test site knowing they faced arrest\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4016,
+ "output_tokens": 68,
+ "cost_usd": 0.0004356,
+ "seconds": 5.841133117675781
+}

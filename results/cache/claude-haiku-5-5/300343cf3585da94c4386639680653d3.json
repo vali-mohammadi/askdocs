@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"co-chair of the IPCC working group II\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2431,
+ "output_tokens": 91,
+ "cost_usd": 0.0002886,
+ "seconds": 5.350054979324341
+}

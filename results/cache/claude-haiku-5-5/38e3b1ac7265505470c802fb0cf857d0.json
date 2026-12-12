@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"ideal strings that are massless, frictionless, unbreakable, and unstretchable\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2601,
+ "output_tokens": 50,
+ "cost_usd": 0.00028510000000000005,
+ "seconds": 4.815465927124023
+}

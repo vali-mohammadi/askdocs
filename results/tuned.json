@@ -3,7 +3,7 @@
  "with_title": false,
  "k1": 0.6,
  "b": 0.9,
- "rerank_depth": 30,
+ "rerank_depth": 20,
  "search": {
   "passages": [
    {
@@ -140,5 +140,7 @@
    }
   ],
   "dev_questions": 3324
- }
+ },
+ "retriever": "hybrid+rerank",
+ "top_k": 5
 }

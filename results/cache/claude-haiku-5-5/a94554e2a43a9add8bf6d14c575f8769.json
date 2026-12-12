@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the machines operate deterministically\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2294,
+ "output_tokens": 261,
+ "cost_usd": 0.0003599,
+ "seconds": 6.179829120635986
+}

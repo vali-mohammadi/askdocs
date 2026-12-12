@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the blood\u2013brain barrier, blood\u2013cerebrospinal fluid barrier, and similar fluid\u2013brain barriers separate the peripheral immune system from the neuroimmune system which protects the brain\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2257,
+ "output_tokens": 87,
+ "cost_usd": 0.00026920000000000004,
+ "seconds": 6.731415748596191
+}

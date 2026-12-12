@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the lead melts and the steam escapes\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2289,
+ "output_tokens": 147,
+ "cost_usd": 0.0003024,
+ "seconds": 5.852674961090088
+}

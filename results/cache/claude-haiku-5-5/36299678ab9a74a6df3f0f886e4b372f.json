@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Thirteen protesters attempted to enter the test site knowing they faced arrest, stepping across the \\\"line\\\" one at a time at a pre-arranged time\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2583,
+ "output_tokens": 258,
+ "cost_usd": 0.0003873,
+ "seconds": 8.125616788864136
+}

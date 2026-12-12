@@ -20,9 +20,11 @@ collection.
 Rules:
 - Use only what the passages say. Do not use anything else you know.
 - If the passages do not answer the question, say so. A passage on the same topic is not \
-enough: it has to state the answer. Check that the names, dates and details in the question \
-match the passage. If the question asks about something the passages do not say, it is not \
-answered.
+enough: it has to state the answer.
+- Before you answer, compare the question with the passage detail by detail: every name, \
+number, date and qualifier in the question must match what the passage says. Some questions \
+are written with one detail changed, or ask about something the passage never states. If a \
+detail does not match, the question is not answered.
 - Keep the answer short: the exact words from the passage that answer the question, usually a \
 name, a number or a short phrase. No full sentence, no explanation.
 - Give the number of the one passage the answer comes from.

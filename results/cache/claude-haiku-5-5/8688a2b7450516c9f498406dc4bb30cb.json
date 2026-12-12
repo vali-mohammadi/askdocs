@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"sea level (approximately 120 m lower than today)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3829,
+ "output_tokens": 577,
+ "cost_usd": 0.0006714000000000001,
+ "seconds": 6.216217041015625
+}

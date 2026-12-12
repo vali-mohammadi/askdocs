@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"things that are a matter of custom or expectation\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3828,
+ "output_tokens": 151,
+ "cost_usd": 0.00045829999999999997,
+ "seconds": 3.927050828933716
+}

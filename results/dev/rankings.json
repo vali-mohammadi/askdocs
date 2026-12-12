@@ -1,0 +1,5002 @@
+{
+"571090abb654c5140001f997": {
+"bm25": [
+"Huguenot/23#0",
+"Huguenot/15#0",
+"Huguenot/41#0",
+"Huguenot/40#0",
+"Huguenot/22#0",
+"Huguenot/13#0",
+"Huguenot/42#0",
+"Huguenot/12#0",
+"Huguenot/29#0",
+"European_Union_law/33#0"
+],
+"embedding": [
+"Huguenot/15#0",
+"Huguenot/11#0",
+"Huguenot/30#0",
+"Huguenot/19#0",
+"Huguenot/13#0",
+"Huguenot/6#0",
+"Huguenot/32#0",
+"Huguenot/20#0",
+"Huguenot/17#0",
+"Huguenot/33#0"
+],
+"hybrid": [
+"Huguenot/15#0",
+"Huguenot/13#0",
+"Huguenot/40#0",
+"Huguenot/42#0",
+"Huguenot/41#0",
+"Huguenot/17#0",
+"Huguenot/29#0",
+"Huguenot/12#0",
+"Huguenot/22#0",
+"Huguenot/28#0"
+],
+"hybrid+rerank": [
+"Huguenot/15#0",
+"Huguenot/41#0",
+"Huguenot/42#0",
+"Huguenot/23#0",
+"Huguenot/5#0",
+"Huguenot/40#0",
+"Huguenot/29#0",
+"Huguenot/12#0",
+"Huguenot/22#0",
+"Huguenot/30#0"
+]
+},
+"571153422419e3140095557e": {
+"bm25": [
+"Steam_engine/20#0",
+"French_and_Indian_War/18#0",
+"University_of_Chicago/10#0",
+"Warsaw/35#0",
+"Packet_switching/10#0",
+"Fresno,_California/12#0",
+"Sky_(United_Kingdom)/4#0",
+"Fresno,_California/8#0",
+"Packet_switching/11#0",
+"Construction/6#0"
+],
+"embedding": [
+"Steam_engine/20#0",
+"Warsaw/17#0",
+"Construction/10#0",
+"Warsaw/18#0",
+"Steam_engine/26#0",
+"Huguenot/32#0",
+"Normans/32#0",
+"Construction/8#0",
+"Construction/16#0",
+"University_of_Chicago/10#0"
+],
+"hybrid": [
+"Steam_engine/20#0",
+"University_of_Chicago/10#0",
+"Fresno,_California/12#0",
+"French_and_Indian_War/18#0",
+"Construction/17#0",
+"University_of_Chicago/9#0",
+"Normans/35#0",
+"Huguenot/20#0",
+"French_and_Indian_War/21#0",
+"Huguenot/14#0"
+],
+"hybrid+rerank": [
+"Steam_engine/20#0",
+"University_of_Chicago/10#0",
+"Packet_switching/10#0",
+"Warsaw/35#0",
+"University_of_Chicago/9#0",
+"French_and_Indian_War/18#0",
+"Warsaw/17#0",
+"Steam_engine/26#0",
+"Normans/32#0",
+"Fresno,_California/12#0"
+]
+},
+"5705e63175f01819005e7724": {
+"bm25": [
+"Southern_California/35#0",
+"Southern_California/2#0",
+"Southern_California/26#0",
+"Southern_California/22#0",
+"Southern_California/12#0",
+"Southern_California/32#0",
+"Southern_California/4#0",
+"Southern_California/33#0",
+"Southern_California/5#0",
+"Southern_California/34#0"
+],
+"embedding": [
+"Southern_California/4#0",
+"Southern_California/33#0",
+"Southern_California/30#0",
+"Southern_California/22#0",
+"Southern_California/23#0",
+"Southern_California/2#0",
+"Southern_California/5#0",
+"Southern_California/12#0",
+"Southern_California/14#0",
+"Southern_California/35#0"
+],
+"hybrid": [
+"Southern_California/4#0",
+"Southern_California/2#0",
+"Southern_California/22#0",
+"Southern_California/33#0",
+"Southern_California/35#0",
+"Southern_California/12#0",
+"Southern_California/26#0",
+"Southern_California/5#0",
+"Southern_California/23#0",
+"Southern_California/14#0"
+],
+"hybrid+rerank": [
+"Southern_California/4#0",
+"Southern_California/33#0",
+"Southern_California/32#0",
+"Southern_California/22#0",
+"Southern_California/23#0",
+"Southern_California/2#0",
+"Southern_California/5#0",
+"Southern_California/15#0",
+"Southern_California/12#0",
+"Southern_California/26#0"
+]
+},
+"5728510f4b864d1900164937": {
+"bm25": [
+"University_of_Chicago/24#0",
+"University_of_Chicago/13#0",
+"University_of_Chicago/14#0",
+"University_of_Chicago/0#0",
+"University_of_Chicago/21#0",
+"University_of_Chicago/5#0",
+"University_of_Chicago/19#0",
+"University_of_Chicago/4#0",
+"University_of_Chicago/16#0",
+"Immune_system/32#0"
+],
+"embedding": [
+"University_of_Chicago/14#0",
+"University_of_Chicago/13#0",
+"University_of_Chicago/0#0",
+"Harvard_University/17#0",
+"University_of_Chicago/15#0",
+"University_of_Chicago/21#0",
+"University_of_Chicago/5#0",
+"University_of_Chicago/24#0",
+"University_of_Chicago/25#0",
+"University_of_Chicago/9#0"
+],
+"hybrid": [
+"University_of_Chicago/14#0",
+"University_of_Chicago/13#0",
+"University_of_Chicago/0#0",
+"University_of_Chicago/24#0",
+"University_of_Chicago/21#0",
+"University_of_Chicago/5#0",
+"University_of_Chicago/15#0",
+"University_of_Chicago/4#0",
+"University_of_Chicago/16#0",
+"Harvard_University/17#0"
+],
+"hybrid+rerank": [
+"University_of_Chicago/14#0",
+"University_of_Chicago/13#0",
+"University_of_Chicago/24#0",
+"University_of_Chicago/21#0",
+"University_of_Chicago/0#0",
+"University_of_Chicago/5#0",
+"Harvard_University/2#0",
+"Harvard_University/17#0",
+"University_of_Chicago/16#0",
+"Harvard_University/18#0"
+]
+},
+"5727aeac3acd2414000de98a": {
+"bm25": [
+"Harvard_University/1#0",
+"University_of_Chicago/33#0",
+"1973_oil_crisis/4#0",
+"Private_school/2#0",
+"Harvard_University/11#0",
+"Computational_complexity_theory/16#0",
+"University_of_Chicago/19#0",
+"Warsaw/30#0",
+"Private_school/14#0",
+"1973_oil_crisis/14#0"
+],
+"embedding": [
+"Harvard_University/1#0",
+"University_of_Chicago/24#0",
+"University_of_Chicago/2#0",
+"Harvard_University/13#0",
+"University_of_Chicago/12#0",
+"Harvard_University/17#0",
+"Harvard_University/0#0",
+"University_of_Chicago/0#0",
+"University_of_Chicago/25#0",
+"University_of_Chicago/1#0"
+],
+"hybrid": [
+"Harvard_University/1#0",
+"University_of_Chicago/24#0",
+"University_of_Chicago/12#0",
+"Private_school/2#0",
+"University_of_Chicago/33#0",
+"University_of_Chicago/27#0",
+"University_of_Chicago/19#0",
+"Harvard_University/11#0",
+"Harvard_University/22#0",
+"University_of_Chicago/0#0"
+],
+"hybrid+rerank": [
+"Harvard_University/1#0",
+"University_of_Chicago/28#0",
+"University_of_Chicago/12#0",
+"University_of_Chicago/33#0",
+"University_of_Chicago/27#0",
+"University_of_Chicago/0#0",
+"University_of_Chicago/24#0",
+"University_of_Chicago/1#0",
+"Victoria_(Australia)/17#0",
+"Warsaw/30#0"
+]
+},
+"57268bf9dd62a815002e890b": {
+"bm25": [
+"European_Union_law/2#0",
+"European_Union_law/1#0",
+"European_Union_law/20#0",
+"European_Union_law/3#0",
+"European_Union_law/0#0",
+"European_Union_law/18#0",
+"European_Union_law/10#0",
+"European_Union_law/21#0",
+"European_Union_law/23#0",
+"European_Union_law/29#0"
+],
+"embedding": [
+"European_Union_law/1#0",
+"European_Union_law/13#0",
+"European_Union_law/2#0",
+"European_Union_law/6#0",
+"European_Union_law/18#0",
+"European_Union_law/3#0",
+"European_Union_law/27#0",
+"European_Union_law/0#0",
+"European_Union_law/22#0",
+"European_Union_law/28#0"
+],
+"hybrid": [
+"European_Union_law/1#0",
+"European_Union_law/2#0",
+"European_Union_law/3#0",
+"European_Union_law/18#0",
+"European_Union_law/0#0",
+"European_Union_law/13#0",
+"European_Union_law/20#0",
+"European_Union_law/10#0",
+"European_Union_law/22#0",
+"European_Union_law/6#0"
+],
+"hybrid+rerank": [
+"European_Union_law/1#0",
+"European_Union_law/2#0",
+"European_Union_law/0#0",
+"European_Union_law/13#0",
+"European_Union_law/18#0",
+"European_Union_law/3#0",
+"European_Union_law/23#0",
+"European_Union_law/22#0",
+"European_Union_law/12#0",
+"European_Union_law/20#0"
+]
+},
+"5730035e04bcaa1900d77002": {
+"bm25": [
+"Islamism/29#0",
+"Yuan_dynasty/37#0",
+"Islamism/15#0",
+"Islamism/13#0",
+"Islamism/2#0",
+"Islamism/25#0",
+"Islamism/8#0",
+"Islamism/14#0",
+"Normans/1#0",
+"Islamism/22#0"
+],
+"embedding": [
+"Islamism/13#0",
+"Islamism/29#0",
+"Islamism/14#0",
+"Islamism/25#0",
+"Islamism/22#0",
+"Islamism/8#0",
+"Islamism/23#0",
+"Islamism/24#0",
+"Islamism/34#0",
+"Islamism/2#0"
+],
+"hybrid": [
+"Islamism/29#0",
+"Islamism/13#0",
+"Islamism/25#0",
+"Islamism/14#0",
+"Islamism/8#0",
+"Islamism/15#0",
+"Islamism/2#0",
+"Islamism/22#0",
+"Islamism/23#0",
+"Islamism/17#0"
+],
+"hybrid+rerank": [
+"Islamism/13#0",
+"Islamism/29#0",
+"Islamism/14#0",
+"Islamism/25#0",
+"Islamism/15#0",
+"Islamism/2#0",
+"Islamism/11#0",
+"Islamism/10#0",
+"Islamism/8#0",
+"Islamism/23#0"
+]
+},
+"5728eff82ca10214002daade": {
+"bm25": [
+"Immune_system/0#0",
+"Immune_system/3#0",
+"Immune_system/28#0",
+"Immune_system/5#0",
+"Immune_system/40#0",
+"Immune_system/38#0",
+"Immune_system/44#0",
+"Immune_system/43#0",
+"Immune_system/1#0",
+"Immune_system/4#0"
+],
+"embedding": [
+"Immune_system/0#0",
+"Immune_system/38#0",
+"Immune_system/15#0",
+"Immune_system/13#0",
+"Immune_system/47#0",
+"Immune_system/28#0",
+"Immune_system/3#0",
+"Immune_system/11#0",
+"Immune_system/39#0",
+"Immune_system/5#0"
+],
+"hybrid": [
+"Immune_system/0#0",
+"Immune_system/38#0",
+"Immune_system/3#0",
+"Immune_system/28#0",
+"Immune_system/5#0",
+"Immune_system/44#0",
+"Immune_system/13#0",
+"Immune_system/47#0",
+"Immune_system/30#0",
+"Immune_system/15#0"
+],
+"hybrid+rerank": [
+"Immune_system/0#0",
+"Immune_system/3#0",
+"Immune_system/38#0",
+"Immune_system/47#0",
+"Immune_system/5#0",
+"Immune_system/12#0",
+"Immune_system/28#0",
+"Immune_system/15#0",
+"Immune_system/13#0",
+"Immune_system/40#0"
+]
+},
+"5705e63175f01819005e7720": {
+"bm25": [
+"Southern_California/4#0",
+"Southern_California/14#0",
+"Southern_California/5#0",
+"Southern_California/23#0",
+"Southern_California/15#0",
+"Southern_California/35#0",
+"Southern_California/34#0",
+"Southern_California/22#0",
+"Southern_California/2#0",
+"Southern_California/12#0"
+],
+"embedding": [
+"Southern_California/4#0",
+"Southern_California/23#0",
+"Southern_California/30#0",
+"Southern_California/5#0",
+"Southern_California/2#0",
+"Southern_California/14#0",
+"Southern_California/22#0",
+"Southern_California/12#0",
+"Southern_California/15#0",
+"Southern_California/33#0"
+],
+"hybrid": [
+"Southern_California/4#0",
+"Southern_California/23#0",
+"Southern_California/5#0",
+"Southern_California/14#0",
+"Southern_California/2#0",
+"Southern_California/15#0",
+"Southern_California/22#0",
+"Southern_California/12#0",
+"Southern_California/35#0",
+"Southern_California/30#0"
+],
+"hybrid+rerank": [
+"Southern_California/4#0",
+"Southern_California/5#0",
+"Southern_California/23#0",
+"Southern_California/12#0",
+"Southern_California/22#0",
+"Southern_California/14#0",
+"Southern_California/33#0",
+"Southern_California/26#0",
+"Southern_California/0#0",
+"Southern_California/2#0"
+]
+},
+"57378e311c456719005744b3": {
+"bm25": [
+"Force/29#0",
+"Force/28#0",
+"Steam_engine/44#0",
+"Force/22#0",
+"Steam_engine/1#0",
+"Oxygen/24#0",
+"University_of_Chicago/19#0",
+"Economic_inequality/17#0",
+"Prime_number/20#0",
+"Geology/20#0"
+],
+"embedding": [
+"Force/29#0",
+"University_of_Chicago/31#0",
+"Steam_engine/1#0",
+"University_of_Chicago/34#0",
+"Oxygen/16#0",
+"Geology/21#0",
+"Force/3#0",
+"Oxygen/19#0",
+"Force/0#0",
+"Prime_number/7#0"
+],
+"hybrid": [
+"Force/29#0",
+"Steam_engine/1#0",
+"University_of_Chicago/19#0",
+"Force/22#0",
+"Force/28#0",
+"Prime_number/20#0",
+"Geology/20#0",
+"Steam_engine/44#0",
+"Steam_engine/40#0",
+"Oxygen/24#0"
+],
+"hybrid+rerank": [
+"Force/29#0",
+"Force/22#0",
+"Steam_engine/1#0",
+"Force/28#0",
+"Oxygen/11#0",
+"Oxygen/19#0",
+"University_of_Chicago/19#0",
+"Immune_system/32#0",
+"Steam_engine/44#0",
+"Geology/23#0"
+]
+},
+"572feddda23a5019007fcb5f": {
+"bm25": [
+"Rhine/10#0",
+"Rhine/17#0",
+"Rhine/27#0",
+"Computational_complexity_theory/1#0",
+"Rhine/20#0",
+"Rhine/40#0",
+"Rhine/16#0",
+"Rhine/7#0",
+"Rhine/39#0",
+"Force/40#0"
+],
+"embedding": [
+"Rhine/11#0",
+"Rhine/0#0",
+"Rhine/12#0",
+"Rhine/10#0",
+"Rhine/8#0",
+"Rhine/9#0",
+"Rhine/5#0",
+"Rhine/39#0",
+"Rhine/27#0",
+"Rhine/25#0"
+],
+"hybrid": [
+"Rhine/10#0",
+"Rhine/27#0",
+"Rhine/11#0",
+"Rhine/39#0",
+"Rhine/9#0",
+"Rhine/12#0",
+"Rhine/25#0",
+"Rhine/20#0",
+"Rhine/7#0",
+"Rhine/17#0"
+],
+"hybrid+rerank": [
+"Rhine/10#0",
+"Rhine/11#0",
+"Rhine/0#0",
+"Rhine/17#0",
+"Rhine/8#0",
+"Rhine/39#0",
+"Rhine/15#0",
+"Rhine/40#0",
+"Rhine/25#0",
+"Rhine/12#0"
+]
+},
+"57376828c3c5551400e51ebd": {
+"bm25": [
+"Force/11#0",
+"1973_oil_crisis/4#0",
+"Force/7#0",
+"French_and_Indian_War/21#0",
+"Geology/9#0",
+"Civil_disobedience/6#0",
+"Computational_complexity_theory/1#0",
+"Oxygen/36#0",
+"Immune_system/32#0",
+"Civil_disobedience/17#0"
+],
+"embedding": [
+"Force/11#0",
+"Force/15#0",
+"Force/12#0",
+"Force/35#0",
+"Force/10#0",
+"Force/7#0",
+"Force/25#0",
+"Force/14#0",
+"Force/39#0",
+"Force/21#0"
+],
+"hybrid": [
+"Force/11#0",
+"Force/7#0",
+"Force/21#0",
+"Force/35#0",
+"Force/24#0",
+"Geology/5#0",
+"Force/9#0",
+"Force/12#0",
+"Oxygen/36#0",
+"Force/6#0"
+],
+"hybrid+rerank": [
+"Force/11#0",
+"Force/9#0",
+"Force/14#0",
+"Force/23#0",
+"Force/24#0",
+"Force/38#0",
+"Force/5#0",
+"Force/7#0",
+"Force/12#0",
+"Force/20#0"
+]
+},
+"57114e8d50c2381900b54a5b": {
+"bm25": [
+"Steam_engine/18#0",
+"Steam_engine/41#0",
+"Steam_engine/40#0",
+"Steam_engine/23#0",
+"Steam_engine/45#0",
+"Steam_engine/0#0",
+"Steam_engine/17#0",
+"Steam_engine/3#0",
+"Steam_engine/15#0",
+"Computational_complexity_theory/1#0"
+],
+"embedding": [
+"Steam_engine/18#0",
+"Steam_engine/23#0",
+"Steam_engine/41#0",
+"Steam_engine/45#0",
+"Steam_engine/0#0",
+"Steam_engine/17#0",
+"Steam_engine/15#0",
+"Steam_engine/34#0",
+"Steam_engine/3#0",
+"Steam_engine/40#0"
+],
+"hybrid": [
+"Steam_engine/18#0",
+"Steam_engine/41#0",
+"Steam_engine/23#0",
+"Steam_engine/45#0",
+"Steam_engine/0#0",
+"Steam_engine/40#0",
+"Steam_engine/17#0",
+"Steam_engine/15#0",
+"Steam_engine/3#0",
+"Steam_engine/28#0"
+],
+"hybrid+rerank": [
+"Steam_engine/18#0",
+"Steam_engine/41#0",
+"Steam_engine/23#0",
+"Steam_engine/45#0",
+"Steam_engine/17#0",
+"Steam_engine/0#0",
+"Steam_engine/40#0",
+"Steam_engine/3#0",
+"Steam_engine/15#0",
+"Steam_engine/28#0"
+]
+},
+"572941273f37b319004781af": {
+"bm25": [
+"Intergovernmental_Panel_on_Climate_Change/12#0",
+"Imperialism/35#0",
+"Intergovernmental_Panel_on_Climate_Change/17#0",
+"Oxygen/9#0",
+"University_of_Chicago/3#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/1#0",
+"Harvard_University/29#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Intergovernmental_Panel_on_Climate_Change/14#0"
+],
+"embedding": [
+"Intergovernmental_Panel_on_Climate_Change/12#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Intergovernmental_Panel_on_Climate_Change/1#0",
+"Intergovernmental_Panel_on_Climate_Change/10#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/20#0",
+"Packet_switching/4#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/22#0",
+"Intergovernmental_Panel_on_Climate_Change/8#0"
+],
+"hybrid": [
+"Intergovernmental_Panel_on_Climate_Change/12#0",
+"Intergovernmental_Panel_on_Climate_Change/1#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/17#0",
+"Intergovernmental_Panel_on_Climate_Change/20#0",
+"Intergovernmental_Panel_on_Climate_Change/8#0",
+"Intergovernmental_Panel_on_Climate_Change/14#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/22#0"
+],
+"hybrid+rerank": [
+"Intergovernmental_Panel_on_Climate_Change/12#0",
+"Intergovernmental_Panel_on_Climate_Change/0#0",
+"Intergovernmental_Panel_on_Climate_Change/10#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Intergovernmental_Panel_on_Climate_Change/1#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0",
+"Intergovernmental_Panel_on_Climate_Change/3#0",
+"Intergovernmental_Panel_on_Climate_Change/20#0"
+]
+},
+"57269424dd62a815002e8a20": {
+"bm25": [
+"European_Union_law/8#0",
+"Scottish_Parliament/34#0",
+"Victoria_(Australia)/2#0",
+"European_Union_law/2#0",
+"Scottish_Parliament/16#0",
+"Civil_disobedience/15#0",
+"Islamism/36#0",
+"Scottish_Parliament/36#0",
+"Computational_complexity_theory/10#0",
+"Packet_switching/7#0"
+],
+"embedding": [
+"Warsaw/29#0",
+"Scottish_Parliament/34#0",
+"Victoria_(Australia)/2#0",
+"European_Union_law/8#0",
+"Scottish_Parliament/36#0",
+"Scottish_Parliament/15#0",
+"Scottish_Parliament/0#0",
+"Scottish_Parliament/33#0",
+"Scottish_Parliament/16#0",
+"European_Union_law/9#0"
+],
+"hybrid": [
+"Scottish_Parliament/34#0",
+"European_Union_law/8#0",
+"Victoria_(Australia)/2#0",
+"Scottish_Parliament/36#0",
+"Scottish_Parliament/16#0",
+"Warsaw/29#0",
+"European_Union_law/2#0",
+"Scottish_Parliament/15#0",
+"European_Union_law/9#0",
+"Scottish_Parliament/33#0"
+],
+"hybrid+rerank": [
+"Victoria_(Australia)/2#0",
+"European_Union_law/8#0",
+"Warsaw/29#0",
+"Scottish_Parliament/33#0",
+"Scottish_Parliament/3#0",
+"Scottish_Parliament/34#0",
+"Scottish_Parliament/36#0",
+"Victoria_(Australia)/15#0",
+"European_Union_law/9#0",
+"Warsaw/30#0"
+]
+},
+"5725c28a271a42140099d14f": {
+"bm25": [
+"European_Union_law/0#0",
+"European_Union_law/18#0",
+"European_Union_law/1#0",
+"European_Union_law/2#0",
+"European_Union_law/20#0",
+"European_Union_law/3#0",
+"European_Union_law/19#0",
+"Warsaw/36#0",
+"European_Union_law/37#0",
+"European_Union_law/10#0"
+],
+"embedding": [
+"European_Union_law/0#0",
+"European_Union_law/1#0",
+"European_Union_law/18#0",
+"European_Union_law/3#0",
+"European_Union_law/2#0",
+"European_Union_law/20#0",
+"European_Union_law/13#0",
+"European_Union_law/22#0",
+"European_Union_law/6#0",
+"European_Union_law/23#0"
+],
+"hybrid": [
+"European_Union_law/0#0",
+"European_Union_law/1#0",
+"European_Union_law/18#0",
+"European_Union_law/2#0",
+"European_Union_law/3#0",
+"European_Union_law/20#0",
+"European_Union_law/22#0",
+"European_Union_law/23#0",
+"European_Union_law/19#0",
+"European_Union_law/13#0"
+],
+"hybrid+rerank": [
+"European_Union_law/0#0",
+"European_Union_law/1#0",
+"European_Union_law/18#0",
+"European_Union_law/2#0",
+"European_Union_law/3#0",
+"European_Union_law/10#0",
+"European_Union_law/20#0",
+"European_Union_law/22#0",
+"European_Union_law/23#0",
+"European_Union_law/13#0"
+]
+},
+"5711651050c2381900b54acc": {
+"bm25": [
+"Steam_engine/29#0",
+"Steam_engine/42#0",
+"Ctenophora/8#0",
+"Oxygen/8#0",
+"Force/11#0",
+"Oxygen/22#0",
+"Computational_complexity_theory/1#0",
+"Geology/19#0",
+"Steam_engine/35#0",
+"Oxygen/1#0"
+],
+"embedding": [
+"Steam_engine/29#0",
+"Steam_engine/45#0",
+"Steam_engine/41#0",
+"Steam_engine/17#0",
+"Steam_engine/42#0",
+"Oxygen/30#0",
+"Steam_engine/0#0",
+"Steam_engine/3#0",
+"Oxygen/26#0",
+"Steam_engine/18#0"
+],
+"hybrid": [
+"Steam_engine/29#0",
+"Steam_engine/42#0",
+"Steam_engine/35#0",
+"Steam_engine/3#0",
+"Steam_engine/17#0",
+"Oxygen/22#0",
+"Oxygen/27#0",
+"Steam_engine/1#0",
+"Steam_engine/33#0",
+"Steam_engine/41#0"
+],
+"hybrid+rerank": [
+"Steam_engine/42#0",
+"Steam_engine/29#0",
+"Steam_engine/23#0",
+"Steam_engine/3#0",
+"Steam_engine/35#0",
+"Steam_engine/41#0",
+"Steam_engine/17#0",
+"Steam_engine/33#0",
+"Steam_engine/1#0",
+"Oxygen/31#0"
+]
+},
+"571ce7f25efbb31900334e3e": {
+"bm25": [
+"Oxygen/7#0",
+"Oxygen/29#0",
+"Oxygen/18#0",
+"Oxygen/27#0",
+"Oxygen/25#0",
+"Oxygen/14#0",
+"Oxygen/0#0",
+"Oxygen/28#0",
+"Oxygen/17#0",
+"Oxygen/15#0"
+],
+"embedding": [
+"Oxygen/0#0",
+"Oxygen/15#0",
+"Oxygen/18#0",
+"Oxygen/1#0",
+"Oxygen/7#0",
+"Oxygen/38#0",
+"Oxygen/26#0",
+"Oxygen/14#0",
+"Oxygen/39#0",
+"Oxygen/20#0"
+],
+"hybrid": [
+"Oxygen/7#0",
+"Oxygen/18#0",
+"Oxygen/0#0",
+"Oxygen/15#0",
+"Oxygen/29#0",
+"Oxygen/14#0",
+"Oxygen/27#0",
+"Oxygen/25#0",
+"Oxygen/28#0",
+"Oxygen/39#0"
+],
+"hybrid+rerank": [
+"Oxygen/7#0",
+"Oxygen/0#0",
+"Oxygen/15#0",
+"Oxygen/18#0",
+"Oxygen/39#0",
+"Oxygen/37#0",
+"Oxygen/17#0",
+"Oxygen/38#0",
+"Oxygen/28#0",
+"Oxygen/1#0"
+]
+},
+"572750e8dd62a815002e9af3": {
+"bm25": [
+"Construction/13#0",
+"Force/41#0",
+"Construction/5#0",
+"Computational_complexity_theory/2#0",
+"French_and_Indian_War/10#0",
+"Fresno,_California/26#0",
+"Computational_complexity_theory/42#0",
+"Force/11#0",
+"Prime_number/15#0",
+"Force/7#0"
+],
+"embedding": [
+"Construction/13#0",
+"Civil_disobedience/14#0",
+"European_Union_law/37#0",
+"European_Union_law/31#0",
+"Immune_system/6#0",
+"Civil_disobedience/25#0",
+"European_Union_law/28#0",
+"Imperialism/9#0",
+"European_Union_law/14#0",
+"European_Union_law/9#0"
+],
+"hybrid": [
+"Construction/13#0",
+"Pharmacy/16#0",
+"European_Union_law/37#0",
+"European_Union_law/14#0",
+"European_Union_law/31#0",
+"European_Union_law/30#0",
+"Ctenophora/19#0",
+"Scottish_Parliament/23#0",
+"Southern_California/11#0",
+"University_of_Chicago/7#0"
+],
+"hybrid+rerank": [
+"Construction/13#0",
+"European_Union_law/30#0",
+"European_Union_law/31#0",
+"European_Union_law/14#0",
+"Civil_disobedience/25#0",
+"Ctenophora/19#0",
+"Construction/5#0",
+"Scottish_Parliament/23#0",
+"Force/41#0",
+"European_Union_law/37#0"
+]
+},
+"5728ec6a4b864d19001650ab": {
+"bm25": [
+"Civil_disobedience/18#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/3#0",
+"Civil_disobedience/0#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/2#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/8#0",
+"Civil_disobedience/10#0",
+"Prime_number/10#0"
+],
+"embedding": [
+"Civil_disobedience/3#0",
+"Civil_disobedience/18#0",
+"Civil_disobedience/24#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/5#0",
+"Civil_disobedience/4#0",
+"Civil_disobedience/8#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/7#0"
+],
+"hybrid": [
+"Civil_disobedience/18#0",
+"Civil_disobedience/3#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/24#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/8#0",
+"Civil_disobedience/0#0",
+"Civil_disobedience/4#0",
+"Civil_disobedience/5#0"
+],
+"hybrid+rerank": [
+"Civil_disobedience/3#0",
+"Civil_disobedience/0#0",
+"Civil_disobedience/18#0",
+"Civil_disobedience/5#0",
+"Civil_disobedience/12#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/10#0",
+"Civil_disobedience/24#0",
+"Civil_disobedience/15#0"
+]
+},
+"572ffd75b2c2fd14005686e9": {
+"bm25": [
+"Rhine/28#0",
+"Rhine/27#0",
+"Rhine/31#0",
+"Rhine/18#0",
+"Rhine/30#0",
+"Intergovernmental_Panel_on_Climate_Change/17#0",
+"Sky_(United_Kingdom)/1#0",
+"Rhine/32#0",
+"Fresno,_California/13#0",
+"Oxygen/16#0"
+],
+"embedding": [
+"Rhine/28#0",
+"Rhine/30#0",
+"Rhine/29#0",
+"Rhine/27#0",
+"Intergovernmental_Panel_on_Climate_Change/13#0",
+"Rhine/31#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/17#0",
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"1973_oil_crisis/10#0"
+],
+"hybrid": [
+"Rhine/28#0",
+"Rhine/27#0",
+"Rhine/30#0",
+"Rhine/31#0",
+"Intergovernmental_Panel_on_Climate_Change/17#0",
+"Rhine/18#0",
+"Rhine/29#0",
+"Rhine/16#0",
+"Amazon_rainforest/3#0",
+"Sky_(United_Kingdom)/1#0"
+],
+"hybrid+rerank": [
+"Rhine/28#0",
+"Rhine/27#0",
+"Rhine/30#0",
+"Rhine/31#0",
+"Rhine/18#0",
+"Sky_(United_Kingdom)/1#0",
+"Scottish_Parliament/2#0",
+"Rhine/7#0",
+"Rhine/21#0",
+"Rhine/29#0"
+]
+},
+"57115f652419e314009555bc": {
+"bm25": [
+"Steam_engine/33#0",
+"Steam_engine/26#0",
+"Steam_engine/1#0",
+"Steam_engine/27#0",
+"Steam_engine/8#0",
+"Steam_engine/3#0",
+"Steam_engine/41#0",
+"Civil_disobedience/2#0",
+"Steam_engine/45#0",
+"Pharmacy/0#0"
+],
+"embedding": [
+"Steam_engine/33#0",
+"Steam_engine/26#0",
+"Steam_engine/27#0",
+"Steam_engine/8#0",
+"Steam_engine/7#0",
+"Steam_engine/39#0",
+"Steam_engine/1#0",
+"Steam_engine/37#0",
+"Steam_engine/21#0",
+"Steam_engine/19#0"
+],
+"hybrid": [
+"Steam_engine/33#0",
+"Steam_engine/26#0",
+"Steam_engine/27#0",
+"Steam_engine/8#0",
+"Steam_engine/1#0",
+"Steam_engine/3#0",
+"Steam_engine/40#0",
+"Steam_engine/21#0",
+"Steam_engine/20#0",
+"Steam_engine/41#0"
+],
+"hybrid+rerank": [
+"Steam_engine/33#0",
+"Steam_engine/26#0",
+"Steam_engine/1#0",
+"Steam_engine/27#0",
+"Steam_engine/8#0",
+"Steam_engine/7#0",
+"Steam_engine/39#0",
+"Steam_engine/21#0",
+"Steam_engine/20#0",
+"Steam_engine/37#0"
+]
+},
+"5728d63c4b864d1900164f1b": {
+"bm25": [
+"Civil_disobedience/12#0",
+"Civil_disobedience/5#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/10#0",
+"Civil_disobedience/4#0",
+"Civil_disobedience/7#0",
+"Civil_disobedience/24#0",
+"Civil_disobedience/8#0",
+"Civil_disobedience/17#0"
+],
+"embedding": [
+"Civil_disobedience/0#0",
+"Civil_disobedience/10#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/5#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/8#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/7#0",
+"Civil_disobedience/2#0",
+"Civil_disobedience/12#0"
+],
+"hybrid": [
+"Civil_disobedience/5#0",
+"Civil_disobedience/10#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/12#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/8#0",
+"Civil_disobedience/7#0",
+"Civil_disobedience/0#0",
+"Civil_disobedience/4#0"
+],
+"hybrid+rerank": [
+"Civil_disobedience/0#0",
+"Civil_disobedience/1#0",
+"Civil_disobedience/12#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/10#0",
+"Civil_disobedience/2#0",
+"Civil_disobedience/5#0",
+"Civil_disobedience/24#0",
+"Civil_disobedience/13#0",
+"Civil_disobedience/3#0"
+]
+},
+"5729fb003f37b31900478629": {
+"bm25": [
+"Immune_system/25#0",
+"Immune_system/4#0",
+"Immune_system/40#0",
+"Immune_system/26#0",
+"Immune_system/37#0",
+"Immune_system/44#0",
+"Immune_system/36#0",
+"Immune_system/43#0",
+"Immune_system/29#0",
+"Immune_system/48#0"
+],
+"embedding": [
+"Immune_system/44#0",
+"Immune_system/38#0",
+"Immune_system/20#0",
+"Immune_system/48#0",
+"Immune_system/47#0",
+"Immune_system/17#0",
+"Immune_system/39#0",
+"Immune_system/15#0",
+"Immune_system/40#0",
+"Immune_system/5#0"
+],
+"hybrid": [
+"Immune_system/44#0",
+"Immune_system/40#0",
+"Immune_system/48#0",
+"Immune_system/26#0",
+"Immune_system/37#0",
+"Immune_system/39#0",
+"Immune_system/5#0",
+"Immune_system/4#0",
+"Immune_system/47#0",
+"Immune_system/36#0"
+],
+"hybrid+rerank": [
+"Immune_system/48#0",
+"Immune_system/46#0",
+"Immune_system/4#0",
+"Immune_system/37#0",
+"Immune_system/44#0",
+"Immune_system/0#0",
+"Immune_system/40#0",
+"Immune_system/25#0",
+"Immune_system/36#0",
+"Immune_system/26#0"
+]
+},
+"571c91c8dd7acb1400e4c10a": {
+"bm25": [
+"Oxygen/15#0",
+"Oxygen/0#0",
+"Oxygen/18#0",
+"Oxygen/14#0",
+"Oxygen/1#0",
+"Prime_number/15#0",
+"Oxygen/25#0",
+"Oxygen/8#0",
+"Oxygen/21#0",
+"Oxygen/37#0"
+],
+"embedding": [
+"Oxygen/18#0",
+"Oxygen/15#0",
+"Oxygen/0#0",
+"Oxygen/1#0",
+"Oxygen/7#0",
+"Oxygen/29#0",
+"Oxygen/21#0",
+"Oxygen/39#0",
+"Oxygen/28#0",
+"Oxygen/38#0"
+],
+"hybrid": [
+"Oxygen/15#0",
+"Oxygen/18#0",
+"Oxygen/0#0",
+"Oxygen/1#0",
+"Oxygen/14#0",
+"Oxygen/21#0",
+"Oxygen/39#0",
+"Oxygen/25#0",
+"Oxygen/7#0",
+"Oxygen/24#0"
+],
+"hybrid+rerank": [
+"Oxygen/15#0",
+"Oxygen/18#0",
+"Oxygen/0#0",
+"Oxygen/21#0",
+"Oxygen/7#0",
+"Oxygen/25#0",
+"Oxygen/39#0",
+"Oxygen/1#0",
+"Oxygen/11#0",
+"Oxygen/14#0"
+]
+},
+"571135b8a58dae1900cd6d0e": {
+"bm25": [
+"Steam_engine/3#0",
+"Steam_engine/26#0",
+"Steam_engine/0#0",
+"Steam_engine/8#0",
+"Steam_engine/38#0",
+"Steam_engine/42#0",
+"Steam_engine/17#0",
+"Steam_engine/29#0",
+"Steam_engine/12#0",
+"Steam_engine/11#0"
+],
+"embedding": [
+"Steam_engine/3#0",
+"Steam_engine/0#0",
+"Steam_engine/42#0",
+"Steam_engine/29#0",
+"Steam_engine/17#0",
+"Steam_engine/35#0",
+"Steam_engine/11#0",
+"Steam_engine/10#0",
+"Steam_engine/26#0",
+"Steam_engine/12#0"
+],
+"hybrid": [
+"Steam_engine/3#0",
+"Steam_engine/0#0",
+"Steam_engine/42#0",
+"Steam_engine/26#0",
+"Steam_engine/29#0",
+"Steam_engine/17#0",
+"Steam_engine/11#0",
+"Steam_engine/8#0",
+"Steam_engine/12#0",
+"Steam_engine/38#0"
+],
+"hybrid+rerank": [
+"Steam_engine/3#0",
+"Steam_engine/42#0",
+"Steam_engine/26#0",
+"Steam_engine/17#0",
+"Steam_engine/0#0",
+"Steam_engine/38#0",
+"Steam_engine/29#0",
+"Steam_engine/33#0",
+"Steam_engine/8#0",
+"Steam_engine/6#0"
+]
+},
+"571c83f3dd7acb1400e4c0db": {
+"bm25": [
+"Oxygen/10#0",
+"Oxygen/0#0",
+"Oxygen/12#0",
+"Force/36#0",
+"Force/21#0",
+"Oxygen/8#0",
+"Oxygen/38#0",
+"Oxygen/15#0",
+"Construction/17#0",
+"University_of_Chicago/24#0"
+],
+"embedding": [
+"Oxygen/10#0",
+"Oxygen/15#0",
+"Oxygen/12#0",
+"Oxygen/24#0",
+"Oxygen/21#0",
+"Oxygen/0#0",
+"Oxygen/14#0",
+"Oxygen/35#0",
+"Oxygen/1#0",
+"Oxygen/26#0"
+],
+"hybrid": [
+"Oxygen/10#0",
+"Oxygen/12#0",
+"Oxygen/0#0",
+"Oxygen/15#0",
+"Oxygen/38#0",
+"Oxygen/21#0",
+"Oxygen/24#0",
+"Oxygen/8#0",
+"Oxygen/30#0",
+"Oxygen/25#0"
+],
+"hybrid+rerank": [
+"Oxygen/10#0",
+"Oxygen/12#0",
+"Oxygen/0#0",
+"Oxygen/15#0",
+"Oxygen/24#0",
+"Oxygen/35#0",
+"Oxygen/21#0",
+"Oxygen/38#0",
+"Oxygen/26#0",
+"Oxygen/31#0"
+]
+},
+"572869b84b864d19001649b1": {
+"bm25": [
+"University_of_Chicago/5#0",
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/32#0",
+"University_of_Chicago/21#0",
+"Yuan_dynasty/26#0",
+"Normans/7#0",
+"French_and_Indian_War/25#0",
+"Yuan_dynasty/15#0",
+"French_and_Indian_War/45#0",
+"Normans/16#0"
+],
+"embedding": [
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/43#0",
+"Yuan_dynasty/7#0",
+"Economic_inequality/16#0",
+"Yuan_dynasty/44#0",
+"Economic_inequality/15#0",
+"Yuan_dynasty/40#0",
+"Yuan_dynasty/27#0",
+"Islamism/2#0",
+"Imperialism/6#0"
+],
+"hybrid": [
+"Yuan_dynasty/8#0",
+"University_of_Chicago/5#0",
+"Yuan_dynasty/43#0",
+"Yuan_dynasty/44#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/30#0",
+"University_of_Chicago/6#0",
+"University_of_Chicago/14#0",
+"Yuan_dynasty/40#0",
+"Yuan_dynasty/13#0"
+],
+"hybrid+rerank": [
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/27#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/40#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/10#0",
+"Yuan_dynasty/6#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/3#0"
+]
+},
+"572751b4708984140094dc1b": {
+"bm25": [
+"Construction/14#0",
+"European_Union_law/20#0",
+"Force/11#0",
+"European_Union_law/13#0",
+"Force/4#0",
+"Ctenophora/5#0",
+"Force/41#0",
+"Economic_inequality/36#0",
+"Force/6#0",
+"Force/17#0"
+],
+"embedding": [
+"Construction/14#0",
+"European_Union_law/13#0",
+"European_Union_law/2#0",
+"Construction/16#0",
+"Construction/15#0",
+"Construction/17#0",
+"European_Union_law/0#0",
+"European_Union_law/17#0",
+"European_Union_law/3#0",
+"Construction/9#0"
+],
+"hybrid": [
+"Construction/14#0",
+"European_Union_law/13#0",
+"European_Union_law/20#0",
+"European_Union_law/17#0",
+"Construction/13#0",
+"European_Union_law/18#0",
+"Economic_inequality/36#0",
+"Force/11#0",
+"Force/12#0",
+"Computational_complexity_theory/1#0"
+],
+"hybrid+rerank": [
+"Construction/14#0",
+"European_Union_law/13#0",
+"European_Union_law/20#0",
+"European_Union_law/16#0",
+"European_Union_law/11#0",
+"Construction/5#0",
+"European_Union_law/14#0",
+"Economic_inequality/36#0",
+"Construction/13#0",
+"European_Union_law/17#0"
+]
+},
+"5728e5224b864d1900165035": {
+"bm25": [
+"Black_Death/14#0",
+"European_Union_law/37#0",
+"Immune_system/41#0",
+"Civil_disobedience/17#0",
+"Immune_system/11#0",
+"Force/7#0",
+"Civil_disobedience/12#0",
+"Steam_engine/13#0",
+"Normans/34#0",
+"Warsaw/28#0"
+],
+"embedding": [
+"Civil_disobedience/25#0",
+"European_Union_law/15#0",
+"Civil_disobedience/20#0",
+"Scottish_Parliament/26#0",
+"Scottish_Parliament/27#0",
+"European_Union_law/13#0",
+"Civil_disobedience/12#0",
+"European_Union_law/19#0",
+"Civil_disobedience/23#0",
+"European_Union_law/17#0"
+],
+"hybrid": [
+"Civil_disobedience/12#0",
+"Civil_disobedience/20#0",
+"European_Union_law/15#0",
+"European_Union_law/19#0",
+"Civil_disobedience/17#0",
+"Civil_disobedience/8#0",
+"European_Union_law/37#0",
+"European_Union_law/3#0",
+"European_Union_law/13#0",
+"European_Union_law/18#0"
+],
+"hybrid+rerank": [
+"Civil_disobedience/12#0",
+"European_Union_law/29#0",
+"Civil_disobedience/8#0",
+"European_Union_law/19#0",
+"European_Union_law/31#0",
+"European_Union_law/0#0",
+"Civil_disobedience/17#0",
+"Economic_inequality/42#0",
+"European_Union_law/10#0",
+"European_Union_law/3#0"
+]
+},
+"5711623e50c2381900b54aba": {
+"bm25": [
+"Steam_engine/38#0",
+"Steam_engine/3#0",
+"Steam_engine/0#0",
+"Force/15#0",
+"Sky_(United_Kingdom)/9#0",
+"Harvard_University/26#0",
+"Steam_engine/29#0",
+"Steam_engine/17#0",
+"Steam_engine/6#0",
+"Steam_engine/42#0"
+],
+"embedding": [
+"Steam_engine/38#0",
+"Steam_engine/42#0",
+"Steam_engine/3#0",
+"Steam_engine/6#0",
+"Steam_engine/0#0",
+"Steam_engine/17#0",
+"Steam_engine/21#0",
+"Steam_engine/45#0",
+"Steam_engine/32#0",
+"Steam_engine/26#0"
+],
+"hybrid": [
+"Steam_engine/38#0",
+"Steam_engine/3#0",
+"Steam_engine/0#0",
+"Steam_engine/42#0",
+"Steam_engine/6#0",
+"Steam_engine/17#0",
+"Steam_engine/45#0",
+"Steam_engine/30#0",
+"Steam_engine/21#0",
+"Steam_engine/29#0"
+],
+"hybrid+rerank": [
+"Steam_engine/38#0",
+"Steam_engine/6#0",
+"Steam_engine/3#0",
+"Steam_engine/42#0",
+"Steam_engine/0#0",
+"Steam_engine/17#0",
+"Steam_engine/21#0",
+"Steam_engine/45#0",
+"Steam_engine/26#0",
+"Steam_engine/29#0"
+]
+},
+"57293e221d046914007791d7": {
+"bm25": [
+"Oxygen/7#0",
+"Intergovernmental_Panel_on_Climate_Change/6#0",
+"Oxygen/19#0",
+"Amazon_rainforest/20#0",
+"Oxygen/18#0",
+"Oxygen/23#0",
+"Computational_complexity_theory/10#0",
+"Imperialism/3#0",
+"Force/33#0",
+"Amazon_rainforest/14#0"
+],
+"embedding": [
+"Intergovernmental_Panel_on_Climate_Change/6#0",
+"Amazon_rainforest/14#0",
+"Amazon_rainforest/20#0",
+"Oxygen/29#0",
+"Intergovernmental_Panel_on_Climate_Change/4#0",
+"Oxygen/23#0",
+"Amazon_rainforest/15#0",
+"Oxygen/27#0",
+"Intergovernmental_Panel_on_Climate_Change/20#0",
+"Economic_inequality/39#0"
+],
+"hybrid": [
+"Intergovernmental_Panel_on_Climate_Change/6#0",
+"Amazon_rainforest/20#0",
+"Amazon_rainforest/14#0",
+"Oxygen/23#0",
+"Oxygen/18#0",
+"Oxygen/7#0",
+"Amazon_rainforest/15#0",
+"Intergovernmental_Panel_on_Climate_Change/18#0",
+"Oxygen/27#0",
+"Intergovernmental_Panel_on_Climate_Change/10#0"
+],
+"hybrid+rerank": [
+"Intergovernmental_Panel_on_Climate_Change/6#0",
+"Amazon_rainforest/20#0",
+"Amazon_rainforest/14#0",
+"Economic_inequality/39#0",
+"Amazon_rainforest/15#0",
+"Oxygen/7#0",
+"Oxygen/18#0",
+"Amazon_rainforest/18#0",
+"Oxygen/0#0",
+"Intergovernmental_Panel_on_Climate_Change/0#0"
+]
+},
+"57300f8504bcaa1900d770d5": {
+"bm25": [
+"Islamism/20#0",
+"Islamism/21#0",
+"Islamism/32#0",
+"Islamism/27#0",
+"Islamism/6#0",
+"1973_oil_crisis/6#0",
+"1973_oil_crisis/17#0",
+"Islamism/11#0",
+"Islamism/28#0",
+"Civil_disobedience/17#0"
+],
+"embedding": [
+"Islamism/20#0",
+"Islamism/7#0",
+"1973_oil_crisis/17#0",
+"Islamism/21#0",
+"1973_oil_crisis/6#0",
+"Islamism/24#0",
+"Islamism/17#0",
+"Islamism/33#0",
+"Islamism/1#0",
+"Islamism/32#0"
+],
+"hybrid": [
+"Islamism/20#0",
+"Islamism/21#0",
+"1973_oil_crisis/17#0",
+"1973_oil_crisis/6#0",
+"Islamism/32#0",
+"Islamism/27#0",
+"Islamism/7#0",
+"Islamism/6#0",
+"Islamism/28#0",
+"Islamism/5#0"
+],
+"hybrid+rerank": [
+"Islamism/20#0",
+"Islamism/21#0",
+"Islamism/27#0",
+"1973_oil_crisis/17#0",
+"Islamism/32#0",
+"1973_oil_crisis/6#0",
+"Islamism/6#0",
+"Islamism/7#0",
+"Islamism/28#0",
+"Islamism/5#0"
+]
+},
+"571c8539dd7acb1400e4c0e4": {
+"bm25": [
+"Oxygen/11#0",
+"Oxygen/3#0",
+"University_of_Chicago/19#0",
+"Oxygen/14#0",
+"European_Union_law/11#0",
+"Amazon_rainforest/6#0",
+"Oxygen/22#0",
+"Huguenot/23#0",
+"Oxygen/1#0",
+"Oxygen/8#0"
+],
+"embedding": [
+"Oxygen/3#0",
+"Oxygen/11#0",
+"Oxygen/16#0",
+"Oxygen/19#0",
+"Oxygen/2#0",
+"Oxygen/8#0",
+"Oxygen/28#0",
+"Oxygen/4#0",
+"Oxygen/15#0",
+"Oxygen/9#0"
+],
+"hybrid": [
+"Oxygen/3#0",
+"Oxygen/11#0",
+"Oxygen/8#0",
+"Oxygen/16#0",
+"Oxygen/28#0",
+"Oxygen/14#0",
+"Oxygen/19#0",
+"Amazon_rainforest/6#0",
+"University_of_Chicago/19#0",
+"Oxygen/1#0"
+],
+"hybrid+rerank": [
+"Oxygen/11#0",
+"Oxygen/3#0",
+"Oxygen/16#0",
+"Oxygen/19#0",
+"Oxygen/28#0",
+"Oxygen/8#0",
+"Oxygen/0#0",
+"Oxygen/14#0",
+"Amazon_rainforest/6#0",
+"Oxygen/25#0"
+]
+},
+"573004bf947a6a140053cf57": {
+"bm25": [
+"Islamism/15#0",
+"Islamism/2#0",
+"Islamism/14#0",
+"Islamism/25#0",
+"Imperialism/35#0",
+"Fresno,_California/2#0",
+"Ctenophora/28#0",
+"Force/7#0",
+"Warsaw/36#0",
+"Warsaw/48#0"
+],
+"embedding": [
+"Islamism/22#0",
+"Islamism/14#0",
+"Islamism/13#0",
+"Islamism/25#0",
+"Normans/10#0",
+"Islamism/8#0",
+"Normans/15#0",
+"Civil_disobedience/11#0",
+"Normans/33#0",
+"Imperialism/31#0"
+],
+"hybrid": [
+"Islamism/14#0",
+"Islamism/25#0",
+"Islamism/2#0",
+"Islamism/22#0",
+"Islamism/15#0",
+"Islamism/8#0",
+"Islamism/13#0",
+"Imperialism/35#0",
+"Civil_disobedience/0#0",
+"Imperialism/26#0"
+],
+"hybrid+rerank": [
+"Islamism/15#0",
+"Islamism/14#0",
+"Islamism/25#0",
+"Islamism/2#0",
+"Islamism/13#0",
+"Islamism/22#0",
+"Islamism/29#0",
+"Islamism/8#0",
+"Islamism/31#0",
+"Imperialism/36#0"
+]
+},
+"572881704b864d1900164a52": {
+"bm25": [
+"Yuan_dynasty/36#0",
+"Yuan_dynasty/37#0",
+"Yuan_dynasty/28#0",
+"Yuan_dynasty/40#0",
+"French_and_Indian_War/36#0",
+"Yuan_dynasty/26#0",
+"Pharmacy/0#0",
+"Black_Death/1#0",
+"Yuan_dynasty/13#0",
+"Pharmacy/5#0"
+],
+"embedding": [
+"Yuan_dynasty/36#0",
+"Yuan_dynasty/37#0",
+"Yuan_dynasty/35#0",
+"Black_Death/1#0",
+"Yuan_dynasty/22#0",
+"Yuan_dynasty/23#0",
+"Black_Death/3#0",
+"Black_Death/7#0",
+"Black_Death/2#0",
+"Black_Death/4#0"
+],
+"hybrid": [
+"Yuan_dynasty/36#0",
+"Yuan_dynasty/37#0",
+"Black_Death/1#0",
+"Black_Death/3#0",
+"Yuan_dynasty/28#0",
+"Pharmacy/5#0",
+"Yuan_dynasty/40#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/35#0",
+"Pharmacy/0#0"
+],
+"hybrid+rerank": [
+"Yuan_dynasty/36#0",
+"Yuan_dynasty/37#0",
+"Black_Death/1#0",
+"Yuan_dynasty/22#0",
+"Yuan_dynasty/23#0",
+"Black_Death/3#0",
+"Pharmacy/5#0",
+"Black_Death/4#0",
+"French_and_Indian_War/36#0",
+"Yuan_dynasty/35#0"
+]
+},
+"571163172419e314009555e9": {
+"bm25": [
+"Steam_engine/40#0",
+"Steam_engine/37#0",
+"Steam_engine/39#0",
+"Steam_engine/7#0",
+"Steam_engine/30#0",
+"Steam_engine/24#0",
+"Steam_engine/36#0",
+"Steam_engine/12#0",
+"Steam_engine/26#0",
+"Steam_engine/11#0"
+],
+"embedding": [
+"Steam_engine/40#0",
+"Steam_engine/24#0",
+"Steam_engine/7#0",
+"Steam_engine/12#0",
+"Steam_engine/35#0",
+"Steam_engine/10#0",
+"Steam_engine/21#0",
+"Steam_engine/43#0",
+"Steam_engine/0#0",
+"Steam_engine/39#0"
+],
+"hybrid": [
+"Steam_engine/40#0",
+"Steam_engine/7#0",
+"Steam_engine/24#0",
+"Steam_engine/12#0",
+"Steam_engine/39#0",
+"Steam_engine/37#0",
+"Steam_engine/30#0",
+"Steam_engine/21#0",
+"Steam_engine/43#0",
+"Steam_engine/28#0"
+],
+"hybrid+rerank": [
+"Steam_engine/40#0",
+"Steam_engine/24#0",
+"Steam_engine/37#0",
+"Steam_engine/7#0",
+"Steam_engine/39#0",
+"Steam_engine/36#0",
+"Steam_engine/12#0",
+"Steam_engine/30#0",
+"Steam_engine/26#0",
+"Steam_engine/10#0"
+]
+},
+"57286bb84b864d19001649c8": {
+"bm25": [
+"Economic_inequality/32#0",
+"Yuan_dynasty/10#0",
+"Yuan_dynasty/3#0",
+"Warsaw/36#0",
+"Huguenot/17#0",
+"Imperialism/2#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/26#0",
+"Huguenot/23#0",
+"Warsaw/8#0"
+],
+"embedding": [
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/10#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/22#0",
+"Economic_inequality/15#0",
+"Imperialism/16#0",
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/13#0"
+],
+"hybrid": [
+"Yuan_dynasty/10#0",
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/12#0",
+"Yuan_dynasty/40#0",
+"Yuan_dynasty/14#0"
+],
+"hybrid+rerank": [
+"Yuan_dynasty/10#0",
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/12#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/27#0",
+"Yuan_dynasty/6#0"
+]
+},
+"572f6a0ba23a5019007fc5eb": {
+"bm25": [
+"Rhine/12#0",
+"Rhine/9#0",
+"Rhine/15#0",
+"Rhine/14#0",
+"Rhine/38#0",
+"Rhine/3#0",
+"Computational_complexity_theory/2#0",
+"Rhine/17#0",
+"Private_school/3#0",
+"Huguenot/36#0"
+],
+"embedding": [
+"Rhine/16#0",
+"Rhine/12#0",
+"Rhine/20#0",
+"Rhine/7#0",
+"Rhine/5#0",
+"Rhine/18#0",
+"Rhine/9#0",
+"Rhine/17#0",
+"Rhine/3#0",
+"Rhine/8#0"
+],
+"hybrid": [
+"Rhine/12#0",
+"Rhine/9#0",
+"Rhine/16#0",
+"Rhine/15#0",
+"Rhine/20#0",
+"Rhine/3#0",
+"Rhine/17#0",
+"Rhine/7#0",
+"Rhine/5#0",
+"Rhine/38#0"
+],
+"hybrid+rerank": [
+"Rhine/12#0",
+"Rhine/7#0",
+"Rhine/15#0",
+"Rhine/0#0",
+"Rhine/17#0",
+"Rhine/8#0",
+"Rhine/3#0",
+"Rhine/20#0",
+"Rhine/16#0",
+"Rhine/9#0"
+]
+},
+"5725ca4389a1e219009abeb4": {
+"bm25": [
+"European_Union_law/3#0",
+"European_Union_law/1#0",
+"European_Union_law/23#0",
+"European_Union_law/20#0",
+"European_Union_law/2#0",
+"European_Union_law/28#0",
+"European_Union_law/10#0",
+"European_Union_law/21#0",
+"European_Union_law/18#0",
+"European_Union_law/22#0"
+],
+"embedding": [
+"European_Union_law/3#0",
+"European_Union_law/1#0",
+"European_Union_law/4#0",
+"European_Union_law/0#0",
+"European_Union_law/2#0",
+"European_Union_law/28#0",
+"European_Union_law/27#0",
+"European_Union_law/18#0",
+"European_Union_law/13#0",
+"European_Union_law/22#0"
+],
+"hybrid": [
+"European_Union_law/3#0",
+"European_Union_law/1#0",
+"European_Union_law/2#0",
+"European_Union_law/28#0",
+"European_Union_law/0#0",
+"European_Union_law/23#0",
+"European_Union_law/18#0",
+"European_Union_law/4#0",
+"European_Union_law/22#0",
+"European_Union_law/27#0"
+],
+"hybrid+rerank": [
+"European_Union_law/3#0",
+"European_Union_law/1#0",
+"European_Union_law/0#0",
+"European_Union_law/23#0",
+"European_Union_law/13#0",
+"European_Union_law/2#0",
+"European_Union_law/22#0",
+"European_Union_law/18#0",
+"European_Union_law/4#0",
+"European_Union_law/30#0"
+]
+},
+"5705e33f52bb891400689650": {
+"bm25": [
+"Southern_California/1#0",
+"Rhine/19#0",
+"Rhine/18#0",
+"Jacksonville,_Florida/3#0",
+"Fresno,_California/9#0",
+"Southern_California/22#0",
+"Rhine/16#0",
+"Warsaw/36#0",
+"Ctenophora/13#0",
+"Rhine/0#0"
+],
+"embedding": [
+"Southern_California/1#0",
+"Southern_California/14#0",
+"Southern_California/3#0",
+"Southern_California/22#0",
+"Southern_California/17#0",
+"Southern_California/15#0",
+"Southern_California/9#0",
+"Southern_California/2#0",
+"Rhine/3#0",
+"Yuan_dynasty/46#0"
+],
+"hybrid": [
+"Southern_California/1#0",
+"Southern_California/22#0",
+"Rhine/19#0",
+"Southern_California/3#0",
+"Jacksonville,_Florida/3#0",
+"Southern_California/14#0",
+"Rhine/3#0",
+"Rhine/16#0",
+"Rhine/4#0",
+"Southern_California/9#0"
+],
+"hybrid+rerank": [
+"Southern_California/1#0",
+"Southern_California/14#0",
+"Rhine/19#0",
+"Southern_California/22#0",
+"Southern_California/3#0",
+"Rhine/0#0",
+"Warsaw/23#0",
+"Rhine/3#0",
+"Rhine/6#0",
+"Jacksonville,_Florida/1#0"
+]
+},
+"57300bf504bcaa1900d77088": {
+"bm25": [
+"Rhine/14#0",
+"Rhine/25#0",
+"Rhine/27#0",
+"Ctenophora/28#0",
+"Islamism/5#0",
+"Rhine/40#0",
+"Rhine/42#0",
+"Rhine/2#0",
+"Rhine/38#0",
+"Rhine/39#0"
+],
+"embedding": [
+"Rhine/42#0",
+"Rhine/39#0",
+"Rhine/35#0",
+"Rhine/38#0",
+"Rhine/0#0",
+"Rhine/36#0",
+"Rhine/40#0",
+"Rhine/11#0",
+"Rhine/26#0",
+"Rhine/8#0"
+],
+"hybrid": [
+"Rhine/42#0",
+"Rhine/39#0",
+"Rhine/38#0",
+"Rhine/40#0",
+"Rhine/25#0",
+"Rhine/35#0",
+"Rhine/27#0",
+"Rhine/2#0",
+"Rhine/14#0",
+"Rhine/36#0"
+],
+"hybrid+rerank": [
+"Rhine/42#0",
+"Rhine/40#0",
+"Rhine/39#0",
+"Rhine/11#0",
+"Rhine/35#0",
+"Rhine/14#0",
+"Rhine/25#0",
+"Rhine/43#0",
+"Rhine/8#0",
+"Rhine/38#0"
+]
+},
+"572f60f4947a6a140053c8ee": {
+"bm25": [
+"Rhine/9#0",
+"Rhine/36#0",
+"Rhine/25#0",
+"Rhine/38#0",
+"Rhine/3#0",
+"Rhine/15#0",
+"Rhine/5#0",
+"Rhine/6#0",
+"Rhine/40#0",
+"Rhine/35#0"
+],
+"embedding": [
+"Rhine/2#0",
+"Rhine/12#0",
+"Rhine/8#0",
+"Rhine/9#0",
+"Rhine/3#0",
+"Rhine/11#0",
+"Rhine/36#0",
+"Rhine/0#0",
+"Rhine/6#0",
+"Rhine/14#0"
+],
+"hybrid": [
+"Rhine/9#0",
+"Rhine/36#0",
+"Rhine/3#0",
+"Rhine/6#0",
+"Rhine/2#0",
+"Rhine/15#0",
+"Rhine/25#0",
+"Rhine/12#0",
+"Rhine/39#0",
+"Rhine/8#0"
+],
+"hybrid+rerank": [
+"Rhine/9#0",
+"Rhine/11#0",
+"Rhine/36#0",
+"Rhine/10#0",
+"Rhine/2#0",
+"Rhine/3#0",
+"Rhine/8#0",
+"Rhine/0#0",
+"Rhine/6#0",
+"Rhine/35#0"
+]
+},
+"57379ed81c456719005744d5": {
+"bm25": [
+"Force/41#0",
+"Force/35#0",
+"Force/1#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/12#0",
+"Force/13#0",
+"Computational_complexity_theory/2#0",
+"Force/11#0",
+"Force/22#0",
+"Private_school/19#0"
+],
+"embedding": [
+"Force/15#0",
+"Force/12#0",
+"Force/35#0",
+"Force/36#0",
+"Force/41#0",
+"Force/10#0",
+"Force/11#0",
+"Force/21#0",
+"Force/18#0",
+"Force/25#0"
+],
+"hybrid": [
+"Force/35#0",
+"Force/41#0",
+"Force/1#0",
+"Force/11#0",
+"Force/12#0",
+"Force/13#0",
+"Force/22#0",
+"Force/43#0",
+"Force/18#0",
+"Force/10#0"
+],
+"hybrid+rerank": [
+"Force/35#0",
+"Force/41#0",
+"Force/1#0",
+"Force/10#0",
+"Force/21#0",
+"Force/43#0",
+"Force/12#0",
+"Force/37#0",
+"Force/22#0",
+"Force/13#0"
+]
+},
+"5737a25ac3c5551400e51f53": {
+"bm25": [
+"Force/37#0",
+"Force/42#0",
+"Force/11#0",
+"Force/34#0",
+"Force/13#0",
+"Force/20#0",
+"Force/33#0",
+"French_and_Indian_War/22#0",
+"Force/10#0",
+"Force/39#0"
+],
+"embedding": [
+"Force/34#0",
+"Force/12#0",
+"Force/21#0",
+"Force/18#0",
+"Force/36#0",
+"Force/10#0",
+"Force/20#0",
+"Force/32#0",
+"Force/15#0",
+"Force/41#0"
+],
+"hybrid": [
+"Force/34#0",
+"Force/20#0",
+"Force/10#0",
+"Force/42#0",
+"Force/13#0",
+"Force/11#0",
+"Force/37#0",
+"Force/21#0",
+"Force/18#0",
+"Force/33#0"
+],
+"hybrid+rerank": [
+"Force/34#0",
+"Force/37#0",
+"Force/42#0",
+"Force/33#0",
+"Force/20#0",
+"Force/21#0",
+"Force/39#0",
+"Force/41#0",
+"Force/12#0",
+"Force/11#0"
+]
+},
+"56e16182e3433e1400422e28": {
+"bm25": [
+"Computational_complexity_theory/0#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/34#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/47#0",
+"Computational_complexity_theory/5#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/41#0",
+"Computational_complexity_theory/1#0"
+],
+"embedding": [
+"Computational_complexity_theory/0#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/4#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/25#0",
+"Computational_complexity_theory/3#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/31#0",
+"Computational_complexity_theory/29#0",
+"Computational_complexity_theory/33#0"
+],
+"hybrid": [
+"Computational_complexity_theory/0#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/5#0",
+"Computational_complexity_theory/34#0",
+"Computational_complexity_theory/47#0",
+"Computational_complexity_theory/4#0"
+],
+"hybrid+rerank": [
+"Computational_complexity_theory/0#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/3#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/41#0"
+]
+},
+"56e1b169cd28a01900c67a75": {
+"bm25": [
+"Computational_complexity_theory/15#0",
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/13#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/45#0"
+],
+"embedding": [
+"Computational_complexity_theory/15#0",
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/13#0",
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/43#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/45#0",
+"Computational_complexity_theory/26#0"
+],
+"hybrid": [
+"Computational_complexity_theory/15#0",
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/13#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/43#0",
+"Computational_complexity_theory/45#0"
+],
+"hybrid+rerank": [
+"Computational_complexity_theory/15#0",
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/13#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/26#0",
+"Computational_complexity_theory/43#0"
+]
+},
+"56de49a8cffd8e1900b4b7a9": {
+"bm25": [
+"Normans/29#0",
+"European_Union_law/33#0",
+"Pharmacy/24#0",
+"Civil_disobedience/16#0",
+"Victoria_(Australia)/20#0",
+"European_Union_law/22#0",
+"1973_oil_crisis/20#0",
+"1973_oil_crisis/18#0",
+"1973_oil_crisis/11#0",
+"European_Union_law/23#0"
+],
+"embedding": [
+"Sky_(United_Kingdom)/15#0",
+"Civil_disobedience/11#0",
+"Economic_inequality/36#0",
+"European_Union_law/32#0",
+"Normans/29#0",
+"European_Union_law/23#0",
+"European_Union_law/36#0",
+"European_Union_law/22#0",
+"Harvard_University/15#0",
+"Civil_disobedience/18#0"
+],
+"hybrid": [
+"Normans/29#0",
+"Sky_(United_Kingdom)/15#0",
+"European_Union_law/22#0",
+"European_Union_law/23#0",
+"European_Union_law/33#0",
+"European_Union_law/36#0",
+"Warsaw/33#0",
+"European_Union_law/21#0",
+"Civil_disobedience/18#0",
+"Civil_disobedience/11#0"
+],
+"hybrid+rerank": [
+"Normans/29#0",
+"Sky_(United_Kingdom)/15#0",
+"Packet_switching/14#0",
+"European_Union_law/23#0",
+"European_Union_law/21#0",
+"European_Union_law/36#0",
+"European_Union_law/22#0",
+"Warsaw/33#0",
+"European_Union_law/33#0",
+"Sky_(United_Kingdom)/17#0"
+]
+},
+"573007fab2c2fd140056876e": {
+"bm25": [
+"Rhine/36#0",
+"Rhine/25#0",
+"Rhine/38#0",
+"Rhine/9#0",
+"Rhine/0#0",
+"Rhine/10#0",
+"Rhine/20#0",
+"Rhine/26#0",
+"Rhine/5#0",
+"Rhine/6#0"
+],
+"embedding": [
+"Rhine/36#0",
+"Rhine/9#0",
+"Rhine/8#0",
+"Rhine/0#0",
+"Rhine/15#0",
+"Rhine/26#0",
+"Rhine/3#0",
+"Rhine/6#0",
+"Rhine/12#0",
+"Rhine/39#0"
+],
+"hybrid": [
+"Rhine/36#0",
+"Rhine/9#0",
+"Rhine/0#0",
+"Rhine/26#0",
+"Rhine/25#0",
+"Rhine/15#0",
+"Rhine/6#0",
+"Rhine/5#0",
+"Rhine/39#0",
+"Rhine/35#0"
+],
+"hybrid+rerank": [
+"Rhine/36#0",
+"Rhine/38#0",
+"Rhine/25#0",
+"Rhine/9#0",
+"Rhine/0#0",
+"Rhine/35#0",
+"Rhine/10#0",
+"Rhine/6#0",
+"Rhine/40#0",
+"Rhine/15#0"
+]
+},
+"57115bf350c2381900b54a96": {
+"bm25": [
+"Steam_engine/28#0",
+"Steam_engine/24#0",
+"Steam_engine/36#0",
+"Steam_engine/38#0",
+"Steam_engine/16#0",
+"Steam_engine/12#0",
+"Steam_engine/26#0",
+"Steam_engine/10#0",
+"Steam_engine/29#0",
+"Construction/7#0"
+],
+"embedding": [
+"Steam_engine/28#0",
+"Steam_engine/24#0",
+"Steam_engine/35#0",
+"Steam_engine/0#0",
+"Steam_engine/23#0",
+"Steam_engine/22#0",
+"Steam_engine/41#0",
+"Steam_engine/12#0",
+"Steam_engine/10#0",
+"Steam_engine/40#0"
+],
+"hybrid": [
+"Steam_engine/28#0",
+"Steam_engine/24#0",
+"Steam_engine/12#0",
+"Steam_engine/10#0",
+"Steam_engine/40#0",
+"Steam_engine/39#0",
+"Steam_engine/26#0",
+"Steam_engine/23#0",
+"Steam_engine/36#0",
+"Steam_engine/16#0"
+],
+"hybrid+rerank": [
+"Steam_engine/28#0",
+"Steam_engine/24#0",
+"Steam_engine/22#0",
+"Steam_engine/7#0",
+"Steam_engine/10#0",
+"Steam_engine/23#0",
+"Steam_engine/8#0",
+"Steam_engine/39#0",
+"Steam_engine/26#0",
+"Steam_engine/21#0"
+]
+},
+"5ad25f29d7d075001a428f60": {
+"bm25": [
+"Huguenot/12#0",
+"Private_school/25#0",
+"Huguenot/38#0",
+"French_and_Indian_War/19#0",
+"Economic_inequality/37#0",
+"Amazon_rainforest/3#0",
+"University_of_Chicago/29#0",
+"Huguenot/19#0",
+"Huguenot/5#0",
+"Economic_inequality/21#0"
+],
+"embedding": [
+"Huguenot/12#0",
+"Huguenot/5#0",
+"Huguenot/38#0",
+"Rhine/43#0",
+"Jacksonville,_Florida/14#0",
+"Jacksonville,_Florida/1#0",
+"French_and_Indian_War/19#0",
+"Huguenot/27#0",
+"Rhine/15#0",
+"French_and_Indian_War/8#0"
+],
+"hybrid": [
+"Huguenot/12#0",
+"Huguenot/38#0",
+"Huguenot/5#0",
+"French_and_Indian_War/19#0",
+"French_and_Indian_War/34#0",
+"French_and_Indian_War/12#0",
+"French_and_Indian_War/2#0",
+"French_and_Indian_War/30#0",
+"French_and_Indian_War/8#0",
+"French_and_Indian_War/9#0"
+],
+"hybrid+rerank": [
+"Huguenot/12#0",
+"Huguenot/38#0",
+"French_and_Indian_War/12#0",
+"Huguenot/5#0",
+"Jacksonville,_Florida/14#0",
+"Private_school/25#0",
+"French_and_Indian_War/19#0",
+"Rhine/43#0",
+"French_and_Indian_War/34#0",
+"Jacksonville,_Florida/9#0"
+]
+},
+"5a25fa34c93d92001a400370": {
+"bm25": [
+"Construction/21#0",
+"Warsaw/32#0",
+"Harvard_University/14#0",
+"Harvard_University/16#0",
+"Construction/20#0",
+"Harvard_University/22#0",
+"University_of_Chicago/10#0",
+"University_of_Chicago/8#0",
+"European_Union_law/2#0",
+"Construction/9#0"
+],
+"embedding": [
+"Construction/21#0",
+"Construction/20#0",
+"Construction/19#0",
+"Construction/3#0",
+"Construction/4#0",
+"European_Union_law/26#0",
+"Construction/0#0",
+"Black_Death/17#0",
+"European_Union_law/24#0",
+"Economic_inequality/24#0"
+],
+"hybrid": [
+"Construction/21#0",
+"Construction/20#0",
+"Construction/19#0",
+"Economic_inequality/24#0",
+"Construction/9#0",
+"Construction/3#0",
+"Construction/4#0",
+"European_Union_law/24#0",
+"Construction/0#0",
+"Oxygen/40#0"
+],
+"hybrid+rerank": [
+"Construction/21#0",
+"Construction/20#0",
+"Construction/19#0",
+"Construction/0#0",
+"Economic_inequality/24#0",
+"Oxygen/40#0",
+"European_Union_law/37#0",
+"Construction/3#0",
+"European_Union_law/14#0",
+"European_Union_law/24#0"
+]
+},
+"5a6659d3846392001a1e1b0f": {
+"bm25": [
+"Civil_disobedience/11#0",
+"Civil_disobedience/5#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/24#0",
+"Civil_disobedience/10#0",
+"Civil_disobedience/2#0",
+"Civil_disobedience/22#0",
+"Civil_disobedience/7#0",
+"University_of_Chicago/7#0",
+"Civil_disobedience/21#0"
+],
+"embedding": [
+"Civil_disobedience/5#0",
+"Civil_disobedience/7#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/12#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/15#0",
+"Civil_disobedience/16#0",
+"Civil_disobedience/4#0",
+"Civil_disobedience/3#0"
+],
+"hybrid": [
+"Civil_disobedience/5#0",
+"Civil_disobedience/9#0",
+"Civil_disobedience/11#0",
+"Civil_disobedience/7#0",
+"Civil_disobedience/24#0",
+"Civil_disobedience/10#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/3#0",
+"Civil_disobedience/4#0",
+"Civil_disobedience/8#0"
+],
+"hybrid+rerank": [
+"Civil_disobedience/11#0",
+"Civil_disobedience/5#0",
+"Civil_disobedience/24#0",
+"Civil_disobedience/14#0",
+"Civil_disobedience/15#0",
+"Civil_disobedience/21#0",
+"Civil_disobedience/13#0",
+"Civil_disobedience/3#0",
+"Civil_disobedience/8#0",
+"Civil_disobedience/22#0"
+]
+},
+"5ad24e85d7d075001a428c52": {
+"bm25": [
+"Huguenot/5#0",
+"Huguenot/9#0",
+"Huguenot/17#0",
+"Huguenot/19#0",
+"French_and_Indian_War/36#0",
+"French_and_Indian_War/24#0",
+"French_and_Indian_War/41#0",
+"Huguenot/8#0",
+"Huguenot/21#0",
+"Huguenot/6#0"
+],
+"embedding": [
+"Huguenot/11#0",
+"Huguenot/13#0",
+"Huguenot/25#0",
+"Huguenot/17#0",
+"Huguenot/0#0",
+"Huguenot/24#0",
+"Huguenot/33#0",
+"Huguenot/19#0",
+"Huguenot/6#0",
+"Huguenot/39#0"
+],
+"hybrid": [
+"Huguenot/17#0",
+"Huguenot/19#0",
+"Huguenot/11#0",
+"Huguenot/25#0",
+"Huguenot/9#0",
+"Huguenot/8#0",
+"Huguenot/6#0",
+"Huguenot/0#0",
+"Huguenot/5#0",
+"Huguenot/24#0"
+],
+"hybrid+rerank": [
+"Huguenot/25#0",
+"Huguenot/8#0",
+"Huguenot/0#0",
+"Huguenot/20#0",
+"Huguenot/11#0",
+"Huguenot/17#0",
+"Huguenot/19#0",
+"Huguenot/30#0",
+"Huguenot/5#0",
+"Huguenot/6#0"
+]
+},
+"5ad56d3e5b96ef001a10ae87": {
+"bm25": [
+"Computational_complexity_theory/40#0",
+"Computational_complexity_theory/28#0",
+"Computational_complexity_theory/38#0",
+"Computational_complexity_theory/26#0",
+"Computational_complexity_theory/39#0",
+"Computational_complexity_theory/31#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/25#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/27#0"
+],
+"embedding": [
+"Computational_complexity_theory/40#0",
+"Computational_complexity_theory/26#0",
+"Computational_complexity_theory/23#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/25#0",
+"Computational_complexity_theory/28#0",
+"Computational_complexity_theory/29#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/18#0",
+"Computational_complexity_theory/38#0"
+],
+"hybrid": [
+"Computational_complexity_theory/40#0",
+"Computational_complexity_theory/26#0",
+"Computational_complexity_theory/28#0",
+"Computational_complexity_theory/38#0",
+"Computational_complexity_theory/25#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/23#0",
+"Computational_complexity_theory/39#0",
+"Computational_complexity_theory/31#0"
+],
+"hybrid+rerank": [
+"Computational_complexity_theory/40#0",
+"Computational_complexity_theory/38#0",
+"Computational_complexity_theory/26#0",
+"Computational_complexity_theory/28#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/39#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/31#0",
+"Computational_complexity_theory/25#0",
+"Computational_complexity_theory/14#0"
+]
+},
+"5ad14d8e645df0001a2d16b6": {
+"bm25": [
+"European_Union_law/25#0",
+"European_Union_law/24#0",
+"European_Union_law/23#0",
+"European_Union_law/19#0",
+"European_Union_law/26#0",
+"Islamism/25#0",
+"Harvard_University/13#0",
+"European_Union_law/22#0",
+"Yuan_dynasty/43#0",
+"Steam_engine/30#0"
+],
+"embedding": [
+"European_Union_law/25#0",
+"European_Union_law/24#0",
+"Private_school/18#0",
+"European_Union_law/22#0",
+"European_Union_law/26#0",
+"European_Union_law/23#0",
+"Imperialism/19#0",
+"Private_school/19#0",
+"French_and_Indian_War/44#0",
+"European_Union_law/33#0"
+],
+"hybrid": [
+"European_Union_law/25#0",
+"European_Union_law/24#0",
+"European_Union_law/23#0",
+"European_Union_law/26#0",
+"European_Union_law/22#0",
+"Yuan_dynasty/43#0",
+"European_Union_law/15#0",
+"European_Union_law/33#0",
+"European_Union_law/12#0",
+"Islamism/25#0"
+],
+"hybrid+rerank": [
+"European_Union_law/25#0",
+"European_Union_law/24#0",
+"European_Union_law/26#0",
+"European_Union_law/23#0",
+"European_Union_law/4#0",
+"European_Union_law/22#0",
+"Islamism/25#0",
+"University_of_Chicago/5#0",
+"European_Union_law/33#0",
+"European_Union_law/12#0"
+]
+},
+"5ad01a6277cf76001a686a0c": {
+"bm25": [
+"Southern_California/2#0",
+"Southern_California/23#0",
+"Southern_California/21#0",
+"Southern_California/7#0",
+"Southern_California/9#0",
+"Economic_inequality/1#0",
+"Southern_California/22#0",
+"Southern_California/11#0",
+"Southern_California/0#0",
+"Southern_California/16#0"
+],
+"embedding": [
+"Southern_California/21#0",
+"Southern_California/23#0",
+"Southern_California/4#0",
+"Southern_California/2#0",
+"Southern_California/14#0",
+"Southern_California/22#0",
+"Southern_California/0#0",
+"Southern_California/24#0",
+"Southern_California/9#0",
+"Southern_California/20#0"
+],
+"hybrid": [
+"Southern_California/21#0",
+"Southern_California/23#0",
+"Southern_California/2#0",
+"Southern_California/22#0",
+"Southern_California/9#0",
+"Southern_California/0#0",
+"Southern_California/4#0",
+"Southern_California/24#0",
+"Southern_California/16#0",
+"Southern_California/1#0"
+],
+"hybrid+rerank": [
+"Southern_California/21#0",
+"Southern_California/23#0",
+"Southern_California/2#0",
+"Southern_California/22#0",
+"Southern_California/4#0",
+"Southern_California/24#0",
+"Southern_California/14#0",
+"Southern_California/0#0",
+"Southern_California/17#0",
+"Southern_California/7#0"
+]
+},
+"5acf8c4b77cf76001a6851bc": {
+"bm25": [
+"University_of_Chicago/11#0",
+"Harvard_University/11#0",
+"Harvard_University/2#0",
+"University_of_Chicago/8#0",
+"Construction/13#0",
+"University_of_Chicago/0#0",
+"Private_school/15#0",
+"Private_school/10#0",
+"Steam_engine/16#0",
+"Black_Death/20#0"
+],
+"embedding": [
+"University_of_Chicago/11#0",
+"Harvard_University/2#0",
+"University_of_Chicago/0#0",
+"Private_school/15#0",
+"University_of_Chicago/16#0",
+"Harvard_University/10#0",
+"Southern_California/34#0",
+"University_of_Chicago/1#0",
+"University_of_Chicago/13#0",
+"University_of_Chicago/10#0"
+],
+"hybrid": [
+"University_of_Chicago/11#0",
+"Harvard_University/2#0",
+"University_of_Chicago/0#0",
+"Private_school/15#0",
+"University_of_Chicago/8#0",
+"Southern_California/34#0",
+"Harvard_University/11#0",
+"University_of_Chicago/1#0",
+"Southern_California/27#0",
+"University_of_Chicago/16#0"
+],
+"hybrid+rerank": [
+"University_of_Chicago/11#0",
+"Harvard_University/11#0",
+"Harvard_University/2#0",
+"University_of_Chicago/0#0",
+"University_of_Chicago/8#0",
+"Southern_California/34#0",
+"Private_school/15#0",
+"University_of_Chicago/16#0",
+"University_of_Chicago/1#0",
+"University_of_Chicago/4#0"
+]
+},
+"5ad25553d7d075001a428d36": {
+"bm25": [
+"Oxygen/20#0",
+"Computational_complexity_theory/16#0",
+"Geology/19#0",
+"Huguenot/23#0",
+"Oxygen/41#0",
+"Warsaw/8#0",
+"Steam_engine/0#0",
+"Geology/20#0",
+"Oxygen/9#0",
+"University_of_Chicago/31#0"
+],
+"embedding": [
+"Oxygen/20#0",
+"Force/26#0",
+"University_of_Chicago/31#0",
+"Intergovernmental_Panel_on_Climate_Change/15#0",
+"Geology/20#0",
+"Geology/19#0",
+"Force/3#0",
+"Geology/14#0",
+"Force/0#0",
+"Oxygen/23#0"
+],
+"hybrid": [
+"Oxygen/20#0",
+"Geology/19#0",
+"University_of_Chicago/31#0",
+"Geology/20#0",
+"Oxygen/8#0",
+"University_of_Chicago/7#0",
+"Harvard_University/15#0",
+"Intergovernmental_Panel_on_Climate_Change/12#0",
+"Computational_complexity_theory/16#0",
+"Force/26#0"
+],
+"hybrid+rerank": [
+"Oxygen/20#0",
+"University_of_Chicago/31#0",
+"Geology/19#0",
+"Oxygen/41#0",
+"Force/26#0",
+"Geology/20#0",
+"Force/23#0",
+"Geology/14#0",
+"Oxygen/22#0",
+"Intergovernmental_Panel_on_Climate_Change/15#0"
+]
+},
+"5a2350d582b03a001a4aa774": {
+"bm25": [
+"Construction/16#0",
+"Economic_inequality/38#0",
+"Pharmacy/2#0",
+"Construction/1#0",
+"Oxygen/16#0",
+"Computational_complexity_theory/42#0",
+"Southern_California/9#0",
+"Economic_inequality/16#0",
+"Yuan_dynasty/35#0",
+"Steam_engine/21#0"
+],
+"embedding": [
+"Construction/9#0",
+"Construction/16#0",
+"Construction/8#0",
+"Construction/10#0",
+"Construction/17#0",
+"Construction/1#0",
+"Construction/5#0",
+"Construction/3#0",
+"Construction/4#0",
+"Construction/12#0"
+],
+"hybrid": [
+"Construction/16#0",
+"Construction/1#0",
+"Pharmacy/2#0",
+"Oxygen/16#0",
+"Computational_complexity_theory/1#0",
+"Construction/13#0",
+"Computational_complexity_theory/2#0",
+"Harvard_University/8#0",
+"Steam_engine/38#0",
+"Construction/9#0"
+],
+"hybrid+rerank": [
+"Construction/1#0",
+"Construction/16#0",
+"Pharmacy/2#0",
+"Construction/8#0",
+"Construction/10#0",
+"Construction/9#0",
+"Construction/5#0",
+"Oxygen/16#0",
+"Construction/3#0",
+"Steam_engine/38#0"
+]
+},
+"5a3e582e378766001a0025a1": {
+"bm25": [
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"Southern_California/12#0",
+"Economic_inequality/1#0",
+"Fresno,_California/12#0",
+"Construction/4#0",
+"Geology/6#0",
+"Private_school/10#0",
+"Immune_system/2#0",
+"Jacksonville,_Florida/10#0",
+"University_of_Chicago/0#0"
+],
+"embedding": [
+"Harvard_University/29#0",
+"Geology/8#0",
+"Geology/20#0",
+"Force/0#0",
+"Intergovernmental_Panel_on_Climate_Change/13#0",
+"Geology/9#0",
+"University_of_Chicago/31#0",
+"Intergovernmental_Panel_on_Climate_Change/15#0",
+"University_of_Chicago/19#0",
+"University_of_Chicago/35#0"
+],
+"hybrid": [
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"Geology/20#0",
+"Geology/9#0",
+"University_of_Chicago/31#0",
+"Immune_system/2#0",
+"Economic_inequality/33#0",
+"Intergovernmental_Panel_on_Climate_Change/14#0",
+"University_of_Chicago/20#0",
+"University_of_Chicago/33#0",
+"Private_school/10#0"
+],
+"hybrid+rerank": [
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"Computational_complexity_theory/44#0",
+"Geology/9#0",
+"University_of_Chicago/34#0",
+"Immune_system/2#0",
+"University_of_Chicago/31#0",
+"Intergovernmental_Panel_on_Climate_Change/14#0",
+"Harvard_University/29#0",
+"University_of_Chicago/20#0",
+"University_of_Chicago/14#0"
+]
+},
+"5ad4df065b96ef001a10a4f7": {
+"bm25": [
+"Immune_system/36#0",
+"Oxygen/25#0",
+"Immune_system/3#0",
+"Immune_system/44#0",
+"Immune_system/5#0",
+"Oxygen/9#0",
+"Oxygen/21#0",
+"Immune_system/42#0",
+"Immune_system/43#0",
+"Immune_system/16#0"
+],
+"embedding": [
+"Immune_system/38#0",
+"Immune_system/47#0",
+"Immune_system/3#0",
+"Immune_system/15#0",
+"Immune_system/0#0",
+"Immune_system/43#0",
+"Immune_system/5#0",
+"Immune_system/39#0",
+"Immune_system/44#0",
+"Immune_system/28#0"
+],
+"hybrid": [
+"Immune_system/3#0",
+"Immune_system/5#0",
+"Immune_system/44#0",
+"Immune_system/43#0",
+"Immune_system/38#0",
+"Immune_system/0#0",
+"Immune_system/15#0",
+"Immune_system/47#0",
+"Immune_system/36#0",
+"Immune_system/42#0"
+],
+"hybrid+rerank": [
+"Immune_system/36#0",
+"Immune_system/38#0",
+"Immune_system/3#0",
+"Immune_system/44#0",
+"Immune_system/5#0",
+"Immune_system/43#0",
+"Immune_system/27#0",
+"Immune_system/0#0",
+"Immune_system/16#0",
+"Immune_system/15#0"
+]
+},
+"5ad02ee077cf76001a686d58": {
+"bm25": [
+"Southern_California/12#0",
+"Southern_California/35#0",
+"Southern_California/6#0",
+"Southern_California/2#0",
+"Southern_California/26#0",
+"Southern_California/33#0",
+"Southern_California/4#0",
+"Southern_California/22#0",
+"Southern_California/23#0",
+"Southern_California/0#0"
+],
+"embedding": [
+"Southern_California/12#0",
+"Southern_California/10#0",
+"Southern_California/0#0",
+"Southern_California/9#0",
+"Southern_California/1#0",
+"Southern_California/4#0",
+"Southern_California/13#0",
+"Southern_California/33#0",
+"Southern_California/22#0",
+"Southern_California/14#0"
+],
+"hybrid": [
+"Southern_California/12#0",
+"Southern_California/0#0",
+"Southern_California/4#0",
+"Southern_California/10#0",
+"Southern_California/33#0",
+"Southern_California/2#0",
+"Southern_California/22#0",
+"Southern_California/35#0",
+"Southern_California/13#0",
+"Southern_California/23#0"
+],
+"hybrid+rerank": [
+"Southern_California/12#0",
+"Southern_California/0#0",
+"Southern_California/10#0",
+"Southern_California/9#0",
+"Southern_California/14#0",
+"Southern_California/2#0",
+"Southern_California/13#0",
+"Southern_California/22#0",
+"Southern_California/4#0",
+"Southern_California/20#0"
+]
+},
+"5ad11374645df0001a2d0c6e": {
+"bm25": [
+"European_Union_law/7#0",
+"European_Union_law/31#0",
+"European_Union_law/37#0",
+"Civil_disobedience/6#0",
+"Imperialism/15#0",
+"European_Union_law/9#0",
+"Computational_complexity_theory/15#0",
+"Civil_disobedience/24#0",
+"Ctenophora/28#0",
+"Warsaw/11#0"
+],
+"embedding": [
+"Scottish_Parliament/4#0",
+"European_Union_law/16#0",
+"European_Union_law/7#0",
+"1973_oil_crisis/10#0",
+"University_of_Chicago/7#0",
+"1973_oil_crisis/23#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/15#0",
+"Imperialism/19#0",
+"Intergovernmental_Panel_on_Climate_Change/14#0"
+],
+"hybrid": [
+"European_Union_law/7#0",
+"European_Union_law/37#0",
+"European_Union_law/9#0",
+"Civil_disobedience/24#0",
+"European_Union_law/6#0",
+"Civil_disobedience/6#0",
+"Scottish_Parliament/1#0",
+"European_Union_law/36#0",
+"Civil_disobedience/0#0",
+"Imperialism/15#0"
+],
+"hybrid+rerank": [
+"European_Union_law/7#0",
+"Scottish_Parliament/4#0",
+"European_Union_law/36#0",
+"European_Union_law/6#0",
+"European_Union_law/16#0",
+"Imperialism/15#0",
+"European_Union_law/31#0",
+"European_Union_law/13#0",
+"Scottish_Parliament/1#0",
+"European_Union_law/37#0"
+]
+},
+"5ad40346604f3c001a3ffd73": {
+"bm25": [
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/12#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/26#0",
+"Yuan_dynasty/15#0",
+"Yuan_dynasty/2#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/32#0"
+],
+"embedding": [
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/6#0",
+"Yuan_dynasty/10#0",
+"Yuan_dynasty/0#0",
+"Yuan_dynasty/20#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/1#0",
+"Yuan_dynasty/32#0"
+],
+"hybrid": [
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/12#0",
+"Yuan_dynasty/6#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/2#0",
+"Yuan_dynasty/32#0",
+"Yuan_dynasty/10#0"
+],
+"hybrid+rerank": [
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/12#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/14#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/6#0",
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/10#0"
+]
+},
+"5acfe78477cf76001a6863e6": {
+"bm25": [
+"Islamism/5#0",
+"French_and_Indian_War/11#0",
+"Islamism/6#0",
+"Huguenot/23#0",
+"Oxygen/13#0",
+"Islamism/21#0",
+"Victoria_(Australia)/3#0",
+"Islamism/1#0",
+"Rhine/25#0",
+"Islamism/20#0"
+],
+"embedding": [
+"Islamism/0#0",
+"Islamism/1#0",
+"Islamism/5#0",
+"Islamism/8#0",
+"Islamism/6#0",
+"Islamism/2#0",
+"Islamism/3#0",
+"Islamism/17#0",
+"Islamism/23#0",
+"Islamism/4#0"
+],
+"hybrid": [
+"Islamism/5#0",
+"Islamism/6#0",
+"Islamism/1#0",
+"Islamism/20#0",
+"Islamism/2#0",
+"Islamism/21#0",
+"Islamism/0#0",
+"Islamism/4#0",
+"Islamism/8#0",
+"Islamism/35#0"
+],
+"hybrid+rerank": [
+"Islamism/5#0",
+"Islamism/6#0",
+"Islamism/20#0",
+"Islamism/28#0",
+"Islamism/32#0",
+"Islamism/4#0",
+"Islamism/1#0",
+"Islamism/18#0",
+"Islamism/21#0",
+"Imperialism/30#0"
+]
+},
+"5ad4d2d65b96ef001a10a1f9": {
+"bm25": [
+"Immune_system/18#0",
+"Immune_system/17#0",
+"Immune_system/16#0",
+"Immune_system/26#0",
+"Immune_system/20#0",
+"Immune_system/14#0",
+"Immune_system/40#0",
+"Immune_system/15#0",
+"Immune_system/19#0",
+"Immune_system/30#0"
+],
+"embedding": [
+"Immune_system/16#0",
+"Immune_system/26#0",
+"Immune_system/17#0",
+"Immune_system/18#0",
+"Immune_system/14#0",
+"Immune_system/19#0",
+"Immune_system/40#0",
+"Immune_system/28#0",
+"Immune_system/20#0",
+"Immune_system/15#0"
+],
+"hybrid": [
+"Immune_system/16#0",
+"Immune_system/18#0",
+"Immune_system/17#0",
+"Immune_system/26#0",
+"Immune_system/14#0",
+"Immune_system/20#0",
+"Immune_system/40#0",
+"Immune_system/19#0",
+"Immune_system/15#0",
+"Immune_system/30#0"
+],
+"hybrid+rerank": [
+"Immune_system/18#0",
+"Immune_system/16#0",
+"Immune_system/17#0",
+"Immune_system/26#0",
+"Immune_system/40#0",
+"Immune_system/20#0",
+"Immune_system/14#0",
+"Immune_system/19#0",
+"Immune_system/12#0",
+"Immune_system/15#0"
+]
+},
+"5ad419f8604f3c001a400499": {
+"bm25": [
+"Steam_engine/15#0",
+"Steam_engine/18#0",
+"Steam_engine/41#0",
+"Oxygen/29#0",
+"Steam_engine/45#0",
+"Prime_number/23#0",
+"Steam_engine/40#0",
+"University_of_Chicago/9#0",
+"Steam_engine/22#0",
+"Economic_inequality/16#0"
+],
+"embedding": [
+"Steam_engine/41#0",
+"Steam_engine/18#0",
+"Steam_engine/45#0",
+"Steam_engine/22#0",
+"Steam_engine/9#0",
+"Steam_engine/0#0",
+"Steam_engine/23#0",
+"Steam_engine/15#0",
+"Steam_engine/34#0",
+"Economic_inequality/39#0"
+],
+"hybrid": [
+"Steam_engine/41#0",
+"Steam_engine/18#0",
+"Steam_engine/45#0",
+"Steam_engine/15#0",
+"Steam_engine/22#0",
+"Oxygen/29#0",
+"Steam_engine/0#0",
+"Steam_engine/23#0",
+"Steam_engine/9#0",
+"Steam_engine/40#0"
+],
+"hybrid+rerank": [
+"Steam_engine/41#0",
+"Steam_engine/18#0",
+"Steam_engine/15#0",
+"Steam_engine/45#0",
+"Steam_engine/9#0",
+"Steam_engine/10#0",
+"Steam_engine/23#0",
+"Intergovernmental_Panel_on_Climate_Change/20#0",
+"Steam_engine/22#0",
+"Economic_inequality/25#0"
+]
+},
+"5ad2649ad7d075001a429162": {
+"bm25": [
+"Rhine/2#0",
+"Rhine/42#0",
+"Rhine/15#0",
+"Rhine/9#0",
+"Rhine/36#0",
+"Rhine/1#0",
+"Rhine/18#0",
+"Rhine/27#0",
+"Rhine/4#0",
+"French_and_Indian_War/1#0"
+],
+"embedding": [
+"Rhine/2#0",
+"Rhine/42#0",
+"Rhine/39#0",
+"Rhine/9#0",
+"Rhine/27#0",
+"Rhine/15#0",
+"Rhine/10#0",
+"Rhine/12#0",
+"Rhine/43#0",
+"Rhine/18#0"
+],
+"hybrid": [
+"Rhine/2#0",
+"Rhine/42#0",
+"Rhine/9#0",
+"Rhine/15#0",
+"Rhine/27#0",
+"Rhine/18#0",
+"Rhine/36#0",
+"Rhine/39#0",
+"Rhine/12#0",
+"Rhine/10#0"
+],
+"hybrid+rerank": [
+"Rhine/2#0",
+"Rhine/43#0",
+"Rhine/42#0",
+"Rhine/39#0",
+"Rhine/40#0",
+"Rhine/27#0",
+"Rhine/35#0",
+"Rhine/36#0",
+"Rhine/10#0",
+"Rhine/38#0"
+]
+},
+"5ad2b72fd7d075001a42a023": {
+"bm25": [
+"Rhine/39#0",
+"Imperialism/33#0",
+"Imperialism/26#0",
+"Yuan_dynasty/6#0",
+"1973_oil_crisis/6#0",
+"Rhine/40#0",
+"Islamism/6#0",
+"Harvard_University/21#0",
+"Imperialism/38#0",
+"Rhine/38#0"
+],
+"embedding": [
+"Huguenot/33#0",
+"Imperialism/26#0",
+"Normans/0#0",
+"Normans/3#0",
+"Huguenot/11#0",
+"Rhine/39#0",
+"Huguenot/39#0",
+"French_and_Indian_War/4#0",
+"Imperialism/23#0",
+"Normans/1#0"
+],
+"hybrid": [
+"Imperialism/26#0",
+"Rhine/39#0",
+"Normans/0#0",
+"Normans/3#0",
+"Imperialism/38#0",
+"Rhine/40#0",
+"Imperialism/10#0",
+"Normans/1#0",
+"Normans/17#0",
+"Imperialism/27#0"
+],
+"hybrid+rerank": [
+"Rhine/39#0",
+"Normans/0#0",
+"Normans/3#0",
+"Imperialism/26#0",
+"Rhine/40#0",
+"Victoria_(Australia)/20#0",
+"Imperialism/27#0",
+"Imperialism/38#0",
+"Imperialism/33#0",
+"Rhine/21#0"
+]
+},
+"5ad4df065b96ef001a10a4f6": {
+"bm25": [
+"Immune_system/36#0",
+"Immune_system/10#0",
+"European_Union_law/19#0",
+"Economic_inequality/16#0",
+"Oxygen/15#0",
+"Private_school/3#0",
+"Civil_disobedience/6#0",
+"Southern_California/9#0",
+"Oxygen/34#0",
+"Steam_engine/45#0"
+],
+"embedding": [
+"Ctenophora/24#0",
+"Ctenophora/1#0",
+"Ctenophora/22#0",
+"Ctenophora/14#0",
+"Immune_system/36#0",
+"Ctenophora/6#0",
+"Ctenophora/18#0",
+"Immune_system/38#0",
+"Ctenophora/25#0",
+"Ctenophora/3#0"
+],
+"hybrid": [
+"Immune_system/36#0",
+"Oxygen/15#0",
+"Immune_system/10#0",
+"Oxygen/1#0",
+"Amazon_rainforest/8#0",
+"Ctenophora/28#0",
+"Ctenophora/22#0",
+"Oxygen/34#0",
+"Immune_system/31#0",
+"Oxygen/9#0"
+],
+"hybrid+rerank": [
+"Immune_system/36#0",
+"Ctenophora/14#0",
+"Oxygen/15#0",
+"Immune_system/10#0",
+"Oxygen/1#0",
+"Ctenophora/1#0",
+"Oxygen/31#0",
+"Immune_system/42#0",
+"Amazon_rainforest/8#0",
+"Ctenophora/24#0"
+]
+},
+"5a820c4931013a001a335146": {
+"bm25": [
+"Harvard_University/10#0",
+"Fresno,_California/9#0",
+"Fresno,_California/2#0",
+"Fresno,_California/16#0",
+"Fresno,_California/14#0",
+"Fresno,_California/15#0",
+"Normans/15#0",
+"Fresno,_California/8#0",
+"Amazon_rainforest/12#0",
+"Islamism/33#0"
+],
+"embedding": [
+"Normans/15#0",
+"Harvard_University/10#0",
+"Warsaw/17#0",
+"Fresno,_California/12#0",
+"Black_Death/12#0",
+"Fresno,_California/15#0",
+"Normans/14#0",
+"Economic_inequality/37#0",
+"University_of_Chicago/33#0",
+"Huguenot/6#0"
+],
+"hybrid": [
+"Harvard_University/10#0",
+"Normans/15#0",
+"Fresno,_California/15#0",
+"Fresno,_California/16#0",
+"Fresno,_California/9#0",
+"Fresno,_California/11#0",
+"Fresno,_California/8#0",
+"Huguenot/5#0",
+"Harvard_University/2#0",
+"Normans/21#0"
+],
+"hybrid+rerank": [
+"Harvard_University/10#0",
+"Fresno,_California/15#0",
+"Fresno,_California/9#0",
+"Huguenot/12#0",
+"Fresno,_California/14#0",
+"Fresno,_California/16#0",
+"Normans/15#0",
+"Fresno,_California/8#0",
+"Fresno,_California/11#0",
+"Fresno,_California/10#0"
+]
+},
+"5ad565575b96ef001a10adb2": {
+"bm25": [
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/41#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/26#0",
+"Computational_complexity_theory/39#0",
+"Computational_complexity_theory/40#0"
+],
+"embedding": [
+"Computational_complexity_theory/4#0",
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/19#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/41#0",
+"Computational_complexity_theory/0#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/20#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/31#0"
+],
+"hybrid": [
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/41#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/4#0",
+"Computational_complexity_theory/31#0",
+"Computational_complexity_theory/0#0",
+"Computational_complexity_theory/33#0"
+],
+"hybrid+rerank": [
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/31#0",
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/4#0",
+"Computational_complexity_theory/26#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/41#0",
+"Computational_complexity_theory/40#0",
+"Computational_complexity_theory/0#0"
+]
+},
+"5ad268a9d7d075001a429281": {
+"bm25": [
+"Rhine/4#0",
+"Fresno,_California/17#0",
+"Warsaw/24#0",
+"Warsaw/23#0",
+"Oxygen/21#0",
+"Ctenophora/28#0",
+"Amazon_rainforest/8#0",
+"Ctenophora/19#0",
+"Harvard_University/14#0",
+"Ctenophora/0#0"
+],
+"embedding": [
+"Amazon_rainforest/8#0",
+"Amazon_rainforest/10#0",
+"Amazon_rainforest/16#0",
+"Ctenophora/5#0",
+"Ctenophora/24#0",
+"Ctenophora/19#0",
+"Ctenophora/1#0",
+"Warsaw/24#0",
+"Ctenophora/12#0",
+"Ctenophora/11#0"
+],
+"hybrid": [
+"Amazon_rainforest/8#0",
+"Warsaw/24#0",
+"Ctenophora/19#0",
+"Warsaw/23#0",
+"Ctenophora/0#0",
+"Ctenophora/5#0",
+"Fresno,_California/17#0",
+"Rhine/4#0",
+"Ctenophora/24#0",
+"Ctenophora/6#0"
+],
+"hybrid+rerank": [
+"Rhine/4#0",
+"Warsaw/24#0",
+"Amazon_rainforest/8#0",
+"Ctenophora/0#0",
+"Ctenophora/19#0",
+"Ctenophora/24#0",
+"Warsaw/23#0",
+"Fresno,_California/17#0",
+"Ctenophora/23#0",
+"Ctenophora/7#0"
+]
+},
+"5ad41813604f3c001a4003e1": {
+"bm25": [
+"Steam_engine/24#0",
+"Yuan_dynasty/30#0",
+"Civil_disobedience/20#0",
+"Force/6#0",
+"European_Union_law/14#0",
+"Steam_engine/39#0",
+"Steam_engine/1#0",
+"Imperialism/24#0",
+"Steam_engine/4#0",
+"Steam_engine/33#0"
+],
+"embedding": [
+"Steam_engine/24#0",
+"Steam_engine/31#0",
+"Steam_engine/1#0",
+"Steam_engine/43#0",
+"Steam_engine/7#0",
+"Steam_engine/37#0",
+"Steam_engine/19#0",
+"Steam_engine/12#0",
+"Steam_engine/21#0",
+"Construction/9#0"
+],
+"hybrid": [
+"Steam_engine/24#0",
+"Steam_engine/1#0",
+"Steam_engine/43#0",
+"Steam_engine/7#0",
+"Steam_engine/37#0",
+"Steam_engine/12#0",
+"Steam_engine/21#0",
+"Steam_engine/39#0",
+"Steam_engine/40#0",
+"Steam_engine/26#0"
+],
+"hybrid+rerank": [
+"Steam_engine/24#0",
+"Steam_engine/40#0",
+"Steam_engine/1#0",
+"Steam_engine/7#0",
+"Steam_engine/39#0",
+"Steam_engine/10#0",
+"Steam_engine/28#0",
+"Steam_engine/12#0",
+"Steam_engine/26#0",
+"Steam_engine/30#0"
+]
+},
+"5ad40b55604f3c001a3ffffb": {
+"bm25": [
+"Fresno,_California/26#0",
+"Fresno,_California/2#0",
+"Warsaw/36#0",
+"Islamism/23#0",
+"Imperialism/35#0",
+"Ctenophora/28#0",
+"Warsaw/8#0",
+"Harvard_University/8#0",
+"Oxygen/9#0",
+"European_Union_law/19#0"
+],
+"embedding": [
+"Yuan_dynasty/4#0",
+"Imperialism/19#0",
+"Yuan_dynasty/16#0",
+"University_of_Chicago/33#0",
+"Normans/12#0",
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/42#0",
+"Yuan_dynasty/6#0",
+"Yuan_dynasty/2#0",
+"Yuan_dynasty/5#0"
+],
+"hybrid": [
+"Islamism/23#0",
+"Yuan_dynasty/5#0",
+"Yuan_dynasty/45#0",
+"Islamism/32#0",
+"Yuan_dynasty/18#0",
+"Fresno,_California/26#0",
+"Yuan_dynasty/4#0",
+"Fresno,_California/2#0",
+"Imperialism/19#0",
+"Yuan_dynasty/16#0"
+],
+"hybrid+rerank": [
+"Yuan_dynasty/5#0",
+"Imperialism/19#0",
+"University_of_Chicago/33#0",
+"Islamism/23#0",
+"Yuan_dynasty/3#0",
+"Islamism/32#0",
+"Imperialism/35#0",
+"Yuan_dynasty/18#0",
+"Yuan_dynasty/6#0",
+"Yuan_dynasty/45#0"
+]
+},
+"5acfed0b77cf76001a686525": {
+"bm25": [
+"Islamism/26#0",
+"Civil_disobedience/6#0",
+"Immune_system/14#0",
+"Jacksonville,_Florida/19#0",
+"Yuan_dynasty/26#0",
+"Sky_(United_Kingdom)/19#0",
+"Victoria_(Australia)/11#0",
+"Fresno,_California/21#0",
+"Islamism/25#0",
+"Yuan_dynasty/28#0"
+],
+"embedding": [
+"Islamism/26#0",
+"Islamism/25#0",
+"Islamism/34#0",
+"Islamism/24#0",
+"Islamism/33#0",
+"Islamism/19#0",
+"Islamism/1#0",
+"Islamism/23#0",
+"Islamism/6#0",
+"Islamism/36#0"
+],
+"hybrid": [
+"Islamism/26#0",
+"Islamism/25#0",
+"Islamism/1#0",
+"Islamism/33#0",
+"Sky_(United_Kingdom)/19#0",
+"Fresno,_California/21#0",
+"Black_Death/1#0",
+"Islamism/30#0",
+"Black_Death/20#0",
+"Islamism/4#0"
+],
+"hybrid+rerank": [
+"Islamism/26#0",
+"Islamism/25#0",
+"Black_Death/20#0",
+"Fresno,_California/21#0",
+"Islamism/33#0",
+"Southern_California/21#0",
+"Sky_(United_Kingdom)/19#0",
+"Southern_California/23#0",
+"1973_oil_crisis/17#0",
+"Islamism/34#0"
+]
+},
+"5ad2bcdfd7d075001a42a0b0": {
+"bm25": [
+"Rhine/43#0",
+"Rhine/2#0",
+"Huguenot/7#0",
+"Ctenophora/28#0",
+"Black_Death/11#0",
+"Warsaw/36#0",
+"Huguenot/4#0",
+"Civil_disobedience/2#0",
+"Ctenophora/27#0",
+"Jacksonville,_Florida/1#0"
+],
+"embedding": [
+"Rhine/18#0",
+"Rhine/16#0",
+"Rhine/17#0",
+"Rhine/19#0",
+"Rhine/2#0",
+"Rhine/34#0",
+"Rhine/27#0",
+"Rhine/43#0",
+"Rhine/38#0",
+"Rhine/32#0"
+],
+"hybrid": [
+"Rhine/2#0",
+"Rhine/43#0",
+"Huguenot/29#0",
+"Huguenot/40#0",
+"Black_Death/11#0",
+"Huguenot/13#0",
+"Rhine/19#0",
+"European_Union_law/14#0",
+"Warsaw/45#0",
+"Huguenot/7#0"
+],
+"hybrid+rerank": [
+"Rhine/43#0",
+"Rhine/2#0",
+"Huguenot/4#0",
+"Huguenot/29#0",
+"Black_Death/11#0",
+"Huguenot/13#0",
+"Huguenot/7#0",
+"Rhine/16#0",
+"Rhine/27#0",
+"Rhine/1#0"
+]
+},
+"5ad40ec6604f3c001a400130": {
+"bm25": [
+"Steam_engine/6#0",
+"French_and_Indian_War/23#0",
+"Force/11#0",
+"Oxygen/2#0",
+"Oxygen/9#0",
+"Oxygen/4#0",
+"Economic_inequality/39#0",
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Ctenophora/26#0",
+"Rhine/10#0"
+],
+"embedding": [
+"Steam_engine/6#0",
+"Steam_engine/42#0",
+"Oxygen/5#0",
+"Oxygen/4#0",
+"Steam_engine/38#0",
+"Oxygen/2#0",
+"Steam_engine/11#0",
+"Oxygen/6#0",
+"Jacksonville,_Florida/8#0",
+"Rhine/5#0"
+],
+"hybrid": [
+"Steam_engine/6#0",
+"Oxygen/2#0",
+"Oxygen/4#0",
+"Oxygen/5#0",
+"Oxygen/9#0",
+"Rhine/7#0",
+"Jacksonville,_Florida/8#0",
+"Steam_engine/29#0",
+"Intergovernmental_Panel_on_Climate_Change/5#0",
+"Oxygen/6#0"
+],
+"hybrid+rerank": [
+"Steam_engine/6#0",
+"Oxygen/2#0",
+"Steam_engine/42#0",
+"Oxygen/5#0",
+"Oxygen/4#0",
+"Oxygen/6#0",
+"Rhine/7#0",
+"Jacksonville,_Florida/8#0",
+"Rhine/10#0",
+"Ctenophora/11#0"
+]
+},
+"5a6ce4164eec6b001a80a681": {
+"bm25": [
+"Pharmacy/10#0",
+"Pharmacy/8#0",
+"Pharmacy/24#0",
+"Pharmacy/23#0",
+"Pharmacy/2#0",
+"Pharmacy/13#0",
+"Pharmacy/1#0",
+"Pharmacy/18#0",
+"Pharmacy/12#0",
+"European_Union_law/37#0"
+],
+"embedding": [
+"Pharmacy/13#0",
+"Pharmacy/8#0",
+"Pharmacy/10#0",
+"Pharmacy/1#0",
+"Pharmacy/24#0",
+"Pharmacy/12#0",
+"Pharmacy/20#0",
+"Pharmacy/2#0",
+"Pharmacy/23#0",
+"Pharmacy/19#0"
+],
+"hybrid": [
+"Pharmacy/10#0",
+"Pharmacy/8#0",
+"Pharmacy/13#0",
+"Pharmacy/24#0",
+"Pharmacy/1#0",
+"Pharmacy/23#0",
+"Pharmacy/2#0",
+"Pharmacy/12#0",
+"Pharmacy/18#0",
+"Pharmacy/20#0"
+],
+"hybrid+rerank": [
+"Pharmacy/10#0",
+"Pharmacy/13#0",
+"Pharmacy/8#0",
+"Pharmacy/11#0",
+"Pharmacy/20#0",
+"Pharmacy/2#0",
+"Pharmacy/1#0",
+"Pharmacy/23#0",
+"Pharmacy/18#0",
+"Pharmacy/16#0"
+]
+},
+"5a25e0a9ef59cd001a623d01": {
+"bm25": [
+"Construction/13#0",
+"Fresno,_California/9#0",
+"Fresno,_California/12#0",
+"Rhine/7#0",
+"Civil_disobedience/10#0",
+"Construction/11#0",
+"Computational_complexity_theory/37#0",
+"European_Union_law/34#0",
+"University_of_Chicago/16#0",
+"Pharmacy/15#0"
+],
+"embedding": [
+"Construction/13#0",
+"Construction/6#0",
+"Economic_inequality/37#0",
+"Construction/12#0",
+"Construction/18#0",
+"Construction/1#0",
+"Southern_California/26#0",
+"Fresno,_California/12#0",
+"Southern_California/27#0",
+"Construction/5#0"
+],
+"hybrid": [
+"Construction/13#0",
+"Fresno,_California/12#0",
+"Construction/12#0",
+"Construction/11#0",
+"Construction/6#0",
+"Fresno,_California/9#0",
+"Construction/1#0",
+"Fresno,_California/11#0",
+"Construction/2#0",
+"Construction/17#0"
+],
+"hybrid+rerank": [
+"Construction/13#0",
+"Construction/6#0",
+"Fresno,_California/9#0",
+"Construction/2#0",
+"Fresno,_California/12#0",
+"Construction/11#0",
+"Construction/5#0",
+"Construction/10#0",
+"Fresno,_California/11#0",
+"Construction/1#0"
+]
+},
+"5ad01f0f77cf76001a686ac4": {
+"bm25": [
+"Southern_California/12#0",
+"Southern_California/32#0",
+"Southern_California/5#0",
+"Southern_California/15#0",
+"Southern_California/2#0",
+"Southern_California/0#0",
+"Southern_California/14#0",
+"Southern_California/26#0",
+"Southern_California/22#0",
+"Southern_California/23#0"
+],
+"embedding": [
+"Southern_California/5#0",
+"Southern_California/12#0",
+"Southern_California/15#0",
+"Southern_California/29#0",
+"Southern_California/30#0",
+"Southern_California/2#0",
+"Southern_California/28#0",
+"Southern_California/22#0",
+"Southern_California/4#0",
+"Southern_California/14#0"
+],
+"hybrid": [
+"Southern_California/12#0",
+"Southern_California/5#0",
+"Southern_California/15#0",
+"Southern_California/2#0",
+"Southern_California/32#0",
+"Southern_California/14#0",
+"Southern_California/22#0",
+"Southern_California/30#0",
+"Southern_California/26#0",
+"Southern_California/23#0"
+],
+"hybrid+rerank": [
+"Southern_California/5#0",
+"Southern_California/12#0",
+"Southern_California/32#0",
+"Southern_California/0#0",
+"Southern_California/15#0",
+"Southern_California/2#0",
+"Southern_California/14#0",
+"Southern_California/26#0",
+"Southern_California/23#0",
+"Southern_California/28#0"
+]
+},
+"5ad03d2277cf76001a686ecf": {
+"bm25": [
+"Southern_California/19#0",
+"Southern_California/18#0",
+"Southern_California/9#0",
+"Intergovernmental_Panel_on_Climate_Change/4#0",
+"Southern_California/11#0",
+"Packet_switching/7#0",
+"Computational_complexity_theory/42#0",
+"Computational_complexity_theory/17#0",
+"Economic_inequality/16#0",
+"Fresno,_California/9#0"
+],
+"embedding": [
+"Southern_California/19#0",
+"Southern_California/18#0",
+"Geology/2#0",
+"Geology/3#0",
+"Geology/18#0",
+"Intergovernmental_Panel_on_Climate_Change/6#0",
+"Construction/1#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"Fresno,_California/20#0"
+],
+"hybrid": [
+"Southern_California/19#0",
+"Southern_California/18#0",
+"Geology/3#0",
+"Intergovernmental_Panel_on_Climate_Change/4#0",
+"Southern_California/9#0",
+"Fresno,_California/19#0",
+"Southern_California/11#0",
+"Economic_inequality/16#0",
+"Southern_California/34#0",
+"Amazon_rainforest/15#0"
+],
+"hybrid+rerank": [
+"Southern_California/19#0",
+"Southern_California/18#0",
+"Fresno,_California/19#0",
+"Geology/3#0",
+"Amazon_rainforest/15#0",
+"Southern_California/9#0",
+"Southern_California/14#0",
+"Southern_California/16#0",
+"Southern_California/34#0",
+"Southern_California/24#0"
+]
+},
+"5ad54e7c5b96ef001a10ac76": {
+"bm25": [
+"Computational_complexity_theory/21#0",
+"Computational_complexity_theory/27#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/16#0",
+"Civil_disobedience/1#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/14#0",
+"Scottish_Parliament/9#0"
+],
+"embedding": [
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/21#0",
+"Computational_complexity_theory/27#0",
+"Computational_complexity_theory/18#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/0#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/2#0"
+],
+"hybrid": [
+"Computational_complexity_theory/21#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/27#0",
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/18#0",
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/11#0"
+],
+"hybrid+rerank": [
+"Computational_complexity_theory/21#0",
+"Computational_complexity_theory/27#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/18#0",
+"Computational_complexity_theory/11#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/10#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/0#0",
+"Computational_complexity_theory/17#0"
+]
+},
+"5ad241c7d7d075001a42897a": {
+"bm25": [
+"Warsaw/48#0",
+"Warsaw/47#0",
+"Huguenot/1#0",
+"Huguenot/35#0",
+"Warsaw/25#0",
+"Warsaw/22#0",
+"Warsaw/3#0",
+"Jacksonville,_Florida/8#0",
+"Huguenot/30#0",
+"Fresno,_California/18#0"
+],
+"embedding": [
+"Warsaw/47#0",
+"Huguenot/1#0",
+"Warsaw/12#0",
+"University_of_Chicago/34#0",
+"Warsaw/48#0",
+"Huguenot/27#0",
+"Huguenot/35#0",
+"Huguenot/22#0",
+"Jacksonville,_Florida/4#0",
+"Harvard_University/7#0"
+],
+"hybrid": [
+"Warsaw/47#0",
+"Huguenot/1#0",
+"Warsaw/48#0",
+"Huguenot/35#0",
+"Harvard_University/3#0",
+"Huguenot/30#0",
+"Warsaw/12#0",
+"Jacksonville,_Florida/8#0",
+"Normans/37#0",
+"Huguenot/12#0"
+],
+"hybrid+rerank": [
+"Huguenot/1#0",
+"Huguenot/35#0",
+"Warsaw/47#0",
+"Warsaw/48#0",
+"Huguenot/38#0",
+"University_of_Chicago/2#0",
+"Warsaw/17#0",
+"Warsaw/12#0",
+"Harvard_University/3#0",
+"Harvard_University/0#0"
+]
+},
+"5acfe95877cf76001a686444": {
+"bm25": [
+"Islamism/11#0",
+"Islamism/12#0",
+"Islamism/9#0",
+"French_and_Indian_War/33#0",
+"Islamism/7#0",
+"Islamism/4#0",
+"Islamism/3#0",
+"Normans/4#0",
+"Scottish_Parliament/32#0",
+"Black_Death/0#0"
+],
+"embedding": [
+"Islamism/11#0",
+"Islamism/12#0",
+"Islamism/13#0",
+"Islamism/9#0",
+"Islamism/17#0",
+"Islamism/7#0",
+"Islamism/23#0",
+"Pharmacy/5#0",
+"Islamism/2#0",
+"Islamism/4#0"
+],
+"hybrid": [
+"Islamism/11#0",
+"Islamism/12#0",
+"Islamism/9#0",
+"Islamism/7#0",
+"Islamism/4#0",
+"Islamism/13#0",
+"Islamism/3#0",
+"Islamism/17#0",
+"Islamism/35#0",
+"Islamism/16#0"
+],
+"hybrid+rerank": [
+"Islamism/11#0",
+"Islamism/12#0",
+"Islamism/13#0",
+"Islamism/16#0",
+"Islamism/9#0",
+"Islamism/4#0",
+"Islamism/17#0",
+"Islamism/3#0",
+"Islamism/2#0",
+"Islamism/0#0"
+]
+},
+"5a25ade0ef59cd001a623c44": {
+"bm25": [
+"Construction/3#0",
+"Construction/8#0",
+"Construction/9#0",
+"Construction/10#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Construction/4#0",
+"Construction/17#0",
+"Construction/1#0",
+"Construction/5#0",
+"Construction/0#0"
+],
+"embedding": [
+"Construction/9#0",
+"Construction/8#0",
+"Construction/3#0",
+"Construction/10#0",
+"Construction/17#0",
+"Warsaw/41#0",
+"Harvard_University/21#0",
+"Warsaw/43#0",
+"University_of_Chicago/8#0",
+"Construction/5#0"
+],
+"hybrid": [
+"Construction/3#0",
+"Construction/9#0",
+"Construction/8#0",
+"Construction/10#0",
+"Construction/17#0",
+"Construction/5#0",
+"Pharmacy/18#0",
+"Construction/4#0",
+"Southern_California/6#0",
+"Construction/1#0"
+],
+"hybrid+rerank": [
+"Construction/3#0",
+"Construction/9#0",
+"Construction/8#0",
+"Construction/10#0",
+"Construction/5#0",
+"Construction/0#0",
+"Construction/4#0",
+"Construction/1#0",
+"Construction/17#0",
+"Southern_California/6#0"
+]
+},
+"5ad24b60d7d075001a428be8": {
+"bm25": [
+"Normans/34#0",
+"Huguenot/8#0",
+"Huguenot/27#0",
+"Islamism/7#0",
+"Private_school/3#0",
+"Victoria_(Australia)/4#0",
+"Islamism/5#0",
+"Yuan_dynasty/32#0",
+"Oxygen/9#0",
+"Warsaw/16#0"
+],
+"embedding": [
+"Normans/36#0",
+"Normans/23#0",
+"Normans/7#0",
+"Normans/10#0",
+"Victoria_(Australia)/4#0",
+"Warsaw/27#0",
+"Huguenot/8#0",
+"Huguenot/19#0",
+"Normans/4#0",
+"Huguenot/10#0"
+],
+"hybrid": [
+"Huguenot/8#0",
+"Victoria_(Australia)/4#0",
+"Normans/34#0",
+"Normans/10#0",
+"Normans/5#0",
+"Huguenot/35#0",
+"Huguenot/0#0",
+"Normans/23#0",
+"Private_school/3#0",
+"Black_Death/17#0"
+],
+"hybrid+rerank": [
+"Huguenot/8#0",
+"Normans/34#0",
+"Normans/23#0",
+"Black_Death/17#0",
+"Normans/36#0",
+"Huguenot/0#0",
+"Victoria_(Australia)/4#0",
+"Huguenot/35#0",
+"Warsaw/27#0",
+"Yuan_dynasty/23#0"
+]
+},
+"5ad01e4677cf76001a686aa8": {
+"bm25": [
+"Southern_California/4#0",
+"Fresno,_California/26#0",
+"Jacksonville,_Florida/0#0",
+"Fresno,_California/23#0",
+"Warsaw/25#0",
+"Jacksonville,_Florida/19#0",
+"Warsaw/0#0",
+"Victoria_(Australia)/5#0",
+"Rhine/0#0",
+"Jacksonville,_Florida/10#0"
+],
+"embedding": [
+"Southern_California/23#0",
+"Fresno,_California/23#0",
+"Southern_California/4#0",
+"Jacksonville,_Florida/20#0",
+"Southern_California/21#0",
+"Warsaw/0#0",
+"Warsaw/25#0",
+"Amazon_rainforest/5#0",
+"Southern_California/2#0",
+"Black_Death/17#0"
+],
+"hybrid": [
+"Southern_California/4#0",
+"Fresno,_California/23#0",
+"Warsaw/25#0",
+"Warsaw/0#0",
+"Warsaw/26#0",
+"Jacksonville,_Florida/19#0",
+"Jacksonville,_Florida/20#0",
+"Jacksonville,_Florida/0#0",
+"Victoria_(Australia)/5#0",
+"Southern_California/23#0"
+],
+"hybrid+rerank": [
+"Southern_California/4#0",
+"Southern_California/23#0",
+"Jacksonville,_Florida/0#0",
+"Jacksonville,_Florida/19#0",
+"Southern_California/21#0",
+"Fresno,_California/0#0",
+"Fresno,_California/23#0",
+"Warsaw/0#0",
+"Warsaw/25#0",
+"Fresno,_California/21#0"
+]
+},
+"5ad21e1ad7d075001a42846e": {
+"bm25": [
+"Oxygen/39#0",
+"Immune_system/42#0",
+"Oxygen/1#0",
+"Oxygen/38#0",
+"Immune_system/45#0",
+"Immune_system/31#0",
+"Immune_system/44#0",
+"Warsaw/18#0",
+"Immune_system/36#0",
+"Immune_system/48#0"
+],
+"embedding": [
+"Oxygen/39#0",
+"Oxygen/38#0",
+"Immune_system/36#0",
+"Oxygen/1#0",
+"Ctenophora/6#0",
+"Immune_system/42#0",
+"Immune_system/45#0",
+"Oxygen/15#0",
+"Ctenophora/24#0",
+"Immune_system/38#0"
+],
+"hybrid": [
+"Oxygen/39#0",
+"Oxygen/38#0",
+"Oxygen/1#0",
+"Immune_system/42#0",
+"Immune_system/36#0",
+"Immune_system/45#0",
+"Oxygen/15#0",
+"Immune_system/48#0",
+"Immune_system/44#0",
+"Immune_system/31#0"
+],
+"hybrid+rerank": [
+"Oxygen/1#0",
+"Oxygen/39#0",
+"Oxygen/38#0",
+"Immune_system/42#0",
+"Immune_system/43#0",
+"Immune_system/36#0",
+"Immune_system/44#0",
+"Immune_system/6#0",
+"Immune_system/31#0",
+"Oxygen/21#0"
+]
+},
+"5ad545545b96ef001a10ac07": {
+"bm25": [
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/15#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/13#0",
+"Civil_disobedience/6#0",
+"Computational_complexity_theory/24#0",
+"European_Union_law/14#0",
+"Economic_inequality/14#0"
+],
+"embedding": [
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/15#0",
+"Computational_complexity_theory/43#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/13#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/0#0"
+],
+"hybrid": [
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/15#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/13#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/17#0",
+"Force/35#0",
+"Computational_complexity_theory/26#0",
+"Computational_complexity_theory/10#0"
+],
+"hybrid+rerank": [
+"Computational_complexity_theory/14#0",
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/15#0",
+"Computational_complexity_theory/13#0",
+"Computational_complexity_theory/43#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/17#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/33#0",
+"Computational_complexity_theory/26#0"
+]
+},
+"5ad26d27d7d075001a4293c4": {
+"bm25": [
+"Rhine/6#0",
+"Steam_engine/29#0",
+"Oxygen/27#0",
+"Force/2#0",
+"Ctenophora/11#0",
+"Geology/6#0",
+"Rhine/13#0",
+"Normans/21#0",
+"Force/25#0",
+"Computational_complexity_theory/27#0"
+],
+"embedding": [
+"Oxygen/22#0",
+"Ctenophora/11#0",
+"Rhine/7#0",
+"Rhine/6#0",
+"Oxygen/18#0",
+"Ctenophora/19#0",
+"Rhine/22#0",
+"Oxygen/27#0",
+"Oxygen/7#0",
+"Rhine/20#0"
+],
+"hybrid": [
+"Rhine/6#0",
+"Ctenophora/11#0",
+"Oxygen/27#0",
+"Oxygen/22#0",
+"Rhine/13#0",
+"Ctenophora/19#0",
+"Geology/6#0",
+"Rhine/22#0",
+"Ctenophora/20#0",
+"Ctenophora/23#0"
+],
+"hybrid+rerank": [
+"Rhine/6#0",
+"Ctenophora/0#0",
+"Ctenophora/19#0",
+"Rhine/22#0",
+"Ctenophora/16#0",
+"Oxygen/1#0",
+"Amazon_rainforest/2#0",
+"Oxygen/27#0",
+"Rhine/7#0",
+"Ctenophora/13#0"
+]
+},
+"5a3e2dc0378766001a0024c7": {
+"bm25": [
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Intergovernmental_Panel_on_Climate_Change/3#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/18#0",
+"Economic_inequality/16#0",
+"Intergovernmental_Panel_on_Climate_Change/0#0",
+"Intergovernmental_Panel_on_Climate_Change/12#0",
+"Intergovernmental_Panel_on_Climate_Change/1#0",
+"Private_school/3#0",
+"Civil_disobedience/6#0"
+],
+"embedding": [
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Intergovernmental_Panel_on_Climate_Change/1#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/0#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Intergovernmental_Panel_on_Climate_Change/10#0",
+"Scottish_Parliament/12#0",
+"Intergovernmental_Panel_on_Climate_Change/22#0",
+"Intergovernmental_Panel_on_Climate_Change/20#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0"
+],
+"hybrid": [
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Intergovernmental_Panel_on_Climate_Change/1#0",
+"Intergovernmental_Panel_on_Climate_Change/0#0",
+"Intergovernmental_Panel_on_Climate_Change/3#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/12#0",
+"Scottish_Parliament/20#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0"
+],
+"hybrid+rerank": [
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Intergovernmental_Panel_on_Climate_Change/0#0",
+"Intergovernmental_Panel_on_Climate_Change/1#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/3#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/10#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Intergovernmental_Panel_on_Climate_Change/22#0"
+]
+},
+"5ad54e7c5b96ef001a10ac7a": {
+"bm25": [
+"Computational_complexity_theory/21#0",
+"Computational_complexity_theory/22#0",
+"Geology/20#0",
+"Computational_complexity_theory/38#0",
+"Computational_complexity_theory/2#0",
+"Ctenophora/28#0",
+"Steam_engine/35#0",
+"Oxygen/22#0",
+"Private_school/16#0",
+"Prime_number/28#0"
+],
+"embedding": [
+"Computational_complexity_theory/21#0",
+"Computational_complexity_theory/22#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/24#0",
+"Computational_complexity_theory/42#0",
+"Computational_complexity_theory/27#0",
+"Economic_inequality/8#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/16#0",
+"Computational_complexity_theory/10#0"
+],
+"hybrid": [
+"Computational_complexity_theory/21#0",
+"Computational_complexity_theory/22#0",
+"Computational_complexity_theory/2#0",
+"Computational_complexity_theory/38#0",
+"Economic_inequality/8#0",
+"Computational_complexity_theory/1#0",
+"Computational_complexity_theory/42#0",
+"Economic_inequality/19#0",
+"Economic_inequality/39#0",
+"Computational_complexity_theory/12#0"
+],
+"hybrid+rerank": [
+"Computational_complexity_theory/21#0",
+"Computational_complexity_theory/22#0",
+"Computational_complexity_theory/12#0",
+"Computational_complexity_theory/38#0",
+"Economic_inequality/8#0",
+"Economic_inequality/26#0",
+"European_Union_law/19#0",
+"Geology/20#0",
+"Computational_complexity_theory/42#0",
+"Steam_engine/21#0"
+]
+},
+"5acf86ff77cf76001a6850fc": {
+"bm25": [
+"University_of_Chicago/7#0",
+"Economic_inequality/0#0",
+"Huguenot/8#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0",
+"Black_Death/6#0",
+"Packet_switching/3#0",
+"Harvard_University/22#0",
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Warsaw/36#0"
+],
+"embedding": [
+"University_of_Chicago/7#0",
+"Intergovernmental_Panel_on_Climate_Change/13#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"Intergovernmental_Panel_on_Climate_Change/15#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0",
+"Fresno,_California/24#0",
+"Pharmacy/5#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Yuan_dynasty/45#0"
+],
+"hybrid": [
+"University_of_Chicago/7#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0",
+"Intergovernmental_Panel_on_Climate_Change/11#0",
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"Intergovernmental_Panel_on_Climate_Change/13#0",
+"Intergovernmental_Panel_on_Climate_Change/15#0",
+"Intergovernmental_Panel_on_Climate_Change/17#0",
+"Intergovernmental_Panel_on_Climate_Change/14#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Warsaw/36#0"
+],
+"hybrid+rerank": [
+"University_of_Chicago/7#0",
+"Intergovernmental_Panel_on_Climate_Change/16#0",
+"Intergovernmental_Panel_on_Climate_Change/13#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0",
+"Scottish_Parliament/1#0",
+"Intergovernmental_Panel_on_Climate_Change/17#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Black_Death/14#0",
+"Intergovernmental_Panel_on_Climate_Change/14#0",
+"Warsaw/6#0"
+]
+},
+"5ad24a2ad7d075001a428bb8": {
+"bm25": [
+"Huguenot/3#0",
+"Huguenot/10#0",
+"Imperialism/35#0",
+"Huguenot/18#0",
+"Steam_engine/8#0",
+"Force/11#0",
+"Huguenot/37#0",
+"Black_Death/20#0",
+"Huguenot/8#0",
+"Huguenot/13#0"
+],
+"embedding": [
+"Huguenot/3#0",
+"Huguenot/18#0",
+"Huguenot/37#0",
+"Huguenot/8#0",
+"Huguenot/7#0",
+"Huguenot/0#0",
+"Huguenot/31#0",
+"Normans/23#0",
+"Huguenot/10#0",
+"Huguenot/36#0"
+],
+"hybrid": [
+"Huguenot/3#0",
+"Huguenot/18#0",
+"Huguenot/37#0",
+"Huguenot/10#0",
+"Huguenot/8#0",
+"Huguenot/7#0",
+"Huguenot/0#0",
+"Huguenot/31#0",
+"Huguenot/13#0",
+"Black_Death/20#0"
+],
+"hybrid+rerank": [
+"Huguenot/3#0",
+"Huguenot/10#0",
+"Huguenot/18#0",
+"Huguenot/8#0",
+"Black_Death/20#0",
+"Huguenot/0#0",
+"Huguenot/13#0",
+"Huguenot/7#0",
+"Huguenot/31#0",
+"Huguenot/37#0"
+]
+},
+"5ad40a0e604f3c001a3fff7a": {
+"bm25": [
+"Yuan_dynasty/32#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/26#0",
+"Islamism/9#0",
+"Victoria_(Australia)/4#0",
+"Computational_complexity_theory/6#0",
+"Islamism/1#0",
+"Huguenot/0#0",
+"Yuan_dynasty/14#0",
+"Normans/34#0"
+],
+"embedding": [
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/7#0",
+"Islamism/17#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/32#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/12#0",
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/6#0"
+],
+"hybrid": [
+"Yuan_dynasty/32#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/14#0",
+"Yuan_dynasty/26#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/3#0",
+"Islamism/7#0",
+"Yuan_dynasty/12#0"
+],
+"hybrid+rerank": [
+"Yuan_dynasty/8#0",
+"Yuan_dynasty/32#0",
+"Yuan_dynasty/30#0",
+"Yuan_dynasty/7#0",
+"Yuan_dynasty/3#0",
+"Yuan_dynasty/12#0",
+"Yuan_dynasty/13#0",
+"Yuan_dynasty/9#0",
+"Yuan_dynasty/10#0",
+"Yuan_dynasty/35#0"
+]
+},
+"5a3e488b378766001a00253d": {
+"bm25": [
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/5#0",
+"Intergovernmental_Panel_on_Climate_Change/4#0",
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Black_Death/13#0",
+"Black_Death/10#0",
+"Intergovernmental_Panel_on_Climate_Change/8#0",
+"Scottish_Parliament/16#0",
+"Rhine/29#0",
+"Islamism/3#0"
+],
+"embedding": [
+"Intergovernmental_Panel_on_Climate_Change/5#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/15#0",
+"Harvard_University/29#0",
+"University_of_Chicago/29#0",
+"Intergovernmental_Panel_on_Climate_Change/4#0",
+"Intergovernmental_Panel_on_Climate_Change/22#0",
+"University_of_Chicago/35#0",
+"University_of_Chicago/31#0",
+"Intergovernmental_Panel_on_Climate_Change/8#0"
+],
+"hybrid": [
+"Intergovernmental_Panel_on_Climate_Change/5#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/4#0",
+"Intergovernmental_Panel_on_Climate_Change/8#0",
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Black_Death/13#0",
+"Intergovernmental_Panel_on_Climate_Change/22#0",
+"Intergovernmental_Panel_on_Climate_Change/9#0",
+"Intergovernmental_Panel_on_Climate_Change/14#0",
+"Black_Death/10#0"
+],
+"hybrid+rerank": [
+"Intergovernmental_Panel_on_Climate_Change/5#0",
+"Intergovernmental_Panel_on_Climate_Change/23#0",
+"Intergovernmental_Panel_on_Climate_Change/4#0",
+"Black_Death/13#0",
+"University_of_Chicago/31#0",
+"Intergovernmental_Panel_on_Climate_Change/8#0",
+"Harvard_University/28#0",
+"Intergovernmental_Panel_on_Climate_Change/19#0",
+"Intergovernmental_Panel_on_Climate_Change/2#0",
+"Black_Death/10#0"
+]
+},
+"5ad2660dd7d075001a4291d8": {
+"bm25": [
+"Rhine/3#0",
+"Rhine/18#0",
+"Steam_engine/32#0",
+"Private_school/22#0",
+"Rhine/9#0",
+"Rhine/19#0",
+"Rhine/6#0",
+"Rhine/1#0",
+"Intergovernmental_Panel_on_Climate_Change/4#0",
+"Rhine/15#0"
+],
+"embedding": [
+"Rhine/3#0",
+"Rhine/9#0",
+"Rhine/12#0",
+"Rhine/8#0",
+"Rhine/4#0",
+"Rhine/35#0",
+"Rhine/15#0",
+"Rhine/0#0",
+"Rhine/39#0",
+"Rhine/14#0"
+],
+"hybrid": [
+"Rhine/3#0",
+"Rhine/9#0",
+"Rhine/15#0",
+"Rhine/18#0",
+"Rhine/36#0",
+"Rhine/6#0",
+"Rhine/19#0",
+"Rhine/1#0",
+"Rhine/20#0",
+"Rhine/8#0"
+],
+"hybrid+rerank": [
+"Rhine/3#0",
+"Rhine/8#0",
+"Rhine/20#0",
+"Rhine/11#0",
+"Rhine/4#0",
+"Rhine/9#0",
+"Rhine/14#0",
+"Rhine/18#0",
+"Rhine/35#0",
+"Rhine/26#0"
+]
+},
+"5a2358cc82b03a001a4aa798": {
+"bm25": [
+"Construction/5#0",
+"Civil_disobedience/23#0",
+"Civil_disobedience/6#0",
+"Force/11#0",
+"Southern_California/9#0",
+"Computational_complexity_theory/42#0",
+"Economic_inequality/16#0",
+"Force/21#0",
+"Huguenot/28#0",
+"Warsaw/22#0"
+],
+"embedding": [
+"Construction/15#0",
+"Private_school/17#0",
+"Scottish_Parliament/23#0",
+"Pharmacy/16#0",
+"Scottish_Parliament/26#0",
+"Private_school/9#0",
+"European_Union_law/33#0",
+"Scottish_Parliament/24#0",
+"European_Union_law/15#0",
+"Private_school/16#0"
+],
+"hybrid": [
+"Scottish_Parliament/23#0",
+"Construction/5#0",
+"Scottish_Parliament/28#0",
+"Scottish_Parliament/22#0",
+"Pharmacy/16#0",
+"Civil_disobedience/6#0",
+"Economic_inequality/38#0",
+"Scottish_Parliament/0#0",
+"Construction/12#0",
+"Civil_disobedience/20#0"
+],
+"hybrid+rerank": [
+"Construction/5#0",
+"Scottish_Parliament/22#0",
+"Scottish_Parliament/0#0",
+"Civil_disobedience/6#0",
+"European_Union_law/30#0",
+"Scottish_Parliament/28#0",
+"Scottish_Parliament/23#0",
+"Construction/12#0",
+"Force/11#0",
+"Private_school/17#0"
+]
+}
+}

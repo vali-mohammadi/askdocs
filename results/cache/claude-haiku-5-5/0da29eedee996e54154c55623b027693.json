@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a plug valve\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2169,
+ "output_tokens": 122,
+ "cost_usd": 0.00027790000000000003,
+ "seconds": 5.332486867904663
+}
