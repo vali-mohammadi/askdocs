@@ -1,0 +1,25 @@
+{
+ "note": "US dollars, as reported by the Claude Code CLI. 'all_calls' includes dev-split runs with an earlier prompt whose replies were removed from the cache.",
+ "all_calls": {
+  "claude-haiku-5-5": {
+   "calls": 2999,
+   "usd": 1.035
+  },
+  "claude-sonnet-5-5": {
+   "calls": 600,
+   "usd": 3.017
+  }
+ },
+ "in_cache": {
+  "claude-haiku-5-5": {
+   "calls": 2396,
+   "usd": 0.827
+  },
+  "claude-sonnet-5-5": {
+   "calls": 600,
+   "usd": 3.017
+  }
+ },
+ "uncached_probe_calls_usd": 0.0072,
+ "total_usd": 4.06
+}

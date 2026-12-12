@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"things that are a matter of custom or expectation, such as isolating businesses to a business district and residences to a residential district\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2509,
- "output_tokens": 57,
- "cost_usd": 0.0002794,
- "seconds": 6.30230712890625
-}

@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Each of these models operates deterministically\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2245,
- "output_tokens": 34,
- "cost_usd": 0.00024150000000000002,
- "seconds": 3.6153697967529297
-}

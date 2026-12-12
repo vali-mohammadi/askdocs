@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"turn it off, then hold the power button for 10 seconds until the ring blinks white three times\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 1520,
- "output_tokens": 51,
- "cost_usd": 0.0001775,
- "seconds": 3.9174749851226807
-}

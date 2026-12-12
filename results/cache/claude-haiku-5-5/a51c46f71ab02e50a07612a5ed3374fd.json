@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"protein G (Streptococcus), protein A (Staphylococcus aureus), and protein L (Peptostreptococcus magnus)\", \"passage\": 2}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3025,
- "output_tokens": 1025,
- "cost_usd": 0.0008150000000000001,
- "seconds": 7.164062023162842
-}

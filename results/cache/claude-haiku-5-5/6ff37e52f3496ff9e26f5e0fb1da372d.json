@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"each of these models can be converted to another without providing any extra computational power\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3257,
- "output_tokens": 42,
- "cost_usd": 0.0003467,
- "seconds": 4.7221410274505615
-}

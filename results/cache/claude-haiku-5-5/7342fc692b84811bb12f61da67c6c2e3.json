@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"the courts of member states; the European Commission\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2626,
- "output_tokens": 315,
- "cost_usd": 0.00042009999999999997,
- "seconds": 7.882826089859009
-}

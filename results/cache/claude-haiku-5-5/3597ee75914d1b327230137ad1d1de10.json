@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"over half the enhanced greenhouse effect\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2363,
- "output_tokens": 134,
- "cost_usd": 0.00030330000000000005,
- "seconds": 3.9648513793945312
-}

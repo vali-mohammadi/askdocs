@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Protesters stepped across the \\\"line\\\" at the test site one at a time, at a pre-arranged time, knowing they would be arrested\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2541,
- "output_tokens": 65,
- "cost_usd": 0.0002866,
- "seconds": 6.418651103973389
-}

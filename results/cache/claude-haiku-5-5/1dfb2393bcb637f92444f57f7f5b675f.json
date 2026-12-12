@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Engineering News-Record (ENR)\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2274,
- "output_tokens": 143,
- "cost_usd": 0.0002989,
- "seconds": 10.191805839538574
-}

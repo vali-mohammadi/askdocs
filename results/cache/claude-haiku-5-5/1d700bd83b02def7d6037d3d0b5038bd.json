@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"the Quad\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2588,
- "output_tokens": 27,
- "cost_usd": 0.0002723,
- "seconds": 11.580849885940552
-}

@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"western troops\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2776,
- "output_tokens": 26,
- "cost_usd": 0.00029059999999999996,
- "seconds": 3.7439608573913574
-}

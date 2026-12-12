@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"California\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2075,
- "output_tokens": 176,
- "cost_usd": 0.00029549999999999997,
- "seconds": 3.8650460243225098
-}

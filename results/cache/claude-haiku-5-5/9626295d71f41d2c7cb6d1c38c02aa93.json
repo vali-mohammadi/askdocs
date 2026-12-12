@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"lymphokines\", \"passage\": 3}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2712,
- "output_tokens": 704,
- "cost_usd": 0.0006232,
- "seconds": 6.394026041030884
-}

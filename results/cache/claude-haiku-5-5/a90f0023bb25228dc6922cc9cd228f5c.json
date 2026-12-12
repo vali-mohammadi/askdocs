@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Jean's nephew Maciot de Bethencourt\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2878,
- "output_tokens": 41,
- "cost_usd": 0.0003083,
- "seconds": 4.945112943649292
-}

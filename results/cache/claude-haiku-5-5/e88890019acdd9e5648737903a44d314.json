@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"public policy goals\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3845,
- "output_tokens": 445,
- "cost_usd": 0.000607,
- "seconds": 6.189428091049194
-}

@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Jones et al. 1998 and Briffa 2000\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2582,
- "output_tokens": 140,
- "cost_usd": 0.00032820000000000006,
- "seconds": 10.659695148468018
-}

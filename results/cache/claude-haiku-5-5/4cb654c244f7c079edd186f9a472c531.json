@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"8.8 lb\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3531,
- "output_tokens": 108,
- "cost_usd": 0.00040710000000000003,
- "seconds": 4.509351968765259
-}

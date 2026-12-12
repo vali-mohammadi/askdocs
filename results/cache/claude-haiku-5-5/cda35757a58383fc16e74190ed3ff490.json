@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Treaty on European Union (TEU)\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2860,
- "output_tokens": 96,
- "cost_usd": 0.000334,
- "seconds": 6.666416883468628
-}

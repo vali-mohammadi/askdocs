@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"superheaters to raise the temperature of the steam above its saturated vapour point\", \"passage\": 2}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2513,
- "output_tokens": 47,
- "cost_usd": 0.0002748,
- "seconds": 5.748037099838257
-}

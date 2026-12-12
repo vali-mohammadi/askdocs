@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"a silicon wafer exposed to the solar wind in space\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3410,
- "output_tokens": 297,
- "cost_usd": 0.0004895,
- "seconds": 4.829831838607788
-}

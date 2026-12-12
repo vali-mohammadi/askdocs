@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"by proving upper and lower bounds on the minimum amount of time required by the most efficient algorithm solving a given problem\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2418,
- "output_tokens": 262,
- "cost_usd": 0.00037280000000000006,
- "seconds": 4.114187955856323
-}

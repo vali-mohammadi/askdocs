@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"relatively little work is required to drive the pump\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 1974,
- "output_tokens": 274,
- "cost_usd": 0.0003344,
- "seconds": 8.06754183769226
-}

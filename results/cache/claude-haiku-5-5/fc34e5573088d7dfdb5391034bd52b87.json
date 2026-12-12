@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"James Clerk Maxwell\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2661,
- "output_tokens": 33,
- "cost_usd": 0.00028260000000000004,
- "seconds": 3.630544900894165
-}

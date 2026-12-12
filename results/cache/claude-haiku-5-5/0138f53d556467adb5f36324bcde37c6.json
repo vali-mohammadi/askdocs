@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Tijuana\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 1814,
- "output_tokens": 111,
- "cost_usd": 0.0002369,
- "seconds": 4.488058090209961
-}

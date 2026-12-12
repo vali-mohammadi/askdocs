@@ -295,10 +295,11 @@ def differences_table(differences: list[dict]) -> str:
 def systems_for(tuned: dict, split: str) -> list[System]:
     best, k = tuned.get("retriever", "hybrid"), tuned.get("top_k", 5)
     if split == "dev":
-        out = [System(f"haiku, {name}, top {k}", llm.HAIKU, "grounded", name, k)
+        # The choice on dev: four retrievers with 5 passages, then 3 and 10 passages on hybrid.
+        out = [System(f"haiku, {name}, top 5", llm.HAIKU, "grounded", name, 5)
                for name in RETRIEVERS]  # fmt: skip
-        out += [System(f"haiku, {best}, top {n}", llm.HAIKU, "grounded", best, n)
-                for n in TOP_K if n != k]  # fmt: skip
+        out += [System(f"haiku, hybrid, top {n}", llm.HAIKU, "grounded", "hybrid", n)
+                for n in TOP_K if n != 5]  # fmt: skip
         return out
     out = [
         System("haiku, no documents", llm.HAIKU, "closed-book", None),

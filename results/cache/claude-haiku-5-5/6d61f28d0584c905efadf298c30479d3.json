@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Pattern recognition receptors\", \"passage\": 3}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2553,
- "output_tokens": 606,
- "cost_usd": 0.0005583000000000001,
- "seconds": 6.197273015975952
-}

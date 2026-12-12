@@ -1,8 +1,0 @@
-{
- "text": "{\"status\": \"answered\", \"answer\": \"Chinese physicians were brought along military campaigns by the Mongols as they expanded towards the west\", \"passage\": 1}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2765,
- "output_tokens": 441,
- "cost_usd": 0.000497,
- "seconds": 6.898065805435181
-}
