@@ -49,6 +49,8 @@ class ClaudeCLI:
             timeout=600,
             check=False,
             cwd=tempfile.gettempdir(),
+            # Every prompt here is different, so writing a prompt cache only adds cost.
+            env={**os.environ, "DISABLE_PROMPT_CACHING": "1"},
         )
         if proc.returncode != 0:
             raise RuntimeError(f"claude exited {proc.returncode}: {proc.stderr[:500]}")

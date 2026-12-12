@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"After 30 days we do not accept returns\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1500,
+ "output_tokens": 143,
+ "cost_usd": 0.00022150000000000002,
+ "seconds": 3.2617499828338623
+}

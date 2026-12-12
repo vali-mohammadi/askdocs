@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
-import random
 import re
 import string
 from collections import Counter
 from collections.abc import Sequence
+
+import numpy as np
 
 ARTICLES = re.compile(r"\b(a|an|the)\b")
 PUNCTUATION = str.maketrans("", "", string.punctuation)
@@ -59,10 +60,10 @@ def bootstrap(values: Sequence[float], resamples: int = 2000, seed: int = 0) -> 
     """95% percentile interval for the mean, resampling items with replacement."""
     if not values:
         return (float("nan"), float("nan"))
-    rng = random.Random(seed)
-    n = len(values)
-    means = sorted(sum(rng.choices(values, k=n)) / n for _ in range(resamples))
-    return means[int(0.025 * resamples)], means[int(0.975 * resamples) - 1]
+    data = np.asarray(values, dtype=float)
+    rng = np.random.default_rng(seed)
+    means = np.sort(data[rng.integers(0, len(data), (resamples, len(data)))].mean(axis=1))
+    return float(means[int(0.025 * resamples)]), float(means[int(0.975 * resamples) - 1])
 
 
 def paired_difference(

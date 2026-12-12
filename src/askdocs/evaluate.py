@@ -86,8 +86,7 @@ def first_relevant(ranking: Sequence[int], passages: list[Passage], q: Question)
 def rank_all(
     retriever: retrieve.Retriever, questions: list[Question], depth: int = DEPTH
 ) -> list[list[int]]:
-    if isinstance(retriever, retrieve.Embedding):
-        retriever.warm([q.text for q in questions])
+    retrieve.warm(retriever, [q.text for q in questions])
     return [retriever.search(q.text, depth) for q in questions]
 
 

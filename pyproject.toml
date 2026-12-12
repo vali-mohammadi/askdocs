@@ -10,12 +10,13 @@ dependencies = ["numpy>=1.26"]
 [project.optional-dependencies]
 embed = ["sentence-transformers>=3.0"]
 api = ["anthropic>=0.40"]
+serve = ["starlette>=0.40", "uvicorn>=0.30"]
 
 [project.scripts]
 askdocs = "askdocs.cli:main"
 
 [dependency-groups]
-dev = ["pytest>=8", "rank-bm25>=0.2.2", "ruff>=0.6"]
+dev = ["pytest>=8", "ruff>=0.6", "starlette>=0.40", "httpx>=0.27"]
 
 [build-system]
 requires = ["hatchling"]

@@ -108,6 +108,12 @@ class Embedding:
         return top(self.scores(query), k)
 
 
+def warm(retriever: Retriever, queries: Sequence[str]) -> None:
+    """Let a retriever prepare a batch of queries at once, if it knows how."""
+    if hasattr(retriever, "warm"):
+        retriever.warm(queries)
+
+
 def rrf(rankings: Sequence[Sequence[int]], k: int, c: int = 60) -> list[int]:
     """Reciprocal rank fusion (Cormack et al. 2009): score = sum of 1 / (c + rank)."""
     scores: dict[int, float] = {}
@@ -122,6 +128,10 @@ class Hybrid:
         self.parts = parts
         self.depth = depth
         self.c = c
+
+    def warm(self, queries: Sequence[str]) -> None:
+        for part in self.parts:
+            warm(part, queries)
 
     def search(self, query: str, k: int) -> list[int]:
         return rrf([p.search(query, self.depth) for p in self.parts], k, self.c)
@@ -152,6 +162,9 @@ class Rerank:
         self.texts = texts
         self.scorer = scorer
         self.depth = depth
+
+    def warm(self, queries: Sequence[str]) -> None:
+        warm(self.base, queries)
 
     def search(self, query: str, k: int) -> list[int]:
         candidates = self.base.search(query, max(self.depth, k))

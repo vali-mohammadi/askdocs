@@ -1,9 +1,10 @@
-"""Command line: fetch, retrieval, tune, eval, demo, ask."""
+"""Command line: fetch, tune, retrieval, eval, demo, ask, serve."""
 
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import textwrap
 from pathlib import Path
@@ -148,6 +149,29 @@ def cmd_ask(args: argparse.Namespace) -> None:
                llm.Cached(llm.default_backend()))  # fmt: skip
 
 
+def cmd_serve(args: argparse.Namespace) -> None:
+    secret = os.environ.get("ASKDOCS_WEBHOOK_SECRET", "").encode()
+    if not secret:
+        sys.exit("Set ASKDOCS_WEBHOOK_SECRET to the secret you gave GitHub for the webhook.")
+    try:
+        import uvicorn
+
+        from . import jobs, serve
+        from .live import LiveIndex
+    except ImportError:
+        sys.exit("The service needs its extra: uv sync --extra serve")
+    embedder = models()[0] if args.retriever == "hybrid" else None
+    index = LiveIndex(Path(args.docs), embedder)
+    report = index.refresh()
+    print(f"Indexed {len(index.snapshot.passages)} passages from {len(report['added'])} files.")
+    Path(args.db).parent.mkdir(parents=True, exist_ok=True)
+    sync = (lambda: serve.git_pull(args.docs)) if args.pull else None
+    model = {"haiku": llm.HAIKU, "sonnet": llm.SONNET}[args.model]
+    app = serve.create_app(index, jobs.Queue(args.db), llm.default_backend(), secret, model,
+                           args.k, sync)  # fmt: skip
+    uvicorn.run(app, host=args.host, port=args.port)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="askdocs", description=__doc__)
     sub = parser.add_subparsers(required=True)
@@ -179,6 +203,17 @@ def main() -> None:
     p.add_argument("--model", choices=["haiku", "sonnet"], default="haiku")
     p.add_argument("-k", type=int, default=5, help="passages given to the model")
     p.set_defaults(run=cmd_ask)
+
+    p = sub.add_parser("serve", help="HTTP service with /ask and a GitHub webhook")
+    p.add_argument("--docs", required=True, help="folder of documents, usually a git checkout")
+    p.add_argument("--pull", action="store_true", help="run git pull in --docs before re-indexing")
+    p.add_argument("--db", default="data/jobs.sqlite", help="where the job queue is stored")
+    p.add_argument("--retriever", choices=["bm25", "hybrid"], default="bm25")
+    p.add_argument("--model", choices=["haiku", "sonnet"], default="haiku")
+    p.add_argument("-k", type=int, default=5)
+    p.add_argument("--host", default="127.0.0.1")
+    p.add_argument("--port", type=int, default=8000)
+    p.set_defaults(run=cmd_serve)
 
     args = parser.parse_args()
     args.run(args)
