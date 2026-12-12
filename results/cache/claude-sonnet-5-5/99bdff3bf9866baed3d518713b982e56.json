@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the Parliamentary Bureau\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2601,
+ "output_tokens": 34,
+ "cost_usd": 0.005542,
+ "seconds": 5.051565885543823
+}

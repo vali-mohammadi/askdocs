@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Observations on the Geology of the United States explanatory of a Geological Map\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2393,
+ "output_tokens": 147,
+ "cost_usd": 0.0003128,
+ "seconds": 5.864941120147705
+}

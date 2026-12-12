@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mental Health (Care and Treatment) (Scotland) Act 2003\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2760,
+ "output_tokens": 228,
+ "cost_usd": 0.00039,
+ "seconds": 3.162102699279785
+}

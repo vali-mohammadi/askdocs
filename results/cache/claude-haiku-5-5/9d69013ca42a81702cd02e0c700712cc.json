@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pleurobrachia\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2730,
+ "output_tokens": 31,
+ "cost_usd": 0.00028849999999999997,
+ "seconds": 5.80224084854126
+}

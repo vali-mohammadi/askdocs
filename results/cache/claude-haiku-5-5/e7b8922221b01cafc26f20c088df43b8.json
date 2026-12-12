@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1919\u20131921 (ended with the Peace of Riga, March 1921)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1064,
+ "output_tokens": 105,
+ "cost_usd": 0.0001589,
+ "seconds": 2.4589922428131104
+}

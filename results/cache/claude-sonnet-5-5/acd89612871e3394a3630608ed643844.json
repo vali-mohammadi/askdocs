@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Some Christianized Yamasee (resettled to the coast of Mexico)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2700,
+ "output_tokens": 225,
+ "cost_usd": 0.0076500000000000005,
+ "seconds": 4.379284143447876
+}

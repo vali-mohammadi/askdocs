@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Blackstone Avenue and McKinley Avenue\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1044,
+ "output_tokens": 35,
+ "cost_usd": 0.002438,
+ "seconds": 5.086410999298096
+}

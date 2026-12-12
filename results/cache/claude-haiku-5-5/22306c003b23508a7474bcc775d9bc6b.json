@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"public policy\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1065,
+ "output_tokens": 207,
+ "cost_usd": 0.00021,
+ "seconds": 4.017343997955322
+}

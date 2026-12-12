@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Aircraft noise (I'm not fully certain)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1055,
+ "output_tokens": 195,
+ "cost_usd": 0.004059999999999999,
+ "seconds": 5.888098955154419
+}

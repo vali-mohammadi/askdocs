@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the animal's \\\"mood\\\", in other words the overall state of the nervous system\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2614,
+ "output_tokens": 189,
+ "cost_usd": 0.00035590000000000003,
+ "seconds": 5.441460371017456
+}

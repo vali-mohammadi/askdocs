@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a knot that cannot be written as the knot sum of two nontrivial knots\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2866,
+ "output_tokens": 47,
+ "cost_usd": 0.0003101,
+ "seconds": 3.1184420585632324
+}

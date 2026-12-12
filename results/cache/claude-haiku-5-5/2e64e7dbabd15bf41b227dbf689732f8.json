@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"carbon dioxide\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2726,
+ "output_tokens": 129,
+ "cost_usd": 0.0003371,
+ "seconds": 3.1506638526916504
+}

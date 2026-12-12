@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"diploblastic\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2745,
+ "output_tokens": 103,
+ "cost_usd": 0.000326,
+ "seconds": 3.566973924636841
+}

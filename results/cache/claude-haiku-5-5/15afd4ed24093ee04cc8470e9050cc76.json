@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Two long tentacles\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1074,
+ "output_tokens": 118,
+ "cost_usd": 0.0001664,
+ "seconds": 2.871744155883789
+}

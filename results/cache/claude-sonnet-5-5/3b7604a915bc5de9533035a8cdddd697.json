@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Soviet Red Army (Battle of Warsaw, 1920)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1047,
+ "output_tokens": 103,
+ "cost_usd": 0.003124,
+ "seconds": 7.847044229507446
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"ARPANET: first message sent 29 October 1969, becoming operational that year. SITA: its message-switching network was operational in the early-to-mid 1960s (about 1964), but I'm not certain of the exact date.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1062,
+ "output_tokens": 624,
+ "cost_usd": 0.0004182,
+ "seconds": 5.342728853225708
+}

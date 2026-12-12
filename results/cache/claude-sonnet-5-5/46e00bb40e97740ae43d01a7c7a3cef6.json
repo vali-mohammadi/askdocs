@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a balance sensor consisting of a statolith, a solid particle supported on four bundles of cilia (\\\"balancers\\\") that sense its orientation\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2468,
+ "output_tokens": 69,
+ "cost_usd": 0.005626,
+ "seconds": 4.541284084320068
+}

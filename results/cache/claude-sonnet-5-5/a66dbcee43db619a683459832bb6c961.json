@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"wages and profits\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3580,
+ "output_tokens": 28,
+ "cost_usd": 0.0074399999999999996,
+ "seconds": 2.7098166942596436
+}

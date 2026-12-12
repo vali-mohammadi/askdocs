@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Its layer-two protocol, LAPB (a HDLC subset), sets up a logical link with a SABM/UA handshake, uses sequence-numbered, acknowledged frames for reliable delivery, and ends with DISC/UA.\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1047,
+ "output_tokens": 94,
+ "cost_usd": 0.003034,
+ "seconds": 5.747913837432861
+}

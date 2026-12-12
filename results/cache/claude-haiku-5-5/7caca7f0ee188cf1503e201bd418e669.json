@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The principle of faunal succession\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2586,
+ "output_tokens": 32,
+ "cost_usd": 0.00027460000000000006,
+ "seconds": 3.504765033721924
+}

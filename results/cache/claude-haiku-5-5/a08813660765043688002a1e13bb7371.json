@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 4 to 5 years (elected October 1978)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 147,
+ "cost_usd": 0.0001802,
+ "seconds": 3.206238031387329
+}

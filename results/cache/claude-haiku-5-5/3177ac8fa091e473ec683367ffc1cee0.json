@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"traditional private schools\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2391,
+ "output_tokens": 180,
+ "cost_usd": 0.00032910000000000003,
+ "seconds": 3.550305128097534
+}

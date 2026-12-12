@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1901 (under American colonial rule, with the arrival of the Thomasites)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 42,
+ "cost_usd": 0.002518,
+ "seconds": 3.116006851196289
+}

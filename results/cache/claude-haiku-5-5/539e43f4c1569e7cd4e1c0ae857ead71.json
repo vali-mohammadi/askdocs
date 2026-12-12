@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Arab oil producers linked any future policy changes to peace between the belligerents\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2412,
+ "output_tokens": 454,
+ "cost_usd": 0.0004682,
+ "seconds": 4.195178985595703
+}

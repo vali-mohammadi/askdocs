@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A robust, efficient network that shares communication lines among many users\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1064,
+ "output_tokens": 231,
+ "cost_usd": 0.00022190000000000003,
+ "seconds": 3.821307897567749
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Optical interference figures of minerals (e.g., uniaxial vs. biaxial character, optic sign, and optic axial angle 2V)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1053,
+ "output_tokens": 63,
+ "cost_usd": 0.0027359999999999997,
+ "seconds": 4.482445001602173
+}

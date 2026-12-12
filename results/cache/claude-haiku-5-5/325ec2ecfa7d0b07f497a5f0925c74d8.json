@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Segregation academies\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1077,
+ "output_tokens": 69,
+ "cost_usd": 0.00014220000000000001,
+ "seconds": 2.847764015197754
+}

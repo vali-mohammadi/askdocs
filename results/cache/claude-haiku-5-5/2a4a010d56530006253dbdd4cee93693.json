@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Honda: 1982 (Marysville, OH). Toyota: 1988 (Georgetown, KY), after its 1984 NUMMI joint venture with GM in Fremont, CA. Nissan: 1983 (Smyrna, TN).\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1074,
+ "output_tokens": 431,
+ "cost_usd": 0.0003229,
+ "seconds": 4.284166097640991
+}

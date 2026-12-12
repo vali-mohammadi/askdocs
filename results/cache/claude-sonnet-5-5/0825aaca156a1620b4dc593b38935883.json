@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"[256kn + 1, 256k(n + 1) \u2212 1]\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2485,
+ "output_tokens": 44,
+ "cost_usd": 0.00541,
+ "seconds": 3.9008281230926514
+}

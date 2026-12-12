@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Francisco de Orellana\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2701,
+ "output_tokens": 115,
+ "cost_usd": 0.0003276,
+ "seconds": 7.38789176940918
+}

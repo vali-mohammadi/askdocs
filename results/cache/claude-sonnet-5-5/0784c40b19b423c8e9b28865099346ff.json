@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"William Haines\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 21,
+ "cost_usd": 0.002294,
+ "seconds": 4.839749097824097
+}

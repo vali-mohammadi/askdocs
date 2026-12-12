@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"controlled by the market\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2740,
+ "output_tokens": 426,
+ "cost_usd": 0.000487,
+ "seconds": 4.356282949447632
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"political parties\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2676,
+ "output_tokens": 26,
+ "cost_usd": 0.005612,
+ "seconds": 5.24068808555603
+}

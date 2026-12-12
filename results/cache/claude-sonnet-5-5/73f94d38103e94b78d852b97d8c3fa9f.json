@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Euler\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2536,
+ "output_tokens": 26,
+ "cost_usd": 0.005332,
+ "seconds": 2.5414350032806396
+}

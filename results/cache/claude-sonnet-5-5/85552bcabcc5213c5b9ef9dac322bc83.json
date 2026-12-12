@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"CBSE\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2622,
+ "output_tokens": 27,
+ "cost_usd": 0.005514000000000001,
+ "seconds": 3.1913061141967773
+}

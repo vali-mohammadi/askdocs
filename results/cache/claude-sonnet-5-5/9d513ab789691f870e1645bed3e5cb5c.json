@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1919\u20131921 (February 1919 to March 1921)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1043,
+ "output_tokens": 35,
+ "cost_usd": 0.0024360000000000002,
+ "seconds": 6.407876014709473
+}

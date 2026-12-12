@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pierre de Rigaud, Marquis de Vaudreuil (with Jeffery Amherst), in the Capitulation of Montreal\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 221,
+ "cost_usd": 0.004308,
+ "seconds": 6.75363302230835
+}

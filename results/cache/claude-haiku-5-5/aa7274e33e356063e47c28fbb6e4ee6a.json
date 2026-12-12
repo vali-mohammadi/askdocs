@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"None. No car is made in Broadmeadows now. Ford's Broadmeadows plant in Melbourne closed in 2016.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1070,
+ "output_tokens": 407,
+ "cost_usd": 0.0003105,
+ "seconds": 3.7968878746032715
+}

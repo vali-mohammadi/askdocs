@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Megafauna (large seed-dispersing animals)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1051,
+ "output_tokens": 536,
+ "cost_usd": 0.007462,
+ "seconds": 8.659988164901733
+}

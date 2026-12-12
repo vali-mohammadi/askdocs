@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Skirmish of the Brick Church\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2582,
+ "output_tokens": 200,
+ "cost_usd": 0.00035820000000000003,
+ "seconds": 3.9337708950042725
+}

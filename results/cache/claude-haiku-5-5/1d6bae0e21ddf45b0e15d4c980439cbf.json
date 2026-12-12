@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"koncerty\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2399,
+ "output_tokens": 585,
+ "cost_usd": 0.0005324,
+ "seconds": 4.8455259799957275
+}

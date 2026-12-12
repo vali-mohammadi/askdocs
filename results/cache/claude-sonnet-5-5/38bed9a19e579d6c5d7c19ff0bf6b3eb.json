@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Approximately 1,000 British soldiers were killed or injured\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2420,
+ "output_tokens": 104,
+ "cost_usd": 0.00588,
+ "seconds": 3.1367197036743164
+}

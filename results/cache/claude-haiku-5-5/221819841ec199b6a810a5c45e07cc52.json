@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not stated; the passage only says the Black Death killed about 40% of Egypt's population\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2711,
+ "output_tokens": 342,
+ "cost_usd": 0.00044209999999999996,
+ "seconds": 3.89980411529541
+}

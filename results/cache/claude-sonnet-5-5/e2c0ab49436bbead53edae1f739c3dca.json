@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Until 1796 (it became capital in 1596)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2796,
+ "output_tokens": 301,
+ "cost_usd": 0.008602,
+ "seconds": 5.050775051116943
+}

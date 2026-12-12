@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A geologist (geochemist/petrologist)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1052,
+ "output_tokens": 32,
+ "cost_usd": 0.002424,
+ "seconds": 5.675359010696411
+}

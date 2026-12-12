@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"ctenophores\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2701,
+ "output_tokens": 515,
+ "cost_usd": 0.0005276,
+ "seconds": 4.439586877822876
+}

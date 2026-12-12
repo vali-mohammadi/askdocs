@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Some species grow up to about 20% of their body length per day.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1060,
+ "output_tokens": 186,
+ "cost_usd": 0.000199,
+ "seconds": 5.412705183029175
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 20 to 1 (roughly 1.5 million British colonists to 70,000 French in North America, c. 1750s)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 241,
+ "cost_usd": 0.004494,
+ "seconds": 8.197908878326416
+}

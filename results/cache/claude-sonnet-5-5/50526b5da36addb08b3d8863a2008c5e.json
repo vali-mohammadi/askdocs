@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1720 in Marseille\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2566,
+ "output_tokens": 31,
+ "cost_usd": 0.005442000000000001,
+ "seconds": 5.847504138946533
+}

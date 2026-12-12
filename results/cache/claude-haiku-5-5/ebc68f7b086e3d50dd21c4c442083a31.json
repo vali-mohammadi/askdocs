@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Modernist (functionalist)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 256,
+ "cost_usd": 0.0002347,
+ "seconds": 3.5647287368774414
+}

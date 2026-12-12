@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"flying, driving and boating\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2382,
+ "output_tokens": 31,
+ "cost_usd": 0.005074,
+ "seconds": 2.329024076461792
+}

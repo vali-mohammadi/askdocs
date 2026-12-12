@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Iran\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2952,
+ "output_tokens": 26,
+ "cost_usd": 0.006164,
+ "seconds": 4.476070165634155
+}

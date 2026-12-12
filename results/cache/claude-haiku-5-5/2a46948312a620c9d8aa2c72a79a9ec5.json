@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Antarctica (the polar regions in general)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 200,
+ "cost_usd": 0.00020679999999999999,
+ "seconds": 4.9156270027160645
+}

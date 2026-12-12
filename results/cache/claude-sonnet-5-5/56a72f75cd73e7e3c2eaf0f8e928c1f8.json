@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the old country-western show at The Fresno Barn\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2812,
+ "output_tokens": 38,
+ "cost_usd": 0.006004,
+ "seconds": 3.345855951309204
+}

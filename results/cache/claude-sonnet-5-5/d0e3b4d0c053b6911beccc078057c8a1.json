@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"libertarian\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2555,
+ "output_tokens": 27,
+ "cost_usd": 0.00538,
+ "seconds": 5.667215824127197
+}

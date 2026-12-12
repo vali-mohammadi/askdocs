@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"at the narrow end of the egg-shaped body\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2496,
+ "output_tokens": 38,
+ "cost_usd": 0.005372,
+ "seconds": 3.1092400550842285
+}

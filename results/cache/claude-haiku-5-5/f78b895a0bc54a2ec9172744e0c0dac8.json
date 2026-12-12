@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"its distinctive flared base\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2480,
+ "output_tokens": 133,
+ "cost_usd": 0.0003145,
+ "seconds": 3.6807119846343994
+}

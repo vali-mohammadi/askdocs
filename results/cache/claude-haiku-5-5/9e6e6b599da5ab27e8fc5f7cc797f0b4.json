@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Home arena of the Philadelphia Flyers and 76ers, and it hosted the 2016 Democratic National Convention.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1070,
+ "output_tokens": 616,
+ "cost_usd": 0.000415,
+ "seconds": 5.2981650829315186
+}

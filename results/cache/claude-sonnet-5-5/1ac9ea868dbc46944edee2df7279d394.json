@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"After liberation\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2452,
+ "output_tokens": 110,
+ "cost_usd": 0.006004000000000001,
+ "seconds": 3.366485595703125
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Jazz festivals\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1059,
+ "output_tokens": 24,
+ "cost_usd": 0.0023580000000000003,
+ "seconds": 6.939122915267944
+}

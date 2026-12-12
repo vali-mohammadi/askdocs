@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"expansionism\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1078,
+ "output_tokens": 554,
+ "cost_usd": 0.00038480000000000003,
+ "seconds": 4.754842758178711
+}

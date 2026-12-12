@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Tanacharison (the Half King)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 182,
+ "cost_usd": 0.003916,
+ "seconds": 5.9939796924591064
+}

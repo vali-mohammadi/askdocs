@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A balance/orientation sensory organ in many invertebrates (e.g., mollusks, crustaceans, jellyfish) containing a statolith that detects gravity and body position\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1031,
+ "output_tokens": 73,
+ "cost_usd": 0.002792,
+ "seconds": 8.083568096160889
+}

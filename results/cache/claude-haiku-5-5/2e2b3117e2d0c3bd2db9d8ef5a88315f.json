@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1993. Oded Galor and Joseph Zeira published their paper on income distribution and macroeconomics that year. It did not present 'old' information; it modeled how inequality affects growth.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1065,
+ "output_tokens": 621,
+ "cost_usd": 0.000417,
+ "seconds": 5.766776084899902
+}

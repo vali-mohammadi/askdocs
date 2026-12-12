@@ -94,11 +94,11 @@ def cmd_retrieval(args: argparse.Namespace) -> None:
 def write(split: str, summary: dict, rows: list[dict]) -> None:
     out = evaluate.RESULTS / split
     scores = json.loads((out / "retrieval.json").read_text())
+    names = {row["system"] for row in rows}
+    pairs = [p for p in evaluate.comparisons(evaluate.load_tuned(), split) if set(p) <= names]
+    differences = [evaluate.compare(rows, a, b) for a, b in pairs]
     (out / "summary.json").write_text(
-        json.dumps(
-            {"retrieval": scores, "answers": summary, "cache_cost_usd": round(llm.spent(), 4)},
-            indent=1,
-        )  # fmt: skip
+        json.dumps({"retrieval": scores, "answers": summary, "differences": differences}, indent=1)
     )
     evaluate.write_rows(rows, out / "per_question.csv")
     table = (
@@ -106,6 +106,11 @@ def write(split: str, summary: dict, rows: list[dict]) -> None:
         f"Answers, {next(iter(summary.values()))['questions']} questions\n\n"
         f"{evaluate.answer_table(summary)}\n"
     )
+    if differences:
+        table += (
+            "\nPaired differences in points, over the same questions\n\n"
+            f"{evaluate.differences_table(differences)}\n"
+        )
     (out / "table.md").write_text(table)
     print(table)
 

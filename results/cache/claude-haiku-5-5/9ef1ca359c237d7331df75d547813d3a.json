@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"petrographic microscope\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2297,
+ "output_tokens": 112,
+ "cost_usd": 0.0002857,
+ "seconds": 2.9779489040374756
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Masovian gothic style\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2609,
+ "output_tokens": 141,
+ "cost_usd": 0.00033140000000000003,
+ "seconds": 4.4629011154174805
+}

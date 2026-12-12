@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The 17th century (c. 1604\u20131608 onward, with the founding of Port Royal and Quebec) \u2013 the first French colonial empire\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 60,
+ "cost_usd": 0.0026960000000000005,
+ "seconds": 6.593573808670044
+}

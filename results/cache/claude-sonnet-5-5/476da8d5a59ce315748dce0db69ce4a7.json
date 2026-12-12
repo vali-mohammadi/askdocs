@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"fish larvae and small crustaceans\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2913,
+ "output_tokens": 35,
+ "cost_usd": 0.006175999999999999,
+ "seconds": 5.544147253036499
+}

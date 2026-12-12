@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Japantown (along Tulare Street, between H and M Streets)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1081,
+ "output_tokens": 345,
+ "cost_usd": 0.0002806,
+ "seconds": 4.16029691696167
+}

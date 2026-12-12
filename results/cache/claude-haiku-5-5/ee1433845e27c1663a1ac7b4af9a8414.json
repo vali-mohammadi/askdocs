@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No capital existed in 1313. Prussia was not a unified state then. The Teutonic Order's seat in Prussia was Marienburg (Malbork), from 1309.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 440,
+ "cost_usd": 0.00032680000000000003,
+ "seconds": 5.756118059158325
+}

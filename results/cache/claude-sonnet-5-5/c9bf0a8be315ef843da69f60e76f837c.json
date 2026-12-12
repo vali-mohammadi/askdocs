@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"life expectancy\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2423,
+ "output_tokens": 28,
+ "cost_usd": 0.0051259999999999995,
+ "seconds": 2.8232691287994385
+}

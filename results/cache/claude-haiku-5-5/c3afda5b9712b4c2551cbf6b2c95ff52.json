@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"colonizing empires\", \"passage\": 5}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2661,
+ "output_tokens": 197,
+ "cost_usd": 0.0003646,
+ "seconds": 4.511117696762085
+}

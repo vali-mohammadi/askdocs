@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The premise is false: Leibniz did not prove Fermat's little theorem. Fermat stated it, and Euler gave the first published proof in 1736.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1082,
+ "output_tokens": 377,
+ "cost_usd": 0.0002967,
+ "seconds": 4.275538921356201
+}

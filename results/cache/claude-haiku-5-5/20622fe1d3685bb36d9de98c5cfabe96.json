@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"It challenged the view that continents and ocean floors were fixed, showing that the lithosphere's large crustal blocks move. This led to plate tectonics, the framework that explains the lithosphere's structure and motion.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 249,
+ "cost_usd": 0.0002318,
+ "seconds": 3.9531502723693848
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"tribes that did not want to do business with the British\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2600,
+ "output_tokens": 634,
+ "cost_usd": 0.000577,
+ "seconds": 5.3956310749053955
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The cycles by which chemical elements (e.g., carbon, nitrogen, phosphorus, sulfur, water) move through living organisms and the atmosphere, hydrosphere, lithosphere and soil, via biological, geological and chemical processes\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1036,
+ "output_tokens": 98,
+ "cost_usd": 0.003052,
+ "seconds": 3.951422929763794
+}

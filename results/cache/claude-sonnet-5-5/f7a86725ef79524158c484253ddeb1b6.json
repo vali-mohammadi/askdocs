@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Ambiguous. Sunnyside Gardens (Queens) was designed by Clarence Stein and Henry Wright; Washington Irving's Sunnyside home was designed by Irving with artist George Harvey.\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1041,
+ "output_tokens": 350,
+ "cost_usd": 0.005582,
+ "seconds": 5.481969833374023
+}

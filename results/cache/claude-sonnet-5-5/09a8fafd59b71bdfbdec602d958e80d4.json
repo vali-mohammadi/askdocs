@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1772\u20131793 (Merlini's rebuilding for King Stanis\u0142aw August Poniatowski)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1041,
+ "output_tokens": 309,
+ "cost_usd": 0.0051719999999999995,
+ "seconds": 7.7475221157073975
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a First Minister\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2537,
+ "output_tokens": 184,
+ "cost_usd": 0.00034570000000000005,
+ "seconds": 2.9508259296417236
+}

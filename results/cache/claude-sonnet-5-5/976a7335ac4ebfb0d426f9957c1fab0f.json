@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the best teachers\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2297,
+ "output_tokens": 28,
+ "cost_usd": 0.004874,
+ "seconds": 3.0749759674072266
+}

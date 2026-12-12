@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"informal imperialism\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2908,
+ "output_tokens": 209,
+ "cost_usd": 0.0003953,
+ "seconds": 3.8090779781341553
+}

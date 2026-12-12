@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"biostratigraphers\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2213,
+ "output_tokens": 233,
+ "cost_usd": 0.006756,
+ "seconds": 9.278028011322021
+}

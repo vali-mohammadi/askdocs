@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Marienburg (Malbork), seat of the Teutonic Order's state in Prussia\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 373,
+ "cost_usd": 0.005814,
+ "seconds": 8.852551937103271
+}

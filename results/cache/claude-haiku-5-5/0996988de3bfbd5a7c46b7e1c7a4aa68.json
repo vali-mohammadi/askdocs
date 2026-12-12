@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"generate primes\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2427,
+ "output_tokens": 27,
+ "cost_usd": 0.0002562,
+ "seconds": 2.9045560359954834
+}

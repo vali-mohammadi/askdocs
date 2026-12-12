@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"about 3,000 troupes de la marine, companies of colonial regulars\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2302,
+ "output_tokens": 204,
+ "cost_usd": 0.0003322,
+ "seconds": 4.351629018783569
+}

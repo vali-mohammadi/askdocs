@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"it has survived many wars, conflicts and invasions throughout its long history\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2706,
+ "output_tokens": 261,
+ "cost_usd": 0.00040110000000000005,
+ "seconds": 4.194559812545776
+}

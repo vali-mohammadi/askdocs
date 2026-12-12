@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Kitasato Shibasabur\u014d\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1084,
+ "output_tokens": 210,
+ "cost_usd": 0.00021339999999999998,
+ "seconds": 3.0876619815826416
+}

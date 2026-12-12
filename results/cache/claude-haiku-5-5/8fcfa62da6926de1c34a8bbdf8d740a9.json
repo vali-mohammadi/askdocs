@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 95 (approximate, for the US adult population)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 406,
+ "cost_usd": 0.0003097,
+ "seconds": 4.260404825210571
+}

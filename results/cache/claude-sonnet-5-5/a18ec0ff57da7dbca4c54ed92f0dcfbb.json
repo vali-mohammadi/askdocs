@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Ann Hardy (low confidence)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1040,
+ "output_tokens": 613,
+ "cost_usd": 0.00821,
+ "seconds": 8.430243968963623
+}

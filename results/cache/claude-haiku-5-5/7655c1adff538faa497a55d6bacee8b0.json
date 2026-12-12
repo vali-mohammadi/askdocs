@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No known attack on Spain in 1565 is recorded. The major Ottoman attack that year was the siege of Malta, led by Mustafa Pasha and Piyale Pasha.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 726,
+ "cost_usd": 0.0004698,
+ "seconds": 7.235179901123047
+}

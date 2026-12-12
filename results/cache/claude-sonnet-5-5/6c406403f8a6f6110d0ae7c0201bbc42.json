@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"nominate speakers (make direct representations to nominate speakers for Time for Reflection)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2677,
+ "output_tokens": 51,
+ "cost_usd": 0.005864,
+ "seconds": 3.0360591411590576
+}

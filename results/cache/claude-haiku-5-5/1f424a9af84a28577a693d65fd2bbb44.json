@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"economic growth spells (not the rate of growth)\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2132,
+ "output_tokens": 38,
+ "cost_usd": 0.00023220000000000003,
+ "seconds": 3.817586898803711
+}

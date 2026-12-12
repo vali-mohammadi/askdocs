@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"wages and profits\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3603,
+ "output_tokens": 96,
+ "cost_usd": 0.0004083,
+ "seconds": 2.8029158115386963
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a close US ally\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2771,
+ "output_tokens": 28,
+ "cost_usd": 0.005822,
+ "seconds": 2.647674083709717
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Nothing \u2014 UDP is best-effort with no guarantees of delivery, ordering, or duplicate protection\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1043,
+ "output_tokens": 52,
+ "cost_usd": 0.0026060000000000002,
+ "seconds": 3.6542131900787354
+}

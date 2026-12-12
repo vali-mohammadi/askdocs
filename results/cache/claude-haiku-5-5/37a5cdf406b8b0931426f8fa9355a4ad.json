@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"counties or powiats\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2813,
+ "output_tokens": 508,
+ "cost_usd": 0.0005353000000000001,
+ "seconds": 7.618820905685425
+}

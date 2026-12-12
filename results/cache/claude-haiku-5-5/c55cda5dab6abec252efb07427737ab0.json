@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a major part of the Internet backbone\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2261,
+ "output_tokens": 303,
+ "cost_usd": 0.0003776,
+ "seconds": 4.878158807754517
+}

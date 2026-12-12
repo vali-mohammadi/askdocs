@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Isuzu (Chevrolet), Mitsubishi (Dodge); no partnership is stated for Toyota\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2425,
+ "output_tokens": 360,
+ "cost_usd": 0.0004225,
+ "seconds": 4.501390695571899
+}

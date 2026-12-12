@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"declare martial law and sent the state militia\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2732,
+ "output_tokens": 129,
+ "cost_usd": 0.0003377,
+ "seconds": 3.8579678535461426
+}

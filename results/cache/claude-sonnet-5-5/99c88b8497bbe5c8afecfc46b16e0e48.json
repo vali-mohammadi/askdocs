@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Former Model C schools charge higher fees than other public schools (often much higher), since they rely on school fees set by governing bodies to supplement state funding.\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1054,
+ "output_tokens": 63,
+ "cost_usd": 0.002738,
+ "seconds": 5.570508003234863
+}

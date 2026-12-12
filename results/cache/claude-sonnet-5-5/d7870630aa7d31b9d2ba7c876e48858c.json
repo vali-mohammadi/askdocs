@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"FMCG manufacturing, metal processing, steel and electronic manufacturing and food processing\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2689,
+ "output_tokens": 53,
+ "cost_usd": 0.005908,
+ "seconds": 3.4727370738983154
+}

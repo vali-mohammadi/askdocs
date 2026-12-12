@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the Garden Lobby\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2483,
+ "output_tokens": 31,
+ "cost_usd": 0.005276,
+ "seconds": 2.7970778942108154
+}

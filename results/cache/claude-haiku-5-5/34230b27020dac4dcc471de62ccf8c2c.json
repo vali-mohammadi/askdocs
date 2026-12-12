@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A decade after the 1973 oil crisis\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2350,
+ "output_tokens": 257,
+ "cost_usd": 0.0003635,
+ "seconds": 4.132536172866821
+}

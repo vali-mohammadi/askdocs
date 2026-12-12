@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"It is a simple method to compute primes\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2528,
+ "output_tokens": 34,
+ "cost_usd": 0.005396,
+ "seconds": 3.146718978881836
+}

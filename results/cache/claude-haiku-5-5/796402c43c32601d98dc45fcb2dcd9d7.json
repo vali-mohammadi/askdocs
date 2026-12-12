@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"their business is chronically understaffed\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3563,
+ "output_tokens": 105,
+ "cost_usd": 0.00040880000000000007,
+ "seconds": 6.9594926834106445
+}

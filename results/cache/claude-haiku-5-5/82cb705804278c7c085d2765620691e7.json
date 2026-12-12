@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Store-and-forward switching of independently routed packets, using statistical multiplexing\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1059,
+ "output_tokens": 147,
+ "cost_usd": 0.00017940000000000002,
+ "seconds": 2.898632764816284
+}

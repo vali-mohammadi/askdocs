@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Fort Caroline\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2949,
+ "output_tokens": 230,
+ "cost_usd": 0.00040990000000000004,
+ "seconds": 4.813419818878174
+}

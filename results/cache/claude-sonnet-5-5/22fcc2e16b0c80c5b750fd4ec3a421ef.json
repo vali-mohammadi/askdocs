@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Taoism (Daoism)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1044,
+ "output_tokens": 193,
+ "cost_usd": 0.004018,
+ "seconds": 7.412930727005005
+}

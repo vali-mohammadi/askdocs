@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"2 million British North American colonists compared with roughly 60,000 European settlers in New France\", \"passage\": 4}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2407,
+ "output_tokens": 477,
+ "cost_usd": 0.0004792,
+ "seconds": 8.091935157775879
+}

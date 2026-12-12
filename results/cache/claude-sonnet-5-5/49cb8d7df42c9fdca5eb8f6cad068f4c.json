@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Edwin Woodward (Fresno's Woodward Park, from his land donation). The name is ambiguous, since Tulsa also has a Woodward Park.\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1039,
+ "output_tokens": 748,
+ "cost_usd": 0.009558,
+ "seconds": 11.603620052337646
+}

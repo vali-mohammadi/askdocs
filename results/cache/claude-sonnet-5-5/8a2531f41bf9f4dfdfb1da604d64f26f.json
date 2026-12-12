@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Indigenous territories (lands of Indigenous peoples)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1054,
+ "output_tokens": 37,
+ "cost_usd": 0.002478,
+ "seconds": 7.909585952758789
+}

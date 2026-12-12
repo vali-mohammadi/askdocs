@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Because it repeatedly recovered from devastating defeats and near-destruction (e.g., Napoleonic defeat at Jena 1806, then reforms and rebirth as a leading power), rising again quickly\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1055,
+ "output_tokens": 84,
+ "cost_usd": 0.00295,
+ "seconds": 6.5146989822387695
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a petrographic microscope (optical microscopy of thin sections)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2401,
+ "output_tokens": 126,
+ "cost_usd": 0.006062,
+ "seconds": 4.5753562450408936
+}

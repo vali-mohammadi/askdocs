@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"$5.11 a barrel\", \"passage\": 2}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2500,
+ "output_tokens": 32,
+ "cost_usd": 0.00532,
+ "seconds": 3.135744094848633
+}

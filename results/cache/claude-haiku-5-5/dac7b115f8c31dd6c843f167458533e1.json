@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Informal imperialism (formal imperialism is the contrast)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1080,
+ "output_tokens": 138,
+ "cost_usd": 0.00017700000000000002,
+ "seconds": 3.483299970626831
+}

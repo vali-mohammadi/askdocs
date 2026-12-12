@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the late Ralph Woodward\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2858,
+ "output_tokens": 33,
+ "cost_usd": 0.006045999999999999,
+ "seconds": 5.018198013305664
+}

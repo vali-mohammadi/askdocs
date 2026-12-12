@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Port of New York and New Jersey\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1066,
+ "output_tokens": 316,
+ "cost_usd": 0.00026460000000000003,
+ "seconds": 3.664965867996216
+}

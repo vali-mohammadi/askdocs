@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"flying, driving and boating\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2272,
+ "output_tokens": 127,
+ "cost_usd": 0.0002907,
+ "seconds": 2.570591926574707
+}

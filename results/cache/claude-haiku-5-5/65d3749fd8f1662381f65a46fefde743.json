@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Christianized Yamasee\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2741,
+ "output_tokens": 431,
+ "cost_usd": 0.0004896,
+ "seconds": 5.0564610958099365
+}

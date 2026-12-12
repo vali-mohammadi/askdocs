@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"regional cities, such as Phillip Island, Warrnambool and Geelong\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2585,
+ "output_tokens": 232,
+ "cost_usd": 0.0003745,
+ "seconds": 9.78134036064148
+}

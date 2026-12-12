@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Fort Caroline\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2924,
+ "output_tokens": 30,
+ "cost_usd": 0.006148,
+ "seconds": 2.463149070739746
+}

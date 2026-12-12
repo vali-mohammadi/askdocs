@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Moderate earnings: high demand pushes pay up, but the large supply of skilled workers holds it back\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1056,
+ "output_tokens": 232,
+ "cost_usd": 0.004432,
+ "seconds": 3.958627939224243
+}

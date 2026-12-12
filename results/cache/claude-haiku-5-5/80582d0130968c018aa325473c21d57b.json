@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"from the Battle of Jumonville Glen in 1754 to the capture of Montreal in 1760\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2159,
+ "output_tokens": 182,
+ "cost_usd": 0.0003069,
+ "seconds": 2.9017820358276367
+}

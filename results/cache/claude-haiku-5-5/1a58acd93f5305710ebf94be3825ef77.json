@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a bed used to determine whether the fault is a normal fault or a thrust fault\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2523,
+ "output_tokens": 357,
+ "cost_usd": 0.0004308,
+ "seconds": 4.911435127258301
+}

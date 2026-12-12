@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"In case of a shared physical medium (such as radio or 10BASE5), the packets may be delivered according to a multiple access scheme\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3201,
+ "output_tokens": 355,
+ "cost_usd": 0.0004976000000000001,
+ "seconds": 3.918501853942871
+}

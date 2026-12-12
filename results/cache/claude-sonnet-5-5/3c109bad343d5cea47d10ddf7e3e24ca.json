@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"DECnet Phase III\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1040,
+ "output_tokens": 85,
+ "cost_usd": 0.00293,
+ "seconds": 7.683197975158691
+}

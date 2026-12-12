@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No such date exists. Oil has not been standardly priced in gold; it has been priced in US dollars since the mid-20th century.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1063,
+ "output_tokens": 437,
+ "cost_usd": 0.0003248,
+ "seconds": 4.297331094741821
+}

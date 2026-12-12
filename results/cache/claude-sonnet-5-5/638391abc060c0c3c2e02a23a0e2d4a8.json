@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Central Board of Secondary Education (CBSE)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1061,
+ "output_tokens": 263,
+ "cost_usd": 0.004752,
+ "seconds": 6.582937002182007
+}

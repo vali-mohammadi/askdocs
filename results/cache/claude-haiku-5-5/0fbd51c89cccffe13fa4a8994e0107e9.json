@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 10% (commonly cited; the figure is usually for carbon stored in the forest, not CO2 directly)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 573,
+ "cost_usd": 0.00039380000000000003,
+ "seconds": 6.844350814819336
+}

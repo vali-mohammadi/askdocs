@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Eurasian and African\", \"passage\": 4}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2690,
+ "output_tokens": 189,
+ "cost_usd": 0.00036350000000000005,
+ "seconds": 3.273175001144409
+}

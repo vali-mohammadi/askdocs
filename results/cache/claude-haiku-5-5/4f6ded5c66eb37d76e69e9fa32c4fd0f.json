@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Euler\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2557,
+ "output_tokens": 106,
+ "cost_usd": 0.00030869999999999997,
+ "seconds": 4.20234489440918
+}

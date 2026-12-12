@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"by the early 1980s it was less than 200,000\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2534,
+ "output_tokens": 38,
+ "cost_usd": 0.0002724,
+ "seconds": 2.8706212043762207
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"boom-and-bust cycles\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2192,
+ "output_tokens": 101,
+ "cost_usd": 0.0002697,
+ "seconds": 2.7860708236694336
+}

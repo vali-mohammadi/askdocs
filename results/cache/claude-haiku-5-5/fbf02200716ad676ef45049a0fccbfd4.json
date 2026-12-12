@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Zooplankton, mainly copepods, plus fish eggs and larvae\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 173,
+ "cost_usd": 0.0001932,
+ "seconds": 3.420650005340576
+}

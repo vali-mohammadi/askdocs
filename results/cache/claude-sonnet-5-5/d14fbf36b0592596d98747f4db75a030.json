@@ -1,0 +1,8 @@
+{
+ "text": "The passage says Maclure's survey was self-imposed, not enlisted by the American Philosophical Society. The Society only received the results.\n\n{\"status\": \"not_in_documents\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2400,
+ "output_tokens": 58,
+ "cost_usd": 0.005379999999999999,
+ "seconds": 3.598237991333008
+}

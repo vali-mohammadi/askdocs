@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not stated; he reached it on December 12\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2535,
+ "output_tokens": 379,
+ "cost_usd": 0.000443,
+ "seconds": 4.423220872879028
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Informal imperialism (indirect control through economic, cultural or political influence rather than direct occupation)\"}\n\nNote: The question is inverted as phrased. Colonial rule or physical occupation is formal imperialism, so it is not an example of informal imperialism.",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1060,
+ "output_tokens": 98,
+ "cost_usd": 0.0031,
+ "seconds": 4.579113245010376
+}

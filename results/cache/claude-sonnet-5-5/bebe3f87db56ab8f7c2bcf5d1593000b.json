@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"London (headquarters in exile in the UK), plus French Equatorial Africa/Brazzaville and other colonies, later Algiers\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1060,
+ "output_tokens": 60,
+ "cost_usd": 0.00272,
+ "seconds": 7.048182010650635
+}

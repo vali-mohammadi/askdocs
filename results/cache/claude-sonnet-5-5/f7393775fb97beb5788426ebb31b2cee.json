@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"about 3,000 troupes de la marine, companies of colonial regulars (no French regular army troops were stationed in North America)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2282,
+ "output_tokens": 62,
+ "cost_usd": 0.005184,
+ "seconds": 7.925132751464844
+}

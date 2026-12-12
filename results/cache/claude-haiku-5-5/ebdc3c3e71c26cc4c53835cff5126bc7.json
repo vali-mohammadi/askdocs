@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"visible valleys and ground depressions with water systems\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2937,
+ "output_tokens": 153,
+ "cost_usd": 0.00037020000000000005,
+ "seconds": 3.831578016281128
+}

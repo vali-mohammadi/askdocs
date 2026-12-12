@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Voters approved the consolidation plan\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2329,
+ "output_tokens": 35,
+ "cost_usd": 0.005007999999999999,
+ "seconds": 3.2805869579315186
+}

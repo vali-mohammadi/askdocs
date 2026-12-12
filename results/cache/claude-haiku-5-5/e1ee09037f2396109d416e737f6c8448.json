@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"It cancels the extraordinary election. The vacancy is filled at the ordinary election instead.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1087,
+ "output_tokens": 729,
+ "cost_usd": 0.0004732,
+ "seconds": 5.4287638664245605
+}

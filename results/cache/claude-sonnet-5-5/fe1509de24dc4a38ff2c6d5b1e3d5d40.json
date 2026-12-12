@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"His continental drift theory showed the lithosphere is not fixed but made of mobile pieces that move over time, laying the groundwork for plate tectonics\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 65,
+ "cost_usd": 0.002746,
+ "seconds": 5.396752119064331
+}

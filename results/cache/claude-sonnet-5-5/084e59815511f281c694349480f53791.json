@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The 1906 San Francisco earthquake fire (often cited; the 1871 Great Chicago Fire is the best-known alternative)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 544,
+ "cost_usd": 0.007524,
+ "seconds": 7.882285833358765
+}

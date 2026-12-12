@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the stench\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2456,
+ "output_tokens": 196,
+ "cost_usd": 0.0003436,
+ "seconds": 3.2671139240264893
+}

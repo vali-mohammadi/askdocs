@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"about 3,000 troupes de la marine\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2324,
+ "output_tokens": 197,
+ "cost_usd": 0.0003309,
+ "seconds": 8.330089330673218
+}

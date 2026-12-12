@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"United Kingdom (the British Empire)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1077,
+ "output_tokens": 125,
+ "cost_usd": 0.00017020000000000002,
+ "seconds": 3.780176877975464
+}

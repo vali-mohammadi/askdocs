@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the governing of a more evolved social structure\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2710,
+ "output_tokens": 774,
+ "cost_usd": 0.000658,
+ "seconds": 5.97618293762207
+}

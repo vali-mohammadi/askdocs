@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Packet switching (distributed adaptive message block switching / distributed communications networks)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1046,
+ "output_tokens": 43,
+ "cost_usd": 0.002522,
+ "seconds": 5.626426935195923
+}

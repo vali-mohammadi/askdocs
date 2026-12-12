@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"diploblastic\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2850,
+ "output_tokens": 109,
+ "cost_usd": 0.00679,
+ "seconds": 4.705413103103638
+}

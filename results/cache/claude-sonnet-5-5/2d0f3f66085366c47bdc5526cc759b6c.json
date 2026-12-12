@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"as much as 10\u201315% of the population\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2877,
+ "output_tokens": 34,
+ "cost_usd": 0.006094,
+ "seconds": 5.787961006164551
+}

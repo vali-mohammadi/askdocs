@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"religious education\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2306,
+ "output_tokens": 26,
+ "cost_usd": 0.004872,
+ "seconds": 2.5789599418640137
+}

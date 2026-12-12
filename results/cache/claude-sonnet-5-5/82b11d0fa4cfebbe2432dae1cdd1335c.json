@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"east side of the street\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2461,
+ "output_tokens": 304,
+ "cost_usd": 0.007962,
+ "seconds": 6.869478940963745
+}

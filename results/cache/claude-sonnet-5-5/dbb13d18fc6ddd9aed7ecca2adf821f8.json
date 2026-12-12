@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Christopher Gist (guide), assuming this is Washington's 1753 mission to Fort Le Boeuf\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1046,
+ "output_tokens": 389,
+ "cost_usd": 0.005982,
+ "seconds": 7.32883095741272
+}

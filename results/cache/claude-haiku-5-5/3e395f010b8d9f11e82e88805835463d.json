@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"by using the HDLC/LAPD/LAPB Set Asynchronous Balanced Mode (SABM)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3297,
+ "output_tokens": 410,
+ "cost_usd": 0.0005347,
+ "seconds": 4.359602928161621
+}

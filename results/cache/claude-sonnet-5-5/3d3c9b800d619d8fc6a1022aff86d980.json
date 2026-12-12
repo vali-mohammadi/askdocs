@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 200 years (c. 1596\u20131795, roughly 199 years)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1063,
+ "output_tokens": 143,
+ "cost_usd": 0.003556,
+ "seconds": 5.998140096664429
+}

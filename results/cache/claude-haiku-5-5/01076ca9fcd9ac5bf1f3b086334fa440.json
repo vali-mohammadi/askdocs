@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"interference properties\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2911,
+ "output_tokens": 321,
+ "cost_usd": 0.0004516,
+ "seconds": 9.434250831604004
+}

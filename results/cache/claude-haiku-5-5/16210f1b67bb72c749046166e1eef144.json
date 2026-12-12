@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The former administrative building of Lothian Regional Council on George IV Bridge\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2699,
+ "output_tokens": 47,
+ "cost_usd": 0.0002934,
+ "seconds": 7.416815757751465
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Sponges (Porifera) lack true neurons; many researchers think they lost them secondarily or never evolved them, and that their neuron-like signaling comes from nonneuronal cells (e.g., pinacocytes, choanocytes, and 'neuroid' cells) using a postsynaptic-like protein scaffold. Others, supporting the single-origin view, suggest sponges' ancestors had neural-like cells that were lost. A third view is that neurons evolved independently in ctenophores and in cnidarians/bilaterians.\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1054,
+ "output_tokens": 190,
+ "cost_usd": 0.004008,
+ "seconds": 5.040859937667847
+}

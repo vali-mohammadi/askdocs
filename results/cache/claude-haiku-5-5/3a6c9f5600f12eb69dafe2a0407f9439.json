@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mnemiopsis leidyi (the sea walnut), followed by Pleurobrachia species such as P. pileus and P. bachei\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1065,
+ "output_tokens": 241,
+ "cost_usd": 0.000227,
+ "seconds": 4.02128005027771
+}

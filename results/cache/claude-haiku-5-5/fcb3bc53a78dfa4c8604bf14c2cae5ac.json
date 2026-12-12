@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The 1973 oil shock (also called the Arab oil embargo or the first oil shock)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1061,
+ "output_tokens": 198,
+ "cost_usd": 0.0002051,
+ "seconds": 3.1186201572418213
+}

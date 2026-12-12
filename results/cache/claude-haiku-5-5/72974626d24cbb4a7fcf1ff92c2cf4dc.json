@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Battle of Lagos (August 1759) and Battle of Quiberon Bay (November 1759), both British victories\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 194,
+ "cost_usd": 0.00020390000000000002,
+ "seconds": 3.123181104660034
+}

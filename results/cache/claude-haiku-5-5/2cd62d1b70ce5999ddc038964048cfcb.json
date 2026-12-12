@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Abu Rayhan al-Biruni\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1084,
+ "output_tokens": 119,
+ "cost_usd": 0.0001679,
+ "seconds": 3.2583460807800293
+}

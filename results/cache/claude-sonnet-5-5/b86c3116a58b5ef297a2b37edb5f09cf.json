@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Unemployment rises (labor demand falls, so jobs become scarcer and wages tend to fall)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1043,
+ "output_tokens": 50,
+ "cost_usd": 0.002586,
+ "seconds": 5.612273216247559
+}

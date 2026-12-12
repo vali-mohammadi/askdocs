@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"beyond the 55 mph (89 km/h) speed limit\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3544,
+ "output_tokens": 43,
+ "cost_usd": 0.0003759,
+ "seconds": 3.300163984298706
+}

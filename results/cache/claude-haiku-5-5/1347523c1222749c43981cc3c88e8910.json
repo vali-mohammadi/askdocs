@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not stated. The passage only says time can be reduced if a large number of members wish to participate\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2565,
+ "output_tokens": 375,
+ "cost_usd": 0.000444,
+ "seconds": 3.958245038986206
+}

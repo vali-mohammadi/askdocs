@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"accommodation space\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2592,
+ "output_tokens": 158,
+ "cost_usd": 0.0003382,
+ "seconds": 3.2397592067718506
+}

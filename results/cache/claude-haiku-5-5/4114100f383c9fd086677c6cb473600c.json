@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Premise is false: X.25 was the more fully featured protocol. Frame Relay had less functionality because it dropped X.25's hop-by-hop error correction and flow control.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1064,
+ "output_tokens": 577,
+ "cost_usd": 0.0003949,
+ "seconds": 6.559571981430054
+}

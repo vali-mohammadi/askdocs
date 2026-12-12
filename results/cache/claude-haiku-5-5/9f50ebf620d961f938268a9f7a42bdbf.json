@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mainly in French Guiana (around Cayenne). Earlier French colonies were also set up in Brazil: Rio de Janeiro (France Antarctique, 1555-1560) and Maranh\u00e3o (S\u00e3o Lu\u00eds, 1612-1615).\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1061,
+ "output_tokens": 434,
+ "cost_usd": 0.0003231,
+ "seconds": 4.841340780258179
+}

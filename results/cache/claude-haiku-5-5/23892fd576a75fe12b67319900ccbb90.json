@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No single group does; preschool funding is split among governments, local authorities and families, and varies by country.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1065,
+ "output_tokens": 415,
+ "cost_usd": 0.000314,
+ "seconds": 5.366081953048706
+}

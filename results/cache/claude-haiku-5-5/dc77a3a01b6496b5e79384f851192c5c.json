@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a simple method to compute primes\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2553,
+ "output_tokens": 192,
+ "cost_usd": 0.00035130000000000003,
+ "seconds": 3.2816219329833984
+}

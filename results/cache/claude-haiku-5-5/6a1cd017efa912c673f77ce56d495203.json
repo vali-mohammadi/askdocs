@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the best teachers\", \"passage\": 5}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2258,
+ "output_tokens": 141,
+ "cost_usd": 0.0002963,
+ "seconds": 5.121349811553955
+}

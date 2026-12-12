@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"$2.2 billion\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2556,
+ "output_tokens": 30,
+ "cost_usd": 0.005412,
+ "seconds": 2.407788038253784
+}

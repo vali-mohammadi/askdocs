@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No such ban: the UK did not ban Sundays because of an embargo.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 398,
+ "cost_usd": 0.0003058,
+ "seconds": 5.256256103515625
+}

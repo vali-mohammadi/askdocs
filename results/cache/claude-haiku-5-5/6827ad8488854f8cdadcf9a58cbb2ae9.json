@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Convening the Parliamentary Bureau, which allocates time and sets the work agenda in the chamber\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2697,
+ "output_tokens": 56,
+ "cost_usd": 0.0002977,
+ "seconds": 4.104001045227051
+}

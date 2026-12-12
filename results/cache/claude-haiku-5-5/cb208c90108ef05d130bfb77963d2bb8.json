@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the network guarantees sequenced delivery of data to the host (the virtual call system)\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3353,
+ "output_tokens": 318,
+ "cost_usd": 0.0004943,
+ "seconds": 10.468110084533691
+}

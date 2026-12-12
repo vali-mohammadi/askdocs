@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The question's premise is false. In the US, 'private school' isn't restricted to any single term or group; it generally means a school not run by the government.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1062,
+ "output_tokens": 553,
+ "cost_usd": 0.00038270000000000003,
+ "seconds": 5.903221845626831
+}

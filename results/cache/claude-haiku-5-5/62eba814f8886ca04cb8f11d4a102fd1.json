@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Internet (via NSFNET, the NSF-funded backbone network of the 1980s and early 1990s)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1062,
+ "output_tokens": 339,
+ "cost_usd": 0.00027570000000000003,
+ "seconds": 4.87006688117981
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mainly from London, with bases in the French Empire such as Brazzaville and Chad, plus operations in the Middle East and North Africa.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1078,
+ "output_tokens": 179,
+ "cost_usd": 0.0001973,
+ "seconds": 3.0332911014556885
+}

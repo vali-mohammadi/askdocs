@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Germany. The Black Death reached German cities in 1348, about a year before it reached Norway (Bergen) in 1349, and spread into Scandinavia from the south and by sea.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1070,
+ "output_tokens": 615,
+ "cost_usd": 0.0004145,
+ "seconds": 5.287055015563965
+}

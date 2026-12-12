@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"$14.3 billion (US emergency supplemental request, October 2023)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1063,
+ "output_tokens": 590,
+ "cost_usd": 0.0004013,
+ "seconds": 5.246543884277344
+}

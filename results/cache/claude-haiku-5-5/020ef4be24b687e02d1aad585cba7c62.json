@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"\\\"first oil shock\\\"\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2294,
+ "output_tokens": 161,
+ "cost_usd": 0.0003099,
+ "seconds": 3.7924368381500244
+}

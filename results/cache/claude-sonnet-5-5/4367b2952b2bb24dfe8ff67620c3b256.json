@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Healthcare, quality education, healthy food, housing, and other resources/opportunities\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1038,
+ "output_tokens": 44,
+ "cost_usd": 0.002516,
+ "seconds": 7.0702409744262695
+}

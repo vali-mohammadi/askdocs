@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"independently developed the same message routing methodology\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2305,
+ "output_tokens": 245,
+ "cost_usd": 0.000353,
+ "seconds": 4.502346992492676
+}

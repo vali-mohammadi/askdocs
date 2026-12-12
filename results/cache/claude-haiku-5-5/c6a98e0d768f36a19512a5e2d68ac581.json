@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Tends to slow it. IMF (2014) and OECD (2015) studies link high inequality to lower and less durable growth, though the evidence is debated.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1072,
+ "output_tokens": 325,
+ "cost_usd": 0.0002697,
+ "seconds": 4.274303197860718
+}

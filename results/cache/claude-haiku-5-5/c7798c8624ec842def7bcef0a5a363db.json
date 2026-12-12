@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Jacob Van Braam, Christopher Gist, and a few Mingo led by Tanaghrisson\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2480,
+ "output_tokens": 296,
+ "cost_usd": 0.000396,
+ "seconds": 5.568575859069824
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Fresno Traction Company\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2310,
+ "output_tokens": 32,
+ "cost_usd": 0.000247,
+ "seconds": 6.13114595413208
+}

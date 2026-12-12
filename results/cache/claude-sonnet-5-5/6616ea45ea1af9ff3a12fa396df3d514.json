@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the General Assembly Hall of the Church of Scotland on the Royal Mile in Edinburgh\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2639,
+ "output_tokens": 56,
+ "cost_usd": 0.0058379999999999994,
+ "seconds": 3.9383788108825684
+}

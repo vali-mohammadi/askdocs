@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"less than 200,000 (by the early 1980s)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2759,
+ "output_tokens": 649,
+ "cost_usd": 0.0006004000000000001,
+ "seconds": 7.456559658050537
+}

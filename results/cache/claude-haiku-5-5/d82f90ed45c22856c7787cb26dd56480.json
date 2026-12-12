@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Optic sign and optic axial angle (2V), including whether a mineral is uniaxial or biaxial\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1072,
+ "output_tokens": 204,
+ "cost_usd": 0.0002092,
+ "seconds": 3.471353054046631
+}

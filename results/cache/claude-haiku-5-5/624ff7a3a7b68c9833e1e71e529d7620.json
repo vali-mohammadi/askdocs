@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Iran\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2851,
+ "output_tokens": 88,
+ "cost_usd": 0.0003291,
+ "seconds": 3.4191832542419434
+}

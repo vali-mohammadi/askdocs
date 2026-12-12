@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Radiometric dating\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 326,
+ "cost_usd": 0.005358,
+ "seconds": 6.3336567878723145
+}

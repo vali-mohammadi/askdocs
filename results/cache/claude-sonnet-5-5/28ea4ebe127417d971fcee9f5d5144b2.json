@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Policy issues (matters of general public policy)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1043,
+ "output_tokens": 341,
+ "cost_usd": 0.005496,
+ "seconds": 7.001610994338989
+}

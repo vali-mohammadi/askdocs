@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Bricks for Warsaw\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2728,
+ "output_tokens": 132,
+ "cost_usd": 0.0003388,
+ "seconds": 3.130173921585083
+}

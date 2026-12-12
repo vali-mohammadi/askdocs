@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pleurobrachia (sea gooseberry)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1050,
+ "output_tokens": 112,
+ "cost_usd": 0.0032199999999999998,
+ "seconds": 8.970674991607666
+}

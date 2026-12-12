@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mainly Argentina, Brazil, Uruguay, Chile and Venezuela\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1038,
+ "output_tokens": 276,
+ "cost_usd": 0.004836,
+ "seconds": 6.43664813041687
+}

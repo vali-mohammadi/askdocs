@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The question's premise is false. No extinction is established as the cause of rainforest decline. The main drivers are human deforestation (agriculture, logging, mining) and climate change.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1066,
+ "output_tokens": 358,
+ "cost_usd": 0.0002856,
+ "seconds": 6.2541022300720215
+}

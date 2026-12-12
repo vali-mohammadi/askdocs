@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Germany (Black Death, c. 1348\u201349, before Scandinavia in 1349\u201350)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 111,
+ "cost_usd": 0.0032060000000000005,
+ "seconds": 8.647892236709595
+}

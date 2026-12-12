@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Arrange for one of their members to lead \\\"Time for Reflection\\\" at the Scottish Parliament\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1052,
+ "output_tokens": 206,
+ "cost_usd": 0.004163999999999999,
+ "seconds": 5.269521236419678
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"much higher school fees than other public schools\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2521,
+ "output_tokens": 34,
+ "cost_usd": 0.005382,
+ "seconds": 7.51794695854187
+}

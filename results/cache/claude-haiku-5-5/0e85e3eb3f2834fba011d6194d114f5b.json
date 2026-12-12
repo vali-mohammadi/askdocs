@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Usually when a school breaches its licence or regulatory conditions, such as failing inspection or safety and education standards, or committing fraud. Revocation is subject to the national law, so the exact grounds vary by country.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 282,
+ "cost_usd": 0.0002478,
+ "seconds": 5.716169118881226
+}

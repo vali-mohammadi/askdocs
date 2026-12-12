@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"inequality in society\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2461,
+ "output_tokens": 105,
+ "cost_usd": 0.0002986,
+ "seconds": 2.8130741119384766
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Zooplankton, e.g. copepods, small crustaceans, fish eggs and larvae, and other small planktonic organisms\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 59,
+ "cost_usd": 0.002674,
+ "seconds": 5.4800310134887695
+}

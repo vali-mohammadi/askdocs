@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Accommodation space (subsiding basins/grabens)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1055,
+ "output_tokens": 131,
+ "cost_usd": 0.0034200000000000003,
+ "seconds": 5.071815013885498
+}

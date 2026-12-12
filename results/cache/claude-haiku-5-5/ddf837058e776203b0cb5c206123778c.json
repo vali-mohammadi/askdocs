@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Ambiguous: several 1862 battles involved Confederate cavalry, such as Front Royal (May 1862) and Fredericksburg (December 1862). Which one do you mean?\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 732,
+ "cost_usd": 0.0004733,
+ "seconds": 6.0496649742126465
+}

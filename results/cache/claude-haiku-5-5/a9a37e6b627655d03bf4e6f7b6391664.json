@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"regional cities\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2473,
+ "output_tokens": 130,
+ "cost_usd": 0.0003123,
+ "seconds": 3.4908480644226074
+}

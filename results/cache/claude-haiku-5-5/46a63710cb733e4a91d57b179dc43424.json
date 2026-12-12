@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"17.4 miles per gallon (1985 figure; no 1979 value is given)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2456,
+ "output_tokens": 355,
+ "cost_usd": 0.00042310000000000004,
+ "seconds": 4.053351879119873
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"BSkyB\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3107,
+ "output_tokens": 118,
+ "cost_usd": 0.00036970000000000004,
+ "seconds": 4.578336000442505
+}

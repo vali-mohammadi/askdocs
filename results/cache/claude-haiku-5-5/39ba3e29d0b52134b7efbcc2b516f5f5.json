@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Steep gradients\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1074,
+ "output_tokens": 648,
+ "cost_usd": 0.0004314,
+ "seconds": 5.186091899871826
+}

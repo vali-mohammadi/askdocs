@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"19 April 1943\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2662,
+ "output_tokens": 189,
+ "cost_usd": 0.00036070000000000004,
+ "seconds": 4.1118597984313965
+}

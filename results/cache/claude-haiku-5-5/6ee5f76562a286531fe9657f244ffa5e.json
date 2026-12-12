@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"fossil sequences\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2192,
+ "output_tokens": 137,
+ "cost_usd": 0.0002877,
+ "seconds": 3.1085550785064697
+}

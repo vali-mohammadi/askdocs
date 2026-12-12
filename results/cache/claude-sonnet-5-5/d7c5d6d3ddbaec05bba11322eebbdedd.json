@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"French civilization and culture (the \\\"civilizing mission\\\")\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1045,
+ "output_tokens": 157,
+ "cost_usd": 0.00366,
+ "seconds": 6.786056995391846
+}

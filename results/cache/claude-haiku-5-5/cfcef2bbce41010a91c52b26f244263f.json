@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Around 1500 (estimates vary; in Europe, recovery took until roughly the 1500s to 1600s)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 296,
+ "cost_usd": 0.0002548,
+ "seconds": 4.391420364379883
+}

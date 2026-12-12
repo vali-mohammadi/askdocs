@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Harvard University\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1043,
+ "output_tokens": 22,
+ "cost_usd": 0.0023060000000000003,
+ "seconds": 4.314373970031738
+}

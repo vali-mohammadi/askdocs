@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Ministry of Education (Government of India)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1065,
+ "output_tokens": 239,
+ "cost_usd": 0.00022600000000000002,
+ "seconds": 3.0440289974212646
+}

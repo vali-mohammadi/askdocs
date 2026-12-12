@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 49.6% (non-Hispanic whites were about 30%)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 168,
+ "cost_usd": 0.003776,
+ "seconds": 5.4277238845825195
+}

@@ -111,5 +111,25 @@ def test_retrieval_scores_and_tables():
 
 def test_test_systems_cover_the_baselines():
     names = [s.name for s in evaluate.systems_for({"retriever": "hybrid", "top_k": 5}, "test")]
-    assert "haiku, no documents" in names and "sonnet, hybrid, must answer" in names
-    assert len(names) == len(set(names)) == 9
+    assert "haiku, no documents" in names and "haiku, hybrid, must answer" in names
+    assert len(names) == len(set(names)) == 8
+
+
+def test_paired_comparison_and_its_table():
+    good, _ = run({
+        YES.text: {"status": "answered", "answer": "1889", "passage": 2},
+        NO.text: {"status": "not_in_documents"},
+    })  # fmt: skip
+    bad, _ = run({
+        YES.text: {"status": "answered", "answer": "1887", "passage": 3},
+        NO.text: {"status": "answered", "answer": "Monet", "passage": 1},
+    })  # fmt: skip
+    rows = [{**r, "system": "good"} for r in good] + [{**r, "system": "bad"} for r in bad]
+    result = evaluate.compare(rows, "good", "bad")
+    assert result["overall"]["mean"] == 1.0
+    assert result["f1"]["mean"] == 1.0 and result["correct_refusal"]["mean"] == 1.0
+    assert "| good | bad | +100.0 (+100.0 to +100.0) |" in evaluate.differences_table([result])
+    pairs = evaluate.comparisons({"retriever": "hybrid"}, "test")
+    names = {s.name for s in evaluate.systems_for({"retriever": "hybrid", "top_k": 5}, "test")}
+    assert all(set(pair) <= names for pair in pairs)
+    assert evaluate.comparisons({}, "dev") == []

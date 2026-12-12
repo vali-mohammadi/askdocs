@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 15\u201320% of London's population (roughly 100,000 deaths out of about 460,000 people)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1070,
+ "output_tokens": 182,
+ "cost_usd": 0.000198,
+ "seconds": 3.328465700149536
+}

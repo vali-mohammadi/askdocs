@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Major plates: Pacific, North American, South American, Eurasian, African, Indo-Australian (Australian and Indian), and Antarctic; plus minor ones such as Nazca, Cocos, Caribbean, Philippine Sea, Arabian, Scotia, Juan de Fuca\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1040,
+ "output_tokens": 114,
+ "cost_usd": 0.0032199999999999998,
+ "seconds": 4.68891978263855
+}

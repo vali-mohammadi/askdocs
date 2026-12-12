@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"after which a person from the Ministry of Defence (MoD) told him about Baran's work\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2296,
+ "output_tokens": 625,
+ "cost_usd": 0.0005421,
+ "seconds": 6.057111978530884
+}

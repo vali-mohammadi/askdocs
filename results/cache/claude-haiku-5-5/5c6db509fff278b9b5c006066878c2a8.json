@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"[256kn + 1, 256k(n + 1) \u2212 1]\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2377,
+ "output_tokens": 184,
+ "cost_usd": 0.00032970000000000005,
+ "seconds": 4.161366701126099
+}

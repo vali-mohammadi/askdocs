@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Richard Harbison\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3316,
+ "output_tokens": 78,
+ "cost_usd": 0.0003706,
+ "seconds": 2.4659111499786377
+}

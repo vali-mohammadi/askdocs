@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"10\u201315% of the population\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2778,
+ "output_tokens": 30,
+ "cost_usd": 0.0002928,
+ "seconds": 2.4940500259399414
+}

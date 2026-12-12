@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No extinction is stated; Cestida are still extant, with two known species worldwide\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2795,
+ "output_tokens": 565,
+ "cost_usd": 0.000562,
+ "seconds": 4.935401916503906
+}

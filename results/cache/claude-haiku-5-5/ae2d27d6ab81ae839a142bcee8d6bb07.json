@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No single company was a joint partner of all three. Toyota's main US tie-up was with GM (NUMMI and the Chevrolet Prizm), Dodge's was with Mitsubishi, and Chevrolet's included Isuzu and Suzuki.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1082,
+ "output_tokens": 900,
+ "cost_usd": 0.0005582,
+ "seconds": 9.893995761871338
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"open standards with published specifications\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2395,
+ "output_tokens": 31,
+ "cost_usd": 0.0051,
+ "seconds": 3.7450859546661377
+}

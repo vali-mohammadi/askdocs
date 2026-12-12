@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"evidence that both global inequality and inequality within countries prevent growth by limiting aggregate demand\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2533,
+ "output_tokens": 54,
+ "cost_usd": 0.005606,
+ "seconds": 2.7644710540771484
+}

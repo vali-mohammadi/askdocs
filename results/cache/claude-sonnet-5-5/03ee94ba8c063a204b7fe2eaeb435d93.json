@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the network guarantees sequenced delivery of data to the host (virtual call system)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3299,
+ "output_tokens": 203,
+ "cost_usd": 0.008628,
+ "seconds": 5.496440649032593
+}

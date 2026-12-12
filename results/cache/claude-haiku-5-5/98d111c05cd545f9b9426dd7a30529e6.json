@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a 10-floor building with 700 beds, 10 operating theatres, an intensive care unit\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2291,
+ "output_tokens": 53,
+ "cost_usd": 0.00025560000000000003,
+ "seconds": 3.649617910385132
+}

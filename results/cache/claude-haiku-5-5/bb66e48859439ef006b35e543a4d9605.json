@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"William P. Bell\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2500,
+ "output_tokens": 167,
+ "cost_usd": 0.00033350000000000003,
+ "seconds": 2.786468982696533
+}

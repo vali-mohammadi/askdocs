@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Roughly $70,000\u2013$90,000+ per year for boarding students at top New England prep schools (e.g., Phillips Exeter, Phillips Academy Andover, Choate, Deerfield, St. Paul's), and about $55,000\u2013$65,000 for day students; exact figures vary by school and year.\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1050,
+ "output_tokens": 115,
+ "cost_usd": 0.00325,
+ "seconds": 6.86904501914978
+}

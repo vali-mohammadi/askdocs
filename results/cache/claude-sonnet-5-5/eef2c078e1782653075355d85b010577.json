@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"counties or powiats\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2665,
+ "output_tokens": 112,
+ "cost_usd": 0.006449999999999999,
+ "seconds": 3.3977301120758057
+}

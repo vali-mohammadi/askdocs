@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"May 3, 1901. The Great Fire of 1901 destroyed about 146 city blocks (roughly 2,300+ buildings), not 146 buildings.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1074,
+ "output_tokens": 499,
+ "cost_usd": 0.0003569,
+ "seconds": 7.029175043106079
+}

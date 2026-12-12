@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"recommending the establishment of a directly elected Scottish Assembly\", \"passage\": 5}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3063,
+ "output_tokens": 454,
+ "cost_usd": 0.0005333,
+ "seconds": 4.728169918060303
+}

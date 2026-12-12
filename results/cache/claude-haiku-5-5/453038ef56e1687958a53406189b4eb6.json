@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pleurobrachia (the sea gooseberry, e.g., Pleurobrachia pileus)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1071,
+ "output_tokens": 149,
+ "cost_usd": 0.0001816,
+ "seconds": 3.103415012359619
+}

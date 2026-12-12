@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"51.6% (1979 referendum)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 100,
+ "cost_usd": 0.003098,
+ "seconds": 6.6249449253082275
+}

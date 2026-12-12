@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Economists such as Simon Kuznets (who proposed it) and others who hold that inequality first rises then falls with economic development, e.g., many neoclassical/mainstream development economists\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1051,
+ "output_tokens": 75,
+ "cost_usd": 0.002852,
+ "seconds": 3.3065528869628906
+}

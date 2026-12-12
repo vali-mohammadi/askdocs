@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Taking control of another territory or people, often by force, and exploiting them for its own economic or political benefit\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 48,
+ "cost_usd": 0.0001309,
+ "seconds": 2.6122210025787354
+}

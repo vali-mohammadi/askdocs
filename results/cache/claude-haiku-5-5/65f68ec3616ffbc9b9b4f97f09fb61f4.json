@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Polarizing microscope\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1059,
+ "output_tokens": 152,
+ "cost_usd": 0.00018190000000000003,
+ "seconds": 3.56577205657959
+}

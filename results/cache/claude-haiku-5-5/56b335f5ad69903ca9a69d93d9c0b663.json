@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"182 million tons\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2553,
+ "output_tokens": 28,
+ "cost_usd": 0.00026930000000000004,
+ "seconds": 2.5917680263519287
+}

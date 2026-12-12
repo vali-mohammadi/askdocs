@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Data is split into packets that are sent individually over a shared network, with statistical multiplexing and no dedicated circuit (store-and-forward routing)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 64,
+ "cost_usd": 0.002724,
+ "seconds": 3.839228868484497
+}

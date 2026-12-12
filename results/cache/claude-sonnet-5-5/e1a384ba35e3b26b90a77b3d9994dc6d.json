@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"infected corpses\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2968,
+ "output_tokens": 28,
+ "cost_usd": 0.006216,
+ "seconds": 2.8189380168914795
+}

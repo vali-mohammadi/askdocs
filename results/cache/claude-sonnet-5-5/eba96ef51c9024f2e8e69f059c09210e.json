@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"First Battle of Murfreesboro (July 1862, Forrest's cavalry raid)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1047,
+ "output_tokens": 304,
+ "cost_usd": 0.005134,
+ "seconds": 5.970261096954346
+}

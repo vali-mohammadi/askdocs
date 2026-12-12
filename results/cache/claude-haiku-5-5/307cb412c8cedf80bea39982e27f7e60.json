@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Michael Heckenberger (his research on Xingu settlements in the Brazilian Amazon)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 369,
+ "cost_usd": 0.00029180000000000005,
+ "seconds": 4.361608028411865
+}

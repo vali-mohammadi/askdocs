@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Europe, North Africa and the Middle East (the Black Death)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 246,
+ "cost_usd": 0.0002298,
+ "seconds": 3.269124984741211
+}

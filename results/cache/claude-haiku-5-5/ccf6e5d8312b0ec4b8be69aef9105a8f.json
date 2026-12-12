@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Yes. For example, Newton and Leibniz independently developed calculus, and Darwin and Wallace independently proposed natural selection. In law, courts have also accepted independent development as a defense to trade secret and copyright claims when evidence showed the work was created without copying.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1065,
+ "output_tokens": 419,
+ "cost_usd": 0.000316,
+ "seconds": 5.6547887325286865
+}

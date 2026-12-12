@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"63,519 full-time teachers\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2255,
+ "output_tokens": 33,
+ "cost_usd": 0.000242,
+ "seconds": 5.022003889083862
+}

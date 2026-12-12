@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"an average 182 million tons\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2657,
+ "output_tokens": 31,
+ "cost_usd": 0.0056240000000000005,
+ "seconds": 4.292752027511597
+}

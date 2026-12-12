@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a small island in the Guanabara Bay, present-day Rio de Janeiro\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2803,
+ "output_tokens": 342,
+ "cost_usd": 0.00045129999999999997,
+ "seconds": 3.882697105407715
+}

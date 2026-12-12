@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"If there is spare time available in the debate (the business is running ahead of schedule)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 368,
+ "cost_usd": 0.005776,
+ "seconds": 7.476485013961792
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Purus Arch\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2628,
+ "output_tokens": 124,
+ "cost_usd": 0.00032480000000000003,
+ "seconds": 3.6018848419189453
+}

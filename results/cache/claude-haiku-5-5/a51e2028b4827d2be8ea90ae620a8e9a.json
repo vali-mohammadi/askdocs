@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"long lines at gas stations\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2316,
+ "output_tokens": 155,
+ "cost_usd": 0.0003091,
+ "seconds": 2.584754228591919
+}

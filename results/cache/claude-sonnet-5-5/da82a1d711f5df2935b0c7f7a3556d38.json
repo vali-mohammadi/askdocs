@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Al-Biruni (Abu Rayhan al-Biruni)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1061,
+ "output_tokens": 40,
+ "cost_usd": 0.0025220000000000004,
+ "seconds": 4.71537184715271
+}

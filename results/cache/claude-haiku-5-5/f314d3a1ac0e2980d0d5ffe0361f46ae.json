@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"packet switching for use in the ARPANET\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2256,
+ "output_tokens": 124,
+ "cost_usd": 0.00028760000000000005,
+ "seconds": 3.3691189289093018
+}

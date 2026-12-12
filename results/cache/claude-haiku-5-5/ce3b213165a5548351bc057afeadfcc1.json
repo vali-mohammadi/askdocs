@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The business owes the unpaid wages, often plus penalties or interest. Enforcement varies by country. In the US under the FLSA, for example, it can owe back pay plus an equal amount in liquidated damages, and face fines or lawsuits from the Department of Labor or workers.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1062,
+ "output_tokens": 231,
+ "cost_usd": 0.00022170000000000002,
+ "seconds": 3.879178285598755
+}

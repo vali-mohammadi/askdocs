@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Resources and opportunities, such as healthcare, education, housing and credit\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1064,
+ "output_tokens": 186,
+ "cost_usd": 0.00019940000000000002,
+ "seconds": 2.90989089012146
+}

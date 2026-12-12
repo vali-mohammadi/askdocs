@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 320 miles (roughly 520 km) east, in a straight line\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1066,
+ "output_tokens": 267,
+ "cost_usd": 0.0002401,
+ "seconds": 3.615210771560669
+}

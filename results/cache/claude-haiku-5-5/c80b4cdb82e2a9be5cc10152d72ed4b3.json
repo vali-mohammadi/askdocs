@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Usually within 2 to 3 days of symptom onset, often sooner\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 177,
+ "cost_usd": 0.0001958,
+ "seconds": 3.6224238872528076
+}

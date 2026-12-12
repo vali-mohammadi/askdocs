@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a fee per unit of information transmitted\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3211,
+ "output_tokens": 184,
+ "cost_usd": 0.0004131,
+ "seconds": 8.77021598815918
+}

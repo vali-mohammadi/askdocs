@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"DECnet Phase III\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1064,
+ "output_tokens": 438,
+ "cost_usd": 0.0003254,
+ "seconds": 4.446531057357788
+}

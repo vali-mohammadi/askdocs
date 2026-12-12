@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Warsaw was not completely razed by bombing. Bombing in September 1939 caused heavy damage, but about 85% of the city was destroyed later, mostly by systematic German demolition after the 1944 Warsaw Uprising (roughly October 1944 to January 1945).\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1072,
+ "output_tokens": 619,
+ "cost_usd": 0.0004167,
+ "seconds": 4.927011966705322
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Plate tectonics also provided a mechanism for Alfred Wegener's theory of continental drift\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2413,
+ "output_tokens": 224,
+ "cost_usd": 0.0003533,
+ "seconds": 3.5414459705352783
+}

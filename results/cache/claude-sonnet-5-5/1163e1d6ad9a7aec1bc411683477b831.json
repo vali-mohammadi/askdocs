@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"infinitely many prime numbers\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2525,
+ "output_tokens": 33,
+ "cost_usd": 0.005379999999999999,
+ "seconds": 4.161780118942261
+}

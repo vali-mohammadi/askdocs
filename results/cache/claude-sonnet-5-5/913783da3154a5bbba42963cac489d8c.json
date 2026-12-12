@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1851 (August 1851, at Buninyong/Ballarat)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 39,
+ "cost_usd": 0.002474,
+ "seconds": 4.310766935348511
+}

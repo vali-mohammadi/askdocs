@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"topographic gradients\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2813,
+ "output_tokens": 29,
+ "cost_usd": 0.005916,
+ "seconds": 9.276142835617065
+}

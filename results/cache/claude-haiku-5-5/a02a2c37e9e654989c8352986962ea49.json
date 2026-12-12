@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 29.9% (non-Hispanic White, 2010 Census). Including Hispanic White residents, the share was higher, roughly half of the population.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 588,
+ "cost_usd": 0.0004008,
+ "seconds": 5.1698760986328125
+}

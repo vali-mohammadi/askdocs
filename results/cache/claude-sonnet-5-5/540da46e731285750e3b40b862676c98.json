@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"National Council of Educational Research and Training (NCERT), along with the Ministry of Education (via CABE)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1044,
+ "output_tokens": 51,
+ "cost_usd": 0.002598,
+ "seconds": 5.3112897872924805
+}

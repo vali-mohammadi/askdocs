@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"CBSE\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2555,
+ "output_tokens": 154,
+ "cost_usd": 0.0003325,
+ "seconds": 6.859311103820801
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"I don't know of a standard war called the 'Six Years War.' The closest match is the Seven Years' War, which ran from 1756 to 1763.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1063,
+ "output_tokens": 699,
+ "cost_usd": 0.00045579999999999997,
+ "seconds": 7.760696887969971
+}

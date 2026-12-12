@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Christian Indians allied with Spain, such as the Apalachee and Timucua, who evacuated to Cuba with the Spanish in 1763\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 511,
+ "cost_usd": 0.00036229999999999997,
+ "seconds": 5.468703031539917
+}

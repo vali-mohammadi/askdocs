@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 200 years (1596 to 1795)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1081,
+ "output_tokens": 258,
+ "cost_usd": 0.0002371,
+ "seconds": 3.6209330558776855
+}

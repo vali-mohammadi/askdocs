@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Gregory R. Harbison (1985)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1082,
+ "output_tokens": 322,
+ "cost_usd": 0.00026920000000000004,
+ "seconds": 3.7302281856536865
+}

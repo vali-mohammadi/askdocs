@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 76% (World Inequality Report 2022, 2021 data)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1066,
+ "output_tokens": 214,
+ "cost_usd": 0.00021360000000000001,
+ "seconds": 3.199936866760254
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Fort Carillon (Ticonderoga)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1051,
+ "output_tokens": 308,
+ "cost_usd": 0.005182000000000001,
+ "seconds": 7.91907811164856
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Wage theft: they owe back pay and may face fines, penalties, and lawsuits\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1041,
+ "output_tokens": 45,
+ "cost_usd": 0.002532,
+ "seconds": 8.286417961120605
+}

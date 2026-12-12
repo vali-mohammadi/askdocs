@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the union government\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2604,
+ "output_tokens": 26,
+ "cost_usd": 0.005468,
+ "seconds": 7.165414810180664
+}

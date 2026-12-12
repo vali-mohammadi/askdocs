@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"France\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2788,
+ "output_tokens": 183,
+ "cost_usd": 0.007406,
+ "seconds": 5.9066948890686035
+}

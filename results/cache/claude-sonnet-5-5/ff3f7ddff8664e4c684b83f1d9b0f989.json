@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Soviet Red Army\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1062,
+ "output_tokens": 137,
+ "cost_usd": 0.0034939999999999997,
+ "seconds": 3.3967859745025635
+}

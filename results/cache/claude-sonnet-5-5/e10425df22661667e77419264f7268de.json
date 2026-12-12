@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"New York City\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1040,
+ "output_tokens": 163,
+ "cost_usd": 0.0037099999999999998,
+ "seconds": 4.632250070571899
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mnemiopsis leidyi (sea walnut) and Pleurobrachia (sea gooseberries)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 54,
+ "cost_usd": 0.002624,
+ "seconds": 3.997620105743408
+}

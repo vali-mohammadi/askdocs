@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"distributed adaptive message block switching\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2343,
+ "output_tokens": 34,
+ "cost_usd": 0.005026,
+ "seconds": 4.945406913757324
+}

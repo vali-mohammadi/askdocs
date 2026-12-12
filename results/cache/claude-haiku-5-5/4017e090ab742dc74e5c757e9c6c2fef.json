@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"festivals\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1079,
+ "output_tokens": 144,
+ "cost_usd": 0.00017990000000000004,
+ "seconds": 2.587968111038208
+}

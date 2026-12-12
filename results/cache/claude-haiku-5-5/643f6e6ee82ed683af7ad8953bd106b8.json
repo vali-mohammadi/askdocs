@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Garden Lobby\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2375,
+ "output_tokens": 30,
+ "cost_usd": 0.0002525,
+ "seconds": 2.7608509063720703
+}

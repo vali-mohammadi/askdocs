@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"mandatory taxation through public (government) funding\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2325,
+ "output_tokens": 525,
+ "cost_usd": 0.000495,
+ "seconds": 5.504382848739624
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Its layer-2 protocol, LAPB, sets up a link with SABM/UA frames before any data and ends it with DISC.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1064,
+ "output_tokens": 275,
+ "cost_usd": 0.00024390000000000002,
+ "seconds": 5.722001791000366
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pierre de Rigaud de Vaudreuil-Cavagnial, Governor of New France, who surrendered Montreal to Jeffery Amherst on 8 September 1760\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 451,
+ "cost_usd": 0.0003322,
+ "seconds": 4.302838087081909
+}

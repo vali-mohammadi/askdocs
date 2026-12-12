@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"10 to 30% (London, across the epidemic years including 1625)\", \"passage\": 2}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2821,
+ "output_tokens": 309,
+ "cost_usd": 0.008732,
+ "seconds": 4.809916019439697
+}

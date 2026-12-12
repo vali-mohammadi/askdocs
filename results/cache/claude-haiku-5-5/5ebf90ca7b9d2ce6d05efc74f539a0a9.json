@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pacific Improvement Corporation\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2741,
+ "output_tokens": 281,
+ "cost_usd": 0.0004146,
+ "seconds": 3.5275769233703613
+}

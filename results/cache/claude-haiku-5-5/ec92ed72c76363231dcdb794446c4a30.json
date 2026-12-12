@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"rental units\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2457,
+ "output_tokens": 629,
+ "cost_usd": 0.0005602000000000001,
+ "seconds": 6.236500978469849
+}

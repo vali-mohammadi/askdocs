@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"None. In South Africa, 'independent schools' are the privately governed schools, so there is no separate second group.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1077,
+ "output_tokens": 457,
+ "cost_usd": 0.00033620000000000004,
+ "seconds": 4.325723886489868
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 182 million tonnes a year (estimates range roughly from 180 to 240 million tonnes)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 177,
+ "cost_usd": 0.00019529999999999998,
+ "seconds": 3.39621901512146
+}

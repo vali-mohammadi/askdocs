@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Studies on income inequality and growth\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2416,
+ "output_tokens": 210,
+ "cost_usd": 0.0003466,
+ "seconds": 3.2491352558135986
+}

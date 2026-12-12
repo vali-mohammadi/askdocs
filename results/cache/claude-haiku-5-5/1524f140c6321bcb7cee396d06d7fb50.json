@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"religious education\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2325,
+ "output_tokens": 142,
+ "cost_usd": 0.0003035,
+ "seconds": 4.670446872711182
+}

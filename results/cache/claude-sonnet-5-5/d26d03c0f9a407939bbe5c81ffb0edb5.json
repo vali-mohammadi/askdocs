@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 19.2 mpg (new passenger cars, model year 1979 \u2248 19.2\u201320.3 mpg per EPA)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 61,
+ "cost_usd": 0.002708,
+ "seconds": 5.339380979537964
+}

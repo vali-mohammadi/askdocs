@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No such order exists. There was no 'German Ghetto' for Hitler to order annihilated; the question's premise is false.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 262,
+ "cost_usd": 0.00023830000000000002,
+ "seconds": 5.910139083862305
+}

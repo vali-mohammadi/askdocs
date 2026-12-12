@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Japantown\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1060,
+ "output_tokens": 21,
+ "cost_usd": 0.00233,
+ "seconds": 5.498412132263184
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Barnett Center\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2181,
+ "output_tokens": 97,
+ "cost_usd": 0.00026660000000000003,
+ "seconds": 4.857213020324707
+}

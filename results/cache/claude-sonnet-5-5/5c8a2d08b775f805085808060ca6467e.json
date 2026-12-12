@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"That a man was present in the household (the woman was wrongly claiming to be living alone)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2316,
+ "output_tokens": 49,
+ "cost_usd": 0.005122,
+ "seconds": 5.023343086242676
+}

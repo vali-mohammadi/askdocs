@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"increasing unemployment (the \\\"reserve army of labour\\\")\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2726,
+ "output_tokens": 213,
+ "cost_usd": 0.0003791,
+ "seconds": 4.407931804656982
+}

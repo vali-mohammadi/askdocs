@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"During the Second World War\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2849,
+ "output_tokens": 113,
+ "cost_usd": 0.006828,
+ "seconds": 6.502864122390747
+}

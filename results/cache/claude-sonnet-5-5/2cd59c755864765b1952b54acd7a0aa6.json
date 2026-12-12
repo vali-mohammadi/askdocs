@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a major part of the Internet backbone\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2069,
+ "output_tokens": 34,
+ "cost_usd": 0.004478,
+ "seconds": 3.5340652465820312
+}

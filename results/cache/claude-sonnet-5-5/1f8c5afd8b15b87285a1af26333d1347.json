@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"often going back to Christopher Columbus\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3276,
+ "output_tokens": 220,
+ "cost_usd": 0.008752,
+ "seconds": 4.693863868713379
+}

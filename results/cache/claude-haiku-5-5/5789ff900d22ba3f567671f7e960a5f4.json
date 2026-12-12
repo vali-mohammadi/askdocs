@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"51.6% (1979 referendum; it failed the 40% of electorate threshold)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1078,
+ "output_tokens": 339,
+ "cost_usd": 0.0002773,
+ "seconds": 3.7038118839263916
+}

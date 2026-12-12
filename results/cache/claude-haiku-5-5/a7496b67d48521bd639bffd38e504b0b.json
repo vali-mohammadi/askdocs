@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"distributed adaptive message block switching\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2559,
+ "output_tokens": 224,
+ "cost_usd": 0.00036790000000000005,
+ "seconds": 4.0215349197387695
+}

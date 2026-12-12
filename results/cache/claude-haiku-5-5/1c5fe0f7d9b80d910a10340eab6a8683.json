@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"John Paul II\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3212,
+ "output_tokens": 178,
+ "cost_usd": 0.0004102,
+ "seconds": 3.7646267414093018
+}

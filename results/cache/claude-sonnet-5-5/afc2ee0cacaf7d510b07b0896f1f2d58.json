@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"By fleas (mainly rat fleas) carrying Yersinia pestis, spreading along trade routes and via ships; also person-to-person via pneumonic plague\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 70,
+ "cost_usd": 0.002798,
+ "seconds": 4.8960700035095215
+}

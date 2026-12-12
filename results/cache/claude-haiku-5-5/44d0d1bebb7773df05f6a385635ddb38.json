@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"evidence that global inequality prevents growth by limiting aggregate demand\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2564,
+ "output_tokens": 201,
+ "cost_usd": 0.0003569,
+ "seconds": 4.295772075653076
+}

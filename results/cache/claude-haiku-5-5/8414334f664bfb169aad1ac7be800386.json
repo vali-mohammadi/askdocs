@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"in the south-east of Australia\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2603,
+ "output_tokens": 85,
+ "cost_usd": 0.0003028,
+ "seconds": 3.5471909046173096
+}

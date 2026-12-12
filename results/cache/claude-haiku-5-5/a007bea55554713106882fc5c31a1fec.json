@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Usually free. Most parliaments let the public watch from the visitors' or public gallery at no charge, though some require advance booking.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 197,
+ "cost_usd": 0.0002052,
+ "seconds": 3.2317328453063965
+}

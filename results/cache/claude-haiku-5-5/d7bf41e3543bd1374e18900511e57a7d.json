@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Achievement is an intrinsic motivator; outside determination is an extrinsic motivator.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1071,
+ "output_tokens": 553,
+ "cost_usd": 0.0003836,
+ "seconds": 6.0666608810424805
+}

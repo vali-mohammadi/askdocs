@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the whole gamut of educational activity, ranging from pre-school to tertiary level institutions\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2299,
+ "output_tokens": 277,
+ "cost_usd": 0.0003684,
+ "seconds": 3.929781913757324
+}

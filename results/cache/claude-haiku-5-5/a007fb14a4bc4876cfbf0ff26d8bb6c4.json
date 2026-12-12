@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"topographic gradients\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2688,
+ "output_tokens": 104,
+ "cost_usd": 0.0003208,
+ "seconds": 4.514518737792969
+}

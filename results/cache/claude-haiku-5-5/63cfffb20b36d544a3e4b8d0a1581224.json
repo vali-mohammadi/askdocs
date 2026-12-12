@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"multilateral negotiations with the combatants\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2570,
+ "output_tokens": 159,
+ "cost_usd": 0.0003365,
+ "seconds": 4.148879766464233
+}

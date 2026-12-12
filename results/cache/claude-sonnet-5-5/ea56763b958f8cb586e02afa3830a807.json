@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The development of the Internet (as NSFNET, the National Science Foundation Network)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1043,
+ "output_tokens": 274,
+ "cost_usd": 0.004826,
+ "seconds": 5.200890064239502
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Australia's most densely populated state\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2467,
+ "output_tokens": 33,
+ "cost_usd": 0.005264,
+ "seconds": 2.684619903564453
+}

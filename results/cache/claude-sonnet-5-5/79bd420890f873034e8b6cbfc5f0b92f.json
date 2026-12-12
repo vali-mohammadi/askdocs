@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Richard Harbison\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3299,
+ "output_tokens": 30,
+ "cost_usd": 0.006898,
+ "seconds": 4.778106927871704
+}

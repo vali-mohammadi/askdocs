@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Healthcare costs\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 287,
+ "cost_usd": 0.0002504,
+ "seconds": 3.816102981567383
+}

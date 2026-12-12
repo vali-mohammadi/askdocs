@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Locally (regionally) applicable rather than global\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1055,
+ "output_tokens": 555,
+ "cost_usd": 0.00766,
+ "seconds": 9.051128149032593
+}

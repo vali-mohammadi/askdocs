@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"pine forest\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2538,
+ "output_tokens": 152,
+ "cost_usd": 0.0003298,
+ "seconds": 3.122338056564331
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a wide variety of industries\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2489,
+ "output_tokens": 151,
+ "cost_usd": 0.00032439999999999997,
+ "seconds": 4.302572011947632
+}

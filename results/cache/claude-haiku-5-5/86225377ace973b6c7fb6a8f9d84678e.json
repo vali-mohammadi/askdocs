@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Local: the principle applies only regionally, not globally\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1076,
+ "output_tokens": 361,
+ "cost_usd": 0.0002881,
+ "seconds": 3.8200156688690186
+}

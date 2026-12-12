@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No speed. The 1995 Act repealed the federal 55 mph national speed limit and left speed limits to the states, so it set no cap to prevent going beyond.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1071,
+ "output_tokens": 331,
+ "cost_usd": 0.0002726,
+ "seconds": 5.304887056350708
+}

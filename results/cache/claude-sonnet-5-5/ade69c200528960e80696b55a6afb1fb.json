@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1754 (the war began in 1754; formally declared 1756)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 37,
+ "cost_usd": 0.002454,
+ "seconds": 4.6855268478393555
+}

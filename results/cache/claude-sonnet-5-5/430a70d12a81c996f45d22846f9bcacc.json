@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1981 (the St. Regis was the last of the traditional full-size Dodge sedans)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1044,
+ "output_tokens": 393,
+ "cost_usd": 0.006018000000000001,
+ "seconds": 8.521153926849365
+}

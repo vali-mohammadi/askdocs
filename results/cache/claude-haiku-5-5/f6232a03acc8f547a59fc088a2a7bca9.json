@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"investigate past and current life and biogeochemical pathways\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2454,
+ "output_tokens": 499,
+ "cost_usd": 0.0004948999999999999,
+ "seconds": 4.87321400642395
+}

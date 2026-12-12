@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a state in the south-east of Australia\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2600,
+ "output_tokens": 99,
+ "cost_usd": 0.0003095,
+ "seconds": 4.359694957733154
+}

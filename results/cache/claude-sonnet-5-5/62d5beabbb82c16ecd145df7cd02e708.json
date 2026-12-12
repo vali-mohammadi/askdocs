@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Apalachee, Timucua and other Spanish-era native peoples (many left with the Spanish to Cuba in 1763)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1047,
+ "output_tokens": 59,
+ "cost_usd": 0.0026839999999999998,
+ "seconds": 5.104891061782837
+}

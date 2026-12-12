@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a series of discoveries in the 1960s\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2644,
+ "output_tokens": 345,
+ "cost_usd": 0.00043690000000000005,
+ "seconds": 4.34471869468689
+}

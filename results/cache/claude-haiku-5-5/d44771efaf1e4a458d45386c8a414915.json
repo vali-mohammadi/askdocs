@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"between the 1960s and 1990s\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2627,
+ "output_tokens": 34,
+ "cost_usd": 0.00027969999999999997,
+ "seconds": 2.5730388164520264
+}

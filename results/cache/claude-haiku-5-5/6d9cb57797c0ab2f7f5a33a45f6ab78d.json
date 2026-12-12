@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No exact count. At least four notable ones existed: ARPANET, the NPL network, ALOHAnet and CYCLADES. Ethernet (1973) came too late.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1065,
+ "output_tokens": 776,
+ "cost_usd": 0.0004945,
+ "seconds": 7.352205038070679
+}

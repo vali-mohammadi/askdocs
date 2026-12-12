@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Built 1855\u20131856 on Spring Street, Melbourne (construction began 1855; first sittings 1856)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1066,
+ "output_tokens": 619,
+ "cost_usd": 0.0004161,
+ "seconds": 6.128293991088867
+}

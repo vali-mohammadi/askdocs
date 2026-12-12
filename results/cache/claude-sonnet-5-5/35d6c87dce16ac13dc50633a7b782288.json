@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"its distinctive flared base, making it the defining building in the Jacksonville skyline\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2460,
+ "output_tokens": 49,
+ "cost_usd": 0.00541,
+ "seconds": 3.4836292266845703
+}

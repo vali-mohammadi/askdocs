@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Religiously affiliated and denominational schools\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2510,
+ "output_tokens": 287,
+ "cost_usd": 0.0003945,
+ "seconds": 6.82762598991394
+}

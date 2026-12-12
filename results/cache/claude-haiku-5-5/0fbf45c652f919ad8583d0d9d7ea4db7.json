@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pope John Paul II (Karol Wojty\u0142a)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1060,
+ "output_tokens": 117,
+ "cost_usd": 0.0001645,
+ "seconds": 3.010928153991699
+}

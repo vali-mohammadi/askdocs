@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Socioeconomic factors such as poverty and income inequality (also unemployment and low education levels)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1051,
+ "output_tokens": 48,
+ "cost_usd": 0.002582,
+ "seconds": 6.295809984207153
+}

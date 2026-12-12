@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Steep topographic (slope) gradients, such as fault scarps\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1050,
+ "output_tokens": 429,
+ "cost_usd": 0.00639,
+ "seconds": 7.5231239795684814
+}

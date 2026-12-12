@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"indigenous territories\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2482,
+ "output_tokens": 29,
+ "cost_usd": 0.005254,
+ "seconds": 2.680697202682495
+}

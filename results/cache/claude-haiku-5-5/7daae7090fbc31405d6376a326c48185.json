@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"funded and run directly by the Victoria Department of Education\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2447,
+ "output_tokens": 394,
+ "cost_usd": 0.00044169999999999995,
+ "seconds": 6.633745193481445
+}

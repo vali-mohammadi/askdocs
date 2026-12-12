@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A diversified, service-based economy with strong finance, business services, manufacturing, and trade; it is Poland's main economic hub with high GDP and foreign investment\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1045,
+ "output_tokens": 68,
+ "cost_usd": 0.00277,
+ "seconds": 5.8482420444488525
+}

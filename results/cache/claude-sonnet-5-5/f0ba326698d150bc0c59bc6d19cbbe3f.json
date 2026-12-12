@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"It tends to reduce (slow) economic growth, per the Cingano/OECD finding; in poorer countries, some inequality may aid growth\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1053,
+ "output_tokens": 62,
+ "cost_usd": 0.0027259999999999997,
+ "seconds": 6.28727388381958
+}

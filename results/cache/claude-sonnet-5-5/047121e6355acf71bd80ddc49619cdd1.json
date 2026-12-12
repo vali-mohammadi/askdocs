@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"they will find that their business is chronically understaffed\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3665,
+ "output_tokens": 37,
+ "cost_usd": 0.007699999999999999,
+ "seconds": 2.9591691493988037
+}

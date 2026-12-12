@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1851 (gold was first found at Ballarat in August 1851)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1059,
+ "output_tokens": 234,
+ "cost_usd": 0.0002229,
+ "seconds": 3.464773178100586
+}

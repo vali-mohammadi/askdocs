@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"School administrators, such as heads of school\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1075,
+ "output_tokens": 355,
+ "cost_usd": 0.000285,
+ "seconds": 4.088305950164795
+}

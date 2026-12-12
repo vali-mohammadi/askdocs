@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Around 2010 (low confidence)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1052,
+ "output_tokens": 563,
+ "cost_usd": 0.007734,
+ "seconds": 10.280978918075562
+}

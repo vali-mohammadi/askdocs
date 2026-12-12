@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"make direct representations to the Presiding Officer to nominate speakers\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2758,
+ "output_tokens": 145,
+ "cost_usd": 0.00034830000000000006,
+ "seconds": 6.074297666549683
+}

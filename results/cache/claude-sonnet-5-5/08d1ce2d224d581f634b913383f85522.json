@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"May 3, 1901 (the Great Fire of 1901; it actually destroyed about 146 city blocks)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1053,
+ "output_tokens": 163,
+ "cost_usd": 0.0037359999999999997,
+ "seconds": 6.527454853057861
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Early 17th century, around the 1620s to 1630s, under Cardinal Richelieu\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1070,
+ "output_tokens": 660,
+ "cost_usd": 0.000437,
+ "seconds": 6.903523206710815
+}

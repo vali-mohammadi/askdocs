@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Antarctica (the polar regions)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1045,
+ "output_tokens": 297,
+ "cost_usd": 0.00506,
+ "seconds": 5.951929807662964
+}

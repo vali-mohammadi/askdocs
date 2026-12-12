@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Nikita Khrushchev\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3062,
+ "output_tokens": 160,
+ "cost_usd": 0.007724,
+ "seconds": 3.3507421016693115
+}

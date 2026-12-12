@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not stated. Olive and Wishon Avenues are the Tower Theatre's location, not the college's\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2497,
+ "output_tokens": 449,
+ "cost_usd": 0.00047420000000000003,
+ "seconds": 4.969788074493408
+}

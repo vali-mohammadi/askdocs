@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"biostratigraphers\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2225,
+ "output_tokens": 337,
+ "cost_usd": 0.000391,
+ "seconds": 3.4555280208587646
+}

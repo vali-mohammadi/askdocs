@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Power and national prestige (being a modern imperial power)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1047,
+ "output_tokens": 235,
+ "cost_usd": 0.004444,
+ "seconds": 5.573702096939087
+}

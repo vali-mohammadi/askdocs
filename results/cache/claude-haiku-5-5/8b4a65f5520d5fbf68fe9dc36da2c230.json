@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1946\u20131955, after the Germans destroyed it in 1944\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1066,
+ "output_tokens": 834,
+ "cost_usd": 0.0005236,
+ "seconds": 6.16851806640625
+}

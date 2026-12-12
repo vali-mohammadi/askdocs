@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The rebuilt pier (the Jacksonville Beach pier)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2744,
+ "output_tokens": 597,
+ "cost_usd": 0.0005729,
+ "seconds": 8.868299961090088
+}

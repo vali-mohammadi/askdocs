@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Australia's 1967 referendum passed with about 90.8% voting Yes, letting the Commonwealth make laws for Aboriginal people and include them in the census.\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 122,
+ "cost_usd": 0.0033179999999999998,
+ "seconds": 4.689357757568359
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the network guarantees sequenced delivery of data to the host\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3319,
+ "output_tokens": 270,
+ "cost_usd": 0.0004669,
+ "seconds": 4.142096281051636
+}

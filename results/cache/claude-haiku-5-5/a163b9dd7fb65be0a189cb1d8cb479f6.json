@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Chinatown\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2850,
+ "output_tokens": 562,
+ "cost_usd": 0.0005660000000000001,
+ "seconds": 6.247200012207031
+}

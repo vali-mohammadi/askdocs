@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Lead a Time for Reflection (a religious or reflective slot in Parliament)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1071,
+ "output_tokens": 519,
+ "cost_usd": 0.0003666,
+ "seconds": 4.673089027404785
+}

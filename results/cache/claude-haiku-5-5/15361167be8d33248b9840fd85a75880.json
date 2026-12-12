@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"prime number theorem\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2179,
+ "output_tokens": 29,
+ "cost_usd": 0.0002324,
+ "seconds": 3.165674924850464
+}

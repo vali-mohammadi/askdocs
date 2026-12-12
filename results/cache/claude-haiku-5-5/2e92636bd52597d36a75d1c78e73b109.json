@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"racial hierarchy\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2470,
+ "output_tokens": 885,
+ "cost_usd": 0.0006895,
+ "seconds": 6.990825891494751
+}

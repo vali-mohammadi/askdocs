@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Soviet Red Army\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1078,
+ "output_tokens": 135,
+ "cost_usd": 0.0001753,
+ "seconds": 4.029659986495972
+}

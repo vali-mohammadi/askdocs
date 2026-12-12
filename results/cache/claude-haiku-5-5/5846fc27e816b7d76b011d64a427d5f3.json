@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the late Ralph Woodward\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2879,
+ "output_tokens": 154,
+ "cost_usd": 0.00036490000000000003,
+ "seconds": 3.7435569763183594
+}

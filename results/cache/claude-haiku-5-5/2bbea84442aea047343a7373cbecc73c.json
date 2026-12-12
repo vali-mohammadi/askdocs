@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the infected corpses\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2420,
+ "output_tokens": 97,
+ "cost_usd": 0.0002905,
+ "seconds": 3.092690944671631
+}

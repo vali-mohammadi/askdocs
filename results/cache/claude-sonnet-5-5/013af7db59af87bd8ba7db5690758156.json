@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The General Assembly Hall of the Church of Scotland on the Mound, Edinburgh (assuming the Scottish Parliament, while Holyrood was built)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1051,
+ "output_tokens": 244,
+ "cost_usd": 0.004542,
+ "seconds": 7.91679310798645
+}

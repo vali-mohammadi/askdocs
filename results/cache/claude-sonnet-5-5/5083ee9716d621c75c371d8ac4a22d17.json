@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mainly through taxes: local property taxes, state funds (income/sales taxes), and a smaller share of federal funding\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1034,
+ "output_tokens": 55,
+ "cost_usd": 0.002618,
+ "seconds": 3.0782148838043213
+}

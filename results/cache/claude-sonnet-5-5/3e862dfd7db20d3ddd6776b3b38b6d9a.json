@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 4 to 5 years (elected 16 October 1978), so 4 years and some months at the start of 1983, reaching 5 years in October 1983\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1045,
+ "output_tokens": 120,
+ "cost_usd": 0.00329,
+ "seconds": 5.563569068908691
+}

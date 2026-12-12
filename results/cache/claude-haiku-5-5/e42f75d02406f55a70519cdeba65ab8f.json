@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A knot is indecomposable (prime) if it is nontrivial and cannot be written as a connected sum of two nontrivial knots.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1072,
+ "output_tokens": 147,
+ "cost_usd": 0.0001807,
+ "seconds": 2.7062342166900635
+}

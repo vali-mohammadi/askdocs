@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"basic design typical of Eastern bloc countries\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2346,
+ "output_tokens": 98,
+ "cost_usd": 0.0002836,
+ "seconds": 6.931758165359497
+}

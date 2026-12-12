@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"three coastal genera \u2013 Pleurobrachia, Beroe and Mnemiopsis\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2880,
+ "output_tokens": 198,
+ "cost_usd": 0.000387,
+ "seconds": 4.537597894668579
+}

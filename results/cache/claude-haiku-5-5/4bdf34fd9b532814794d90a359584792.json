@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a balance sensor\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2480,
+ "output_tokens": 135,
+ "cost_usd": 0.0003155,
+ "seconds": 3.3429696559906006
+}

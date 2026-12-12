@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"taking physical control of another\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2691,
+ "output_tokens": 189,
+ "cost_usd": 0.0003636,
+ "seconds": 4.309864044189453
+}

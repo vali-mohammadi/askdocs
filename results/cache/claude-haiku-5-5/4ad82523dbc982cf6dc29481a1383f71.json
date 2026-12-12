@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The UK Parliament met in temporary chambers while the Palace of Westminster was rebuilt after the 1834 fire: the Commons in the former Court of Requests, and the Lords in a temporary chamber in the Royal Gallery.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 758,
+ "cost_usd": 0.0004863,
+ "seconds": 5.700615882873535
+}

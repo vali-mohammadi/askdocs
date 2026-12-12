@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"by a fee per unit of information transmitted, such as characters, packets, or messages\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2267,
+ "output_tokens": 115,
+ "cost_usd": 0.005684,
+ "seconds": 3.2554690837860107
+}

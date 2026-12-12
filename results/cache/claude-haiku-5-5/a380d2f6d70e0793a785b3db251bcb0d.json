@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not stated directly; the passage only says private school teachers are \\\"higher-paid\\\"\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2449,
+ "output_tokens": 371,
+ "cost_usd": 0.0004304,
+ "seconds": 4.743732929229736
+}

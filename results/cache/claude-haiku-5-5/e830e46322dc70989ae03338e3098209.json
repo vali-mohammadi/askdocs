@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Christianity and French culture\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2320,
+ "output_tokens": 220,
+ "cost_usd": 0.000342,
+ "seconds": 3.7054269313812256
+}

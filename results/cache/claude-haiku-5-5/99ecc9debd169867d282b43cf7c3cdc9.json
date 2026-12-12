@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Seven major plates: African, Antarctic, Eurasian, Indo-Australian, North American, Pacific, and South American (plus several smaller ones)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1061,
+ "output_tokens": 144,
+ "cost_usd": 0.00017810000000000002,
+ "seconds": 3.4351651668548584
+}

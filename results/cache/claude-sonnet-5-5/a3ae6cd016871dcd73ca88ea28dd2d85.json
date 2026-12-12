@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A sphincter muscle (in sea anemones)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1043,
+ "output_tokens": 418,
+ "cost_usd": 0.006266000000000001,
+ "seconds": 7.873600006103516
+}

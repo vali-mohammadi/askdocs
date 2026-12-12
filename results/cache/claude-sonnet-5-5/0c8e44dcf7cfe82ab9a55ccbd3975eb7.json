@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 4 million (estimates range 4\u20135 million)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1050,
+ "output_tokens": 34,
+ "cost_usd": 0.00244,
+ "seconds": 3.416597843170166
+}

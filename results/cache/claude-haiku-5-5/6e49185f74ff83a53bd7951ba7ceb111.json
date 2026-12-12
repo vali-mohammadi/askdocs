@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The 1906 San Francisco fire, which followed the earthquake. It destroyed about 4.7 square miles (roughly 28,000 buildings), more than the 1871 Great Chicago Fire's roughly 3.3 square miles.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1062,
+ "output_tokens": 452,
+ "cost_usd": 0.0003322,
+ "seconds": 7.134523868560791
+}

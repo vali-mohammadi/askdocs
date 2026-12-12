@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"sea gooseberry\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2774,
+ "output_tokens": 104,
+ "cost_usd": 0.00032940000000000004,
+ "seconds": 7.302931308746338
+}

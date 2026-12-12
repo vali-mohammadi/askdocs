@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the Red Army\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2494,
+ "output_tokens": 28,
+ "cost_usd": 0.005268,
+ "seconds": 2.4449310302734375
+}

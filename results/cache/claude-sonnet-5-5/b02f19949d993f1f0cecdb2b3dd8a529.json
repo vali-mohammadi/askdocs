@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Moderately well: starting salaries ~A$75,000\u201385,000, rising to ~A$110,000\u2013130,000 at top of scale (varies by state), roughly average to above-average among OECD countries at the start but flatter career progression than many professions\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1050,
+ "output_tokens": 94,
+ "cost_usd": 0.0030399999999999997,
+ "seconds": 7.131521701812744
+}

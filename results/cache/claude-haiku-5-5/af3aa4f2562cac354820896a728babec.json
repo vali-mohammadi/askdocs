@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the extinction of the dinosaurs\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2315,
+ "output_tokens": 35,
+ "cost_usd": 0.000249,
+ "seconds": 4.329628944396973
+}

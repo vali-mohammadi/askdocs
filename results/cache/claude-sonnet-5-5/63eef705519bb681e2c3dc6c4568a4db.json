@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Diploblastic animals (radiate animals with two germ layers), historically grouped as Radiata\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 48,
+ "cost_usd": 0.002578,
+ "seconds": 6.137397050857544
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not specified; the passage only mentions a compulsory blazer for private schools\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2332,
+ "output_tokens": 394,
+ "cost_usd": 0.0004302,
+ "seconds": 5.03013014793396
+}

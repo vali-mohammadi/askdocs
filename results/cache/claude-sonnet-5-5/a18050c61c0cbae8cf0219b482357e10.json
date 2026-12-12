@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Economic instability (greater susceptibility to financial crises and recessions)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1047,
+ "output_tokens": 40,
+ "cost_usd": 0.002494,
+ "seconds": 6.781295299530029
+}

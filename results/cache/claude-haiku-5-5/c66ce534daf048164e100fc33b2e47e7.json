@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"run directly by the Victoria Department of Education; students do not pay tuition fees, but some extra costs are levied\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2477,
+ "output_tokens": 58,
+ "cost_usd": 0.0002767,
+ "seconds": 3.3555877208709717
+}

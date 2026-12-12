@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Jacob Van Braam as an interpreter; Christopher Gist, a company surveyor; and a few Mingo led by Tanaghrisson\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2403,
+ "output_tokens": 71,
+ "cost_usd": 0.005516,
+ "seconds": 3.5768299102783203
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Jacob Van Braam\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2301,
+ "output_tokens": 208,
+ "cost_usd": 0.0003341,
+ "seconds": 3.880742073059082
+}

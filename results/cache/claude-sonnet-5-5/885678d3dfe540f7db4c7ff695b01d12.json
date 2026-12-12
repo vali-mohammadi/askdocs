@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Strategic Arms Limitation Talks (SALT) with the Soviet Union\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1045,
+ "output_tokens": 44,
+ "cost_usd": 0.0025299999999999997,
+ "seconds": 3.6573970317840576
+}

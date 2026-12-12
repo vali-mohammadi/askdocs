@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Radiometric (isotopic) dating\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 516,
+ "cost_usd": 0.0003653,
+ "seconds": 5.236884117126465
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Port of Jacksonville\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2089,
+ "output_tokens": 192,
+ "cost_usd": 0.00030490000000000004,
+ "seconds": 4.026205062866211
+}

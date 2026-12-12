@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The premise is off: Jani Beg became Khan of the Golden Horde in 1342, not leader of a 'Mongol army'.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 408,
+ "cost_usd": 0.0003109,
+ "seconds": 7.522723913192749
+}

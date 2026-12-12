@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the courtyard adjoining the Assembly Hall\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2462,
+ "output_tokens": 129,
+ "cost_usd": 0.0003107,
+ "seconds": 5.36725115776062
+}

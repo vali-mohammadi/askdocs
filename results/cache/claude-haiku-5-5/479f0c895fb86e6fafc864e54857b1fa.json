@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The British Empire\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2537,
+ "output_tokens": 228,
+ "cost_usd": 0.00036770000000000005,
+ "seconds": 4.97995400428772
+}

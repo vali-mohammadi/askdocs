@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a close US ally\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3012,
+ "output_tokens": 148,
+ "cost_usd": 0.0003752,
+ "seconds": 6.144131183624268
+}

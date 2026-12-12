@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Nikita Khrushchev (1960-1964), then Leonid Brezhnev (1964-1969), both as Soviet leaders. Russia was then part of the USSR.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 241,
+ "cost_usd": 0.0002274,
+ "seconds": 3.346055030822754
+}

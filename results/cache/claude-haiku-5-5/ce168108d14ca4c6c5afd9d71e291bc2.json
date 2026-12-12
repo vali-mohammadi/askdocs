@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Moderately: starting salaries are roughly A$70,000\u201375,000 and experienced teachers reach about A$100,000+, varying by state, but pay lags comparable graduate professions.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1066,
+ "output_tokens": 345,
+ "cost_usd": 0.0002791,
+ "seconds": 5.522220849990845
+}

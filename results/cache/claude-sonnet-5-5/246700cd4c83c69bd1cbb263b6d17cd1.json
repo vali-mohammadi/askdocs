@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"John Paul II (Karol Wojty\u0142a)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1044,
+ "output_tokens": 33,
+ "cost_usd": 0.002418,
+ "seconds": 6.086400985717773
+}

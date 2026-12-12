@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 4 to 5 million (commonly estimated at roughly 4.5 million)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1076,
+ "output_tokens": 207,
+ "cost_usd": 0.00021109999999999998,
+ "seconds": 4.105578899383545
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"complete addressing information (destination address, source address, and port numbers, possibly also a sequence number)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3178,
+ "output_tokens": 53,
+ "cost_usd": 0.006886,
+ "seconds": 3.849271059036255
+}

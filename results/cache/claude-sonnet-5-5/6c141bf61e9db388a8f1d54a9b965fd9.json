@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 400\u2013700 million tonnes per year (commonly cited ~182 million tonnes reaching the Atlantic/Amazon region, ~700 million tonnes total)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1046,
+ "output_tokens": 72,
+ "cost_usd": 0.0028120000000000003,
+ "seconds": 6.009430170059204
+}

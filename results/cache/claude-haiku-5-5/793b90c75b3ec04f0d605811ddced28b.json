@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"increasing unemployment\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2559,
+ "output_tokens": 193,
+ "cost_usd": 0.00035240000000000005,
+ "seconds": 5.924496173858643
+}

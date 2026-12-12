@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"visible valleys and ground depressions with water systems coming from the Vistula old \u2013 riverbed\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2814,
+ "output_tokens": 52,
+ "cost_usd": 0.0003074,
+ "seconds": 2.6443610191345215
+}

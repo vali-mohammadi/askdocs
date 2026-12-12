@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the overseas colonies\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2301,
+ "output_tokens": 118,
+ "cost_usd": 0.00028910000000000003,
+ "seconds": 6.217851877212524
+}

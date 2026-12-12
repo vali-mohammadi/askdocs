@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Parliamentary Bureau\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2496,
+ "output_tokens": 34,
+ "cost_usd": 0.0002666,
+ "seconds": 2.623538017272949
+}

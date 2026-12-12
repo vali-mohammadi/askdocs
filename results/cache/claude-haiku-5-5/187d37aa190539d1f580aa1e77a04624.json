@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"much higher school fees than other public schools\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2405,
+ "output_tokens": 156,
+ "cost_usd": 0.0003185,
+ "seconds": 3.770444869995117
+}

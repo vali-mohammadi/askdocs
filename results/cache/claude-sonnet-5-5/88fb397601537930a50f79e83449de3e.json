@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Sekolah Kebangsaan (National School) system / National Education System (Sistem Pendidikan Kebangsaan)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1046,
+ "output_tokens": 58,
+ "cost_usd": 0.002672,
+ "seconds": 4.24071192741394
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Christianity and French culture\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2326,
+ "output_tokens": 31,
+ "cost_usd": 0.004962,
+ "seconds": 4.297695159912109
+}

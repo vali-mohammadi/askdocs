@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"its ability to combine all of these observations into a single theory\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2652,
+ "output_tokens": 313,
+ "cost_usd": 0.0004217,
+ "seconds": 3.9959499835968018
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"east through Germany and Scandinavia\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2693,
+ "output_tokens": 35,
+ "cost_usd": 0.005736,
+ "seconds": 4.350729942321777
+}

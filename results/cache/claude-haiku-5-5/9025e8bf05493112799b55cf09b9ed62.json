@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 7 million in the Brazilian Legal Amazon (1980 census); the wider Amazon basin had roughly 20 million\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 406,
+ "cost_usd": 0.0003097,
+ "seconds": 4.022715091705322
+}

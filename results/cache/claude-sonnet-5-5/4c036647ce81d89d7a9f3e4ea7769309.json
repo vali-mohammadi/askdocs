@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1856 (construction began in 1855; Parliament House, Melbourne)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1047,
+ "output_tokens": 138,
+ "cost_usd": 0.0034739999999999997,
+ "seconds": 4.927253007888794
+}

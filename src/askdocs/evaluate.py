@@ -238,6 +238,60 @@ def summarize(rows: list[dict]) -> dict:
     }
 
 
+def compare(rows: list[dict], a: str, b: str) -> dict:
+    """Paired differences a - b over the same questions, with bootstrap intervals."""
+    by_system: dict[str, dict[str, dict]] = {}
+    for row in rows:
+        by_system.setdefault(row["system"], {})[row["id"]] = row
+    ids = [i for i in by_system[a] if i in by_system[b]]
+
+    def diff(key: str, keep) -> dict:
+        chosen = [i for i in ids if keep(by_system[a][i])]
+        mean, low, high = metrics.paired_difference(
+            [float(by_system[a][i][key]) for i in chosen],
+            [float(by_system[b][i][key]) for i in chosen],
+        )
+        return {"mean": round(mean, 4), "ci": [round(low, 4), round(high, 4)]}
+
+    return {
+        "a": a,
+        "b": b,
+        "overall": diff("score", lambda r: True),
+        "f1": diff("f1", lambda r: r["answerable"]),
+        "correct_refusal": diff("correct_refusal", lambda r: not r["answerable"]),
+    }
+
+
+def comparisons(tuned: dict, split: str) -> list[tuple[str, str]]:
+    if split != "test":
+        return []
+    best = tuned.get("retriever", "hybrid")
+    return [
+        (f"haiku, {best}", "haiku, no documents"),
+        (f"sonnet, {best}", "sonnet, no documents"),
+        (f"sonnet, {best}", f"haiku, {best}"),
+        (f"haiku, {best}", f"haiku, {best}, must answer"),
+        (f"haiku, {best}", "haiku, bm25"),
+    ]
+
+
+def differences_table(differences: list[dict]) -> str:
+    lines = [
+        "| A | B | Overall, A - B | F1, A - B | Correct refusal, A - B |",
+        "|---|---|---|---|---|",
+    ]
+
+    def cell(d: dict) -> str:
+        return f"{100 * d['mean']:+.1f} ({100 * d['ci'][0]:+.1f} to {100 * d['ci'][1]:+.1f})"
+
+    for d in differences:
+        lines.append(
+            f"| {d['a']} | {d['b']} | {cell(d['overall'])} | {cell(d['f1'])} | "
+            f"{cell(d['correct_refusal'])} |"
+        )
+    return "\n".join(lines)
+
+
 def systems_for(tuned: dict, split: str) -> list[System]:
     best, k = tuned.get("retriever", "hybrid"), tuned.get("top_k", 5)
     if split == "dev":
@@ -253,8 +307,8 @@ def systems_for(tuned: dict, split: str) -> list[System]:
     out += [System(f"haiku, {name}", llm.HAIKU, "grounded", name, k) for name in RETRIEVERS]
     out += [
         System(f"sonnet, {best}", llm.SONNET, "grounded", best, k),
+        # Haiku only: the same run with Sonnet did not fit in the budget for model calls.
         System(f"haiku, {best}, must answer", llm.HAIKU, "must-answer", best, k),
-        System(f"sonnet, {best}, must answer", llm.SONNET, "must-answer", best, k),
     ]
     return out
 

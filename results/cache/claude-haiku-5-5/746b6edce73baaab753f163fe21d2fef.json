@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"During the Second World War\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2745,
+ "output_tokens": 160,
+ "cost_usd": 0.0003545,
+ "seconds": 5.802957773208618
+}

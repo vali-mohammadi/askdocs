@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No single discoverer. Plate tectonics was developed in the 1960s by Harry Hess, Dan McKenzie, W. Jason Morgan and Xavier Le Pichon, building on Alfred Wegener's continental drift theory (1912).\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1062,
+ "output_tokens": 416,
+ "cost_usd": 0.0003142,
+ "seconds": 4.253934144973755
+}

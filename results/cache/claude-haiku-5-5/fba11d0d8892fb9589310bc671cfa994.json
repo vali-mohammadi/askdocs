@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 20 mpg (EPA average for new cars, model year 1979)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 390,
+ "cost_usd": 0.0003019,
+ "seconds": 6.089982986450195
+}

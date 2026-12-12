@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Barnett Center\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2283,
+ "output_tokens": 29,
+ "cost_usd": 0.004856,
+ "seconds": 2.589700222015381
+}

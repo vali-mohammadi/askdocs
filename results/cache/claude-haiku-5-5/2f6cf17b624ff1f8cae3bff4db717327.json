@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Living labour (labour-power). Machines only transfer their own value to the product and cannot create the surplus value that living labour produces.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1075,
+ "output_tokens": 419,
+ "cost_usd": 0.000317,
+ "seconds": 6.682182788848877
+}

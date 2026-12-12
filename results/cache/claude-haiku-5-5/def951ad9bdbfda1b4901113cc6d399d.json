@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No French regular army troops were stationed in North America; New France was defended by about 3,000 troupes de la marine\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2393,
+ "output_tokens": 336,
+ "cost_usd": 0.0004073,
+ "seconds": 5.212811708450317
+}

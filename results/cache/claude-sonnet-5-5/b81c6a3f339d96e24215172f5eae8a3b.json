@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"55 mph (the National Maximum Speed Limit, which the 1995 act actually repealed)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1052,
+ "output_tokens": 367,
+ "cost_usd": 0.005774,
+ "seconds": 9.852227926254272
+}

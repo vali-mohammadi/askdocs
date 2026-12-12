@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"not_in_documents\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2571,
+ "output_tokens": 101,
+ "cost_usd": 0.0061519999999999995,
+ "seconds": 5.649658203125
+}

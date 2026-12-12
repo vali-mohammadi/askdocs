@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Strategic Arms Limitation Talks (SALT) with the Soviet Union, and the Paris peace talks to end the Vietnam War\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1071,
+ "output_tokens": 268,
+ "cost_usd": 0.0002411,
+ "seconds": 4.331854820251465
+}

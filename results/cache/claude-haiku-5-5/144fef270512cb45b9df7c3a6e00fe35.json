@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Generally higher. Former Model C schools in South Africa usually charge much larger school fees than other public schools, and fee levels vary widely between them.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 241,
+ "cost_usd": 0.0002273,
+ "seconds": 3.710115909576416
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No set rate. The premise is flawed: hermaphroditism is not a general driver of plankton growth, and most plankton are not hermaphroditic.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1076,
+ "output_tokens": 558,
+ "cost_usd": 0.0003866,
+ "seconds": 6.031845331192017
+}

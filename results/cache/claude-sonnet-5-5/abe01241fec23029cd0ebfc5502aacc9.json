@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pre-college (primary and secondary) schools\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1044,
+ "output_tokens": 491,
+ "cost_usd": 0.006998000000000001,
+ "seconds": 8.197937250137329
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"After liberation\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2392,
+ "output_tokens": 399,
+ "cost_usd": 0.0004387,
+ "seconds": 5.7376017570495605
+}

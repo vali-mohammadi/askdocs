@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Districts (dzielnice) \u2013 18 of them\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1049,
+ "output_tokens": 165,
+ "cost_usd": 0.003748,
+ "seconds": 3.405143976211548
+}

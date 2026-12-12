@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Around 1500 (Europe's population recovered to pre-plague levels by roughly the 16th century)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 50,
+ "cost_usd": 0.002584,
+ "seconds": 5.74367880821228
+}

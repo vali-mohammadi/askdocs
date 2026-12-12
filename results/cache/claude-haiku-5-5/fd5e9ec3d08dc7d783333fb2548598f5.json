@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"rebuilt pier\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2617,
+ "output_tokens": 227,
+ "cost_usd": 0.0003752,
+ "seconds": 3.407150983810425
+}

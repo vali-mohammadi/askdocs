@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Warsaw's economy is a service-based economy, centered on finance, business services, IT, and trade, and it is one of the fastest-growing economies in the European Union.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1061,
+ "output_tokens": 68,
+ "cost_usd": 0.00014010000000000002,
+ "seconds": 2.6492018699645996
+}

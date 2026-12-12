@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Open Door Policy\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1066,
+ "output_tokens": 480,
+ "cost_usd": 0.0003466,
+ "seconds": 4.745321035385132
+}

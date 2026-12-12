@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"political power\", \"passage\": 4}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2900,
+ "output_tokens": 361,
+ "cost_usd": 0.0004705,
+ "seconds": 3.889126777648926
+}

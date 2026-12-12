@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Nikita Khrushchev (until October 1964), then Leonid Brezhnev\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1045,
+ "output_tokens": 45,
+ "cost_usd": 0.0025399999999999997,
+ "seconds": 7.213214874267578
+}

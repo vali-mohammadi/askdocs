@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"between the 1960s and 1990s\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2729,
+ "output_tokens": 34,
+ "cost_usd": 0.005798,
+ "seconds": 4.1377341747283936
+}

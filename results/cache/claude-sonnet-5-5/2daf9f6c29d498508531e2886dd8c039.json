@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 20% of London's population (roughly 35,000\u201341,000 people)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1053,
+ "output_tokens": 131,
+ "cost_usd": 0.0034159999999999998,
+ "seconds": 4.080219984054565
+}

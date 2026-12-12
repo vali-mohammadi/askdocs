@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 320 miles (roughly 517 km)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1045,
+ "output_tokens": 185,
+ "cost_usd": 0.00394,
+ "seconds": 9.939256191253662
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Free (public galleries in most parliaments charge no admission)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 117,
+ "cost_usd": 0.0032660000000000002,
+ "seconds": 5.521890878677368
+}

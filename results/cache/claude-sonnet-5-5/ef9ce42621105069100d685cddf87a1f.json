@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a pair of long, slender tentacles\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2340,
+ "output_tokens": 35,
+ "cost_usd": 0.00503,
+ "seconds": 4.698918104171753
+}

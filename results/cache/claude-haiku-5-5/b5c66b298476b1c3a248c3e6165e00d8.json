@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"by ship into Sicily and the south of Europe, whence it spread north\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2430,
+ "output_tokens": 456,
+ "cost_usd": 0.000471,
+ "seconds": 5.77020788192749
+}

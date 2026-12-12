@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not stated; passage 1 says only that the index was built from nine factors\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3260,
+ "output_tokens": 525,
+ "cost_usd": 0.0005885,
+ "seconds": 6.358427047729492
+}

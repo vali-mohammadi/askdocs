@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About \u00a33.579 billion (for the 2019\u201322 Premier League rights)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1056,
+ "output_tokens": 1156,
+ "cost_usd": 0.013672,
+ "seconds": 16.83123803138733
+}

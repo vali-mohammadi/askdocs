@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the prime number theorem\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2286,
+ "output_tokens": 30,
+ "cost_usd": 0.004872,
+ "seconds": 2.956890106201172
+}

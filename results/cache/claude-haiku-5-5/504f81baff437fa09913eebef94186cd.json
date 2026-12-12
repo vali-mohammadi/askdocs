@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No. RAND's Air Force contract restricted distribution of some classified work, but RAND was not barred from disclosing research to others. It became an independent nonprofit in 1948 and published unclassified work widely.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1082,
+ "output_tokens": 574,
+ "cost_usd": 0.0003952,
+ "seconds": 7.175092935562134
+}

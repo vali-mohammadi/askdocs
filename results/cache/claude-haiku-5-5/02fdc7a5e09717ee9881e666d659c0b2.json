@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"libertarian\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2697,
+ "output_tokens": 84,
+ "cost_usd": 0.00031170000000000004,
+ "seconds": 6.023154973983765
+}

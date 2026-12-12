@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"He never failed to reach it. He arrived at Fort Le Boeuf on December 12, 1753, so the question's premise is off.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1071,
+ "output_tokens": 494,
+ "cost_usd": 0.0003541,
+ "seconds": 5.984950065612793
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The COVID-19 pandemic, 2020\u20132023\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1039,
+ "output_tokens": 105,
+ "cost_usd": 0.003128,
+ "seconds": 5.60003399848938
+}

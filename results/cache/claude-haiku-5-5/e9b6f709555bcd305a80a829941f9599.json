@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the union government\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2501,
+ "output_tokens": 96,
+ "cost_usd": 0.00029810000000000004,
+ "seconds": 7.389368057250977
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Religious instruction (religious studies, such as scripture and theology)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1076,
+ "output_tokens": 121,
+ "cost_usd": 0.0001681,
+ "seconds": 2.635645866394043
+}

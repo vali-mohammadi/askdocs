@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Schools governed by public bodies \u2014 i.e., privately governed schools plus publicly governed (state-funded) schools that are independent, such as those run by trusts/NGOs; more precisely: independent schools include private schools and 'public' schools\"}\n\nCorrection \u2014 final answer:\n\n{\"status\": \"answered\", \"answer\": \"Public schools (i.e., those with their own governing bodies, like former Model C schools)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1052,
+ "output_tokens": 144,
+ "cost_usd": 0.0035440000000000003,
+ "seconds": 6.57026481628418
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the Great Fire of 1901\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2388,
+ "output_tokens": 33,
+ "cost_usd": 0.0002553,
+ "seconds": 2.3324501514434814
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Michael Heckenberger and colleagues of the University of Florida\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2699,
+ "output_tokens": 206,
+ "cost_usd": 0.0003729,
+ "seconds": 3.6099722385406494
+}

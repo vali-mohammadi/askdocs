@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Its compensation (wage or income share), per marginal productivity theory\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1065,
+ "output_tokens": 205,
+ "cost_usd": 0.00020899999999999998,
+ "seconds": 3.777909994125366
+}

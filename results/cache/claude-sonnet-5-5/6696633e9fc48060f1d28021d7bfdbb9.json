@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Plate motion driven by mantle convection, ridge push and slab pull, with plates sliding past each other\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 284,
+ "cost_usd": 0.004936,
+ "seconds": 7.521229267120361
+}

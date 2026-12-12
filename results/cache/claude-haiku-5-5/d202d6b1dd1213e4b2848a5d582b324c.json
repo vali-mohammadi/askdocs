@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the marginal value added of each economic actor (worker, capitalist/business owner, landlord)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3476,
+ "output_tokens": 52,
+ "cost_usd": 0.0003736,
+ "seconds": 2.583523988723755
+}

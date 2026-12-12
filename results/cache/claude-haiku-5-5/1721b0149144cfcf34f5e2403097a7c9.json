@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"not_in_passages\", \"answer\": \"William Haines (not stated in the passages)\", \"passage\": null}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2430,
+ "output_tokens": 408,
+ "cost_usd": 0.000447,
+ "seconds": 5.199815034866333
+}

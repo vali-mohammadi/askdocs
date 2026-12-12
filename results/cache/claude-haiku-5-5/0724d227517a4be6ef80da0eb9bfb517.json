@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"William Nicholson\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 381,
+ "cost_usd": 0.0002972,
+ "seconds": 6.297388792037964
+}

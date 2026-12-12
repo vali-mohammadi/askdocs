@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"halving poverty (the same reduction, which takes nearly 60 years)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2640,
+ "output_tokens": 273,
+ "cost_usd": 0.00040050000000000003,
+ "seconds": 6.66090989112854
+}

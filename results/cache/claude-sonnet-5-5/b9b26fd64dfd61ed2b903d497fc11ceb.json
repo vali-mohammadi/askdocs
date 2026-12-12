@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Financial problems: it was denied a licence and administratively relegated, assuming Polonia Warsaw is meant\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1055,
+ "output_tokens": 434,
+ "cost_usd": 0.00645,
+ "seconds": 10.90991497039795
+}

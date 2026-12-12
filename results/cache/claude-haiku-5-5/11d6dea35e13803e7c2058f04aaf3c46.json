@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pedro Men\u00e9ndez de Avil\u00e9s\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2792,
+ "output_tokens": 562,
+ "cost_usd": 0.0005602000000000001,
+ "seconds": 6.255717039108276
+}

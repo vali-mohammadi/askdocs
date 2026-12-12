@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Approximately 1,000 (killed or injured)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2444,
+ "output_tokens": 312,
+ "cost_usd": 0.00040040000000000003,
+ "seconds": 3.4843831062316895
+}

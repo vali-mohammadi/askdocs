@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a wide variety of industries, including FMCG manufacturing, metal processing, steel and electronic manufacturing and food processing\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2710,
+ "output_tokens": 222,
+ "cost_usd": 0.000382,
+ "seconds": 4.823129177093506
+}

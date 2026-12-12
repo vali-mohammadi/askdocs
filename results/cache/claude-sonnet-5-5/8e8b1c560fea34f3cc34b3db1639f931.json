@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"325 mi\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2751,
+ "output_tokens": 27,
+ "cost_usd": 0.005772,
+ "seconds": 4.158679723739624
+}

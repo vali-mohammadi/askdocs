@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"who speaks in chamber debates and the amount of time for which they are allowed to speak\", \"passage\": 3}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2747,
+ "output_tokens": 342,
+ "cost_usd": 0.00044570000000000005,
+ "seconds": 7.320864915847778
+}

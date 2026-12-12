@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mainly stones. They also fired incendiary projectiles and, according to a disputed 14th-century account of the siege of Caffa, plague-infected corpses.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 289,
+ "cost_usd": 0.0002512,
+ "seconds": 3.6629881858825684
+}

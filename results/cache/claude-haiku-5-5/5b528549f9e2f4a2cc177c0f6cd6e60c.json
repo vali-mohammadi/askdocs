@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Paul-Louis Simond\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2994,
+ "output_tokens": 33,
+ "cost_usd": 0.00031590000000000003,
+ "seconds": 4.535734176635742
+}

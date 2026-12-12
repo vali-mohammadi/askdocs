@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Accommodation space (depressions or basins for sediment to fill)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1072,
+ "output_tokens": 287,
+ "cost_usd": 0.00025069999999999997,
+ "seconds": 3.871920108795166
+}

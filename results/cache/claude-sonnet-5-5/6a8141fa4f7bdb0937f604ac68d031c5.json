@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Within about 1\u20133 days (roughly 24\u201372 hours) of symptom onset\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1056,
+ "output_tokens": 44,
+ "cost_usd": 0.002552,
+ "seconds": 4.469405889511108
+}

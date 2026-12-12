@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Two\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1038,
+ "output_tokens": 199,
+ "cost_usd": 0.004066,
+ "seconds": 6.747225046157837
+}

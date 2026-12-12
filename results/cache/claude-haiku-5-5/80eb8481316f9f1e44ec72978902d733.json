@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Lagos and Quiberon Bay\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2351,
+ "output_tokens": 246,
+ "cost_usd": 0.0003581,
+ "seconds": 4.634230613708496
+}

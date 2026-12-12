@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a fault-tolerant, efficient routing method for telecommunication messages\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2226,
+ "output_tokens": 148,
+ "cost_usd": 0.005932,
+ "seconds": 4.4158549308776855
+}

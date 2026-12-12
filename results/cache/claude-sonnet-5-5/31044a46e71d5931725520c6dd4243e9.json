@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"That a man was living with her, i.e. she had a partner\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1054,
+ "output_tokens": 226,
+ "cost_usd": 0.004368,
+ "seconds": 7.386988162994385
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mainstream development economists, as a historical pattern rather than a fixed law. Piketty and other critics reject it as a general law.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 351,
+ "cost_usd": 0.00028280000000000004,
+ "seconds": 4.923084020614624
+}

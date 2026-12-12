@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Jacob Van Braam (as interpreter), Christopher Gist (a company surveyor), and a few Mingo led by Tanaghrisson\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2423,
+ "output_tokens": 254,
+ "cost_usd": 0.0003693,
+ "seconds": 7.93579888343811
+}

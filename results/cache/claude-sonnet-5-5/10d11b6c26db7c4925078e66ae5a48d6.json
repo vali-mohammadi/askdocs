@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Larry Roberts (and the ARPANET team)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 647,
+ "cost_usd": 0.008566,
+ "seconds": 11.125197172164917
+}

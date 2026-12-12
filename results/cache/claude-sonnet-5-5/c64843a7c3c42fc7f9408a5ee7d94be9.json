@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The actor's compensation (income/wage or payment), per marginal productivity theory of distribution\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 46,
+ "cost_usd": 0.002556,
+ "seconds": 6.118162155151367
+}

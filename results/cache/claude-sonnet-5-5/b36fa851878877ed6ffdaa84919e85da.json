@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Observations on the Geology of the United States explanatory of a Geological Map\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2371,
+ "output_tokens": 46,
+ "cost_usd": 0.005202,
+ "seconds": 4.262548923492432
+}

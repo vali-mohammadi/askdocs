@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Scotland Act 1998\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1063,
+ "output_tokens": 497,
+ "cost_usd": 0.007096,
+ "seconds": 10.388797760009766
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No specific part is required nationally. Uniform rules are set by each state and school, and some public schools have no compulsory uniform.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1074,
+ "output_tokens": 341,
+ "cost_usd": 0.0002779,
+ "seconds": 4.531338930130005
+}

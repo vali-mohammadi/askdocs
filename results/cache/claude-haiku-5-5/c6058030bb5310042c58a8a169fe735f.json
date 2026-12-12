@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"FMCG manufacturing, metal processing, steel and electronic manufacturing and food processing\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2590,
+ "output_tokens": 53,
+ "cost_usd": 0.0002855,
+ "seconds": 3.2077670097351074
+}

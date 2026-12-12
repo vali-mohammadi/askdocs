@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"fossil sequences in which there was datable material\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2292,
+ "output_tokens": 320,
+ "cost_usd": 0.007784000000000001,
+ "seconds": 5.507827043533325
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Roughly $65,000\u2013$80,000 per year for boarding tuition at top New England prep schools (e.g., Phillips Exeter, Phillips Andover, Choate, Deerfield). Figures vary by school and year; check current listings.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 442,
+ "cost_usd": 0.0003279,
+ "seconds": 4.37716817855835
+}

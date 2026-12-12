@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"National School system\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2316,
+ "output_tokens": 106,
+ "cost_usd": 0.005692,
+ "seconds": 4.317329168319702
+}

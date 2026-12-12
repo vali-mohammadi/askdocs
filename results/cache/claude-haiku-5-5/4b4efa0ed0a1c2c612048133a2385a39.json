@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"to help the packet find its way to its destination\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2305,
+ "output_tokens": 313,
+ "cost_usd": 0.00038700000000000003,
+ "seconds": 4.801300048828125
+}

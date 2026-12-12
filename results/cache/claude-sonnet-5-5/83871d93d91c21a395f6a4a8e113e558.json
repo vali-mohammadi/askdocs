@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Motorists faced long lines at gas stations\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2427,
+ "output_tokens": 294,
+ "cost_usd": 0.007794,
+ "seconds": 5.286039113998413
+}

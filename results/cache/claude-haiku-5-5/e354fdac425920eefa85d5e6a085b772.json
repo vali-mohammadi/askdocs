@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Porifera (sponges) have no true neurons or nervous system, so the question's premise is mistaken. Some researchers describe neuron-like or synapse-gene-expressing cells in sponge larvae, but this is debated.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1077,
+ "output_tokens": 610,
+ "cost_usd": 0.0004127,
+ "seconds": 8.2688889503479
+}

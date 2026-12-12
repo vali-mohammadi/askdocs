@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"inequality in society\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2441,
+ "output_tokens": 28,
+ "cost_usd": 0.005162,
+ "seconds": 3.9557690620422363
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"much higher school fees\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2385,
+ "output_tokens": 100,
+ "cost_usd": 0.0002885,
+ "seconds": 4.363536834716797
+}

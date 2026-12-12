@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"National School system\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2535,
+ "output_tokens": 146,
+ "cost_usd": 0.00032649999999999997,
+ "seconds": 2.9609858989715576
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a man's presence in the household\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2438,
+ "output_tokens": 152,
+ "cost_usd": 0.0003198,
+ "seconds": 4.296663999557495
+}

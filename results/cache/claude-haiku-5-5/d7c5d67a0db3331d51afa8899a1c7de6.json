@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Chamber debates and committee meetings are open to the public.\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2742,
+ "output_tokens": 41,
+ "cost_usd": 0.0002947,
+ "seconds": 6.267343997955322
+}

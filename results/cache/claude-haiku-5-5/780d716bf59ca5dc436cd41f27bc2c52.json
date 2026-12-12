@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Osiedla (housing estates), which make up the districts (dzielnice)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 282,
+ "cost_usd": 0.0002477,
+ "seconds": 7.143034934997559
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"multilateral negotiations with the combatants\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2369,
+ "output_tokens": 36,
+ "cost_usd": 0.005098,
+ "seconds": 5.275007009506226
+}

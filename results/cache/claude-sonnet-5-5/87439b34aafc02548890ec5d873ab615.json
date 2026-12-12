@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"first oil shock\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2307,
+ "output_tokens": 28,
+ "cost_usd": 0.004894,
+ "seconds": 4.244142055511475
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 10% (commonly cited estimate)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1053,
+ "output_tokens": 115,
+ "cost_usd": 0.0032559999999999998,
+ "seconds": 3.186591863632202
+}

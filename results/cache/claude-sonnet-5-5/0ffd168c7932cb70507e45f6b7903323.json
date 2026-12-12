@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Pleurobrachia, Beroe and Mnemiopsis\", \"passage\": 2}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2938,
+ "output_tokens": 45,
+ "cost_usd": 0.006326,
+ "seconds": 4.356661081314087
+}

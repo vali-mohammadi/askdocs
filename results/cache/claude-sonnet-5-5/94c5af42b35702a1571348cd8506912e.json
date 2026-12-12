@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"It supplants it\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2960,
+ "output_tokens": 28,
+ "cost_usd": 0.0062,
+ "seconds": 6.3699951171875
+}

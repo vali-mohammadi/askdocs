@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Economic instability (such as financial crises and recessions)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 104,
+ "cost_usd": 0.0001587,
+ "seconds": 2.677231788635254
+}

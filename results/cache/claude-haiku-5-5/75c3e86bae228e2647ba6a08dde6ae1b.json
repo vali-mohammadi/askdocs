@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Daewoo\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2282,
+ "output_tokens": 28,
+ "cost_usd": 0.0002422,
+ "seconds": 2.3651950359344482
+}

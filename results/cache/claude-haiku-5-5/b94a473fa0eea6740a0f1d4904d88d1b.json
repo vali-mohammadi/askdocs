@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"$5.11 a barrel\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2526,
+ "output_tokens": 120,
+ "cost_usd": 0.0003126,
+ "seconds": 7.533059120178223
+}

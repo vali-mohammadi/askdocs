@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"at the end of the 1981 model year\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2588,
+ "output_tokens": 171,
+ "cost_usd": 0.0003443,
+ "seconds": 3.1650147438049316
+}

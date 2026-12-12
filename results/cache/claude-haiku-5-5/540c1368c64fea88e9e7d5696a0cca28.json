@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Germany\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2418,
+ "output_tokens": 269,
+ "cost_usd": 0.0003763,
+ "seconds": 8.425586938858032
+}

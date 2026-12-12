@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"1596 (court moved from Krak\u00f3w; commonly dated 1596, with Warsaw becoming capital c. 1596\u20131611)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1052,
+ "output_tokens": 59,
+ "cost_usd": 0.002694,
+ "seconds": 5.498608112335205
+}

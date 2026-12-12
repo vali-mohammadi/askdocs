@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Forest territories: the Amazon rainforest, including Indigenous lands\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1074,
+ "output_tokens": 168,
+ "cost_usd": 0.0001914,
+ "seconds": 3.3891172409057617
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Sea gooseberry\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1050,
+ "output_tokens": 25,
+ "cost_usd": 0.0023499999999999997,
+ "seconds": 7.351781845092773
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"heat only one room in their houses\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2470,
+ "output_tokens": 229,
+ "cost_usd": 0.0003615,
+ "seconds": 4.583284139633179
+}

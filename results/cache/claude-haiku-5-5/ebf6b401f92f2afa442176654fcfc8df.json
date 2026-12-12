@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"dispatched six regiments to New France under the command of Baron Dieskau\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2274,
+ "output_tokens": 189,
+ "cost_usd": 0.0003219,
+ "seconds": 4.089648962020874
+}

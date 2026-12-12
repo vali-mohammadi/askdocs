@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"An organ of balance and orientation found in many invertebrates, such as jellyfish, comb jellies, and some crustaceans and molluscs. It is a fluid-filled sac lined with sensory hairs and containing a statolith (a small mineral particle) that shifts with gravity to signal the animal's orientation.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1057,
+ "output_tokens": 117,
+ "cost_usd": 0.0001642,
+ "seconds": 2.8722617626190186
+}

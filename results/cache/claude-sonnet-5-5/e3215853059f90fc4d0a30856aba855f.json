@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 10-11 million people (Brazilian Legal Amazon, c. 1980); roughly 17 million by 1991\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1046,
+ "output_tokens": 272,
+ "cost_usd": 0.004812,
+ "seconds": 6.885508060455322
+}

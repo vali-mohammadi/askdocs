@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Late 19th century (roughly the 1870s to 1900)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1079,
+ "output_tokens": 234,
+ "cost_usd": 0.00022490000000000002,
+ "seconds": 4.751475811004639
+}

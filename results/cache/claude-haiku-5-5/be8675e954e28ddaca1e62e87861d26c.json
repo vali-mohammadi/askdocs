@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"voters approved the plan\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2354,
+ "output_tokens": 115,
+ "cost_usd": 0.0002929,
+ "seconds": 5.0099451541900635
+}

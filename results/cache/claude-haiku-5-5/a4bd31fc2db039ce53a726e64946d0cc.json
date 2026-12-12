@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Approved. Australia's 1967 referendum passed with about 90.8% Yes (the best-known 1967 referendum; if you meant another country's, please say which).\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 372,
+ "cost_usd": 0.0002929,
+ "seconds": 4.021106958389282
+}

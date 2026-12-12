@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"3 December 1854 (the Eureka Stockade, during the Eureka Rebellion over miners' licence fees)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1070,
+ "output_tokens": 144,
+ "cost_usd": 0.00017900000000000001,
+ "seconds": 2.8142359256744385
+}

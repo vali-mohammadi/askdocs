@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"basic design typical of Eastern bloc countries\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2455,
+ "output_tokens": 38,
+ "cost_usd": 0.00529,
+ "seconds": 4.280357122421265
+}

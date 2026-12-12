@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"17th century\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2709,
+ "output_tokens": 73,
+ "cost_usd": 0.00030740000000000005,
+ "seconds": 2.735337972640991
+}

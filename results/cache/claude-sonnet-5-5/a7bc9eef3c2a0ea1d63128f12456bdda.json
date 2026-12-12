@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Open Door Policy\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 25,
+ "cost_usd": 0.002346,
+ "seconds": 5.4330809116363525
+}

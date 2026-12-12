@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Regional Victoria, e.g. Geelong, Ballarat, Bendigo, Phillip Island, the Great Ocean Road, the Yarra Valley and the Mornington Peninsula\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1053,
+ "output_tokens": 264,
+ "cost_usd": 0.004746,
+ "seconds": 9.260048866271973
+}

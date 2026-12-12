@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Plague-infected corpses (e.g., at Caffa), along with stones, and exploding gunpowder bombs\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1044,
+ "output_tokens": 54,
+ "cost_usd": 0.002628,
+ "seconds": 7.820352077484131
+}

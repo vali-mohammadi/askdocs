@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Very fast\u2014some species grow up to ~10\u201330% of body length/weight per day (e.g., up to ~0.5\u20131 mm/day, with daily weight gains of 10%+ in some larvae)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1040,
+ "output_tokens": 81,
+ "cost_usd": 0.0028899999999999998,
+ "seconds": 7.566357851028442
+}

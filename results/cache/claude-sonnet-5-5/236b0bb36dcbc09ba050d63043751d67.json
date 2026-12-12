@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Eureka Stockade, 3 December 1854 (Eureka Rebellion over mining licence fees, 1854)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1047,
+ "output_tokens": 56,
+ "cost_usd": 0.002654,
+ "seconds": 7.057577133178711
+}

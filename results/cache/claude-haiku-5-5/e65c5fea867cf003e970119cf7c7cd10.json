@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Mainly by state and local taxes, chiefly local property taxes, plus a smaller share of federal funds.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1053,
+ "output_tokens": 127,
+ "cost_usd": 0.00016879999999999998,
+ "seconds": 4.280306816101074
+}

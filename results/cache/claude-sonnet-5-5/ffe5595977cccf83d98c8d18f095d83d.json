@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"both commanders (James Wolfe and Montcalm)\", \"passage\": 5}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2523,
+ "output_tokens": 168,
+ "cost_usd": 0.006726,
+ "seconds": 3.1221659183502197
+}

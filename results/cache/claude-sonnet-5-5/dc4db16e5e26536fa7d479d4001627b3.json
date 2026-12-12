@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"in the south-east of Australia\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2652,
+ "output_tokens": 32,
+ "cost_usd": 0.005624,
+ "seconds": 2.598259925842285
+}

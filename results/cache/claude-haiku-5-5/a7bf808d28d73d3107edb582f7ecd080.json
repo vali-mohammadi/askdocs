@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"complete addressing information: destination address, source address, and port numbers (and possibly the packet's sequence number)\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2513,
+ "output_tokens": 255,
+ "cost_usd": 0.00037880000000000005,
+ "seconds": 4.64590311050415
+}

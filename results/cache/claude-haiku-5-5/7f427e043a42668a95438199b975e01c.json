@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"at the narrow end (of its egg-shaped body)\", \"passage\": 5}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2495,
+ "output_tokens": 211,
+ "cost_usd": 0.000355,
+ "seconds": 4.752810001373291
+}

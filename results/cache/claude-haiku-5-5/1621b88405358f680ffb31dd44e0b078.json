@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"bite and injure humans\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2677,
+ "output_tokens": 407,
+ "cost_usd": 0.0004712,
+ "seconds": 4.77496600151062
+}

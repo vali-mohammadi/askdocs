@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"in the courtyard adjoining the Assembly Hall\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2626,
+ "output_tokens": 41,
+ "cost_usd": 0.0056619999999999995,
+ "seconds": 4.20275092124939
+}

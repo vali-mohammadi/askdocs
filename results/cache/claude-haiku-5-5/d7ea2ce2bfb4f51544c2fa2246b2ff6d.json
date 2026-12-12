@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Southeastern Australia (in the south-east of the mainland, bordered by New South Wales, South Australia, and the Bass Strait/Tasman Sea to the south)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1059,
+ "output_tokens": 72,
+ "cost_usd": 0.0001419,
+ "seconds": 3.543527841567993
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No such title is recorded. Prussia isn't known by the name 'Phoenix Country,' so the question's premise appears false. Its rise after the defeat at Jena-Auerstedt (1806) is sometimes described as phoenix-like, but that is a metaphor, not a title.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1075,
+ "output_tokens": 490,
+ "cost_usd": 0.0003525,
+ "seconds": 4.777007818222046
+}

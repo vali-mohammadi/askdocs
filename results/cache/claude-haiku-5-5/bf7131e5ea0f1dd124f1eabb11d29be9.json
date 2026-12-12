@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not stated in the passages\", \"passage\": 4}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3113,
+ "output_tokens": 434,
+ "cost_usd": 0.0005283,
+ "seconds": 4.916265964508057
+}

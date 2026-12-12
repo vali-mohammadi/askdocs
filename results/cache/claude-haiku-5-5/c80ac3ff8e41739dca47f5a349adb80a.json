@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The premise is false: lagerst\u00e4tten are geological deposits, not organisms or lineages, so they aren't considered descendants of anything.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1069,
+ "output_tokens": 483,
+ "cost_usd": 0.0003484,
+ "seconds": 8.021044254302979
+}

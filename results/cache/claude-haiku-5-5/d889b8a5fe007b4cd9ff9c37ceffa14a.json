@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the lives of both commanders\", \"passage\": 5}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2422,
+ "output_tokens": 260,
+ "cost_usd": 0.00037220000000000005,
+ "seconds": 3.5756261348724365
+}

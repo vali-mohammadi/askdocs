@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Port of New York and New Jersey\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1043,
+ "output_tokens": 182,
+ "cost_usd": 0.003906,
+ "seconds": 7.738635063171387
+}

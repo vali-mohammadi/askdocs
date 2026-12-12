@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"No single discoverer; developed in the 1960s building on Alfred Wegener's continental drift (1912), with key contributions from Harry Hess, Fred Vine, Drummond Matthews, Tuzo Wilson and others\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1040,
+ "output_tokens": 91,
+ "cost_usd": 0.0029899999999999996,
+ "seconds": 6.271098852157593
+}

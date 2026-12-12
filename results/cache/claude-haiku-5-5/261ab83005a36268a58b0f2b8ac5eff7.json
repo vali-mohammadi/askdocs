@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"2020 (COVID-19 pandemic)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1064,
+ "output_tokens": 287,
+ "cost_usd": 0.0002499,
+ "seconds": 4.095400810241699
+}

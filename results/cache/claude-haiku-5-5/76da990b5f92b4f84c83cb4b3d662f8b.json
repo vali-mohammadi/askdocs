@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Depends on the legislature. In the US House, the Speaker and majority leadership, through the Rules Committee. In the UK House of Commons, the government sets most of the agenda, with the Speaker and Backbench Business Committee allocating some time.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1067,
+ "output_tokens": 532,
+ "cost_usd": 0.0003727,
+ "seconds": 5.42306113243103
+}

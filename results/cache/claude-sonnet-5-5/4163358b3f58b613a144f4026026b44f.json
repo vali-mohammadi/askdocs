@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Fresno Traction Company\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2413,
+ "output_tokens": 32,
+ "cost_usd": 0.005146,
+ "seconds": 7.675276041030884
+}

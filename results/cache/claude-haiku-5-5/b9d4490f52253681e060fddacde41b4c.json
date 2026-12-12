@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"New York City\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1062,
+ "output_tokens": 239,
+ "cost_usd": 0.0002257,
+ "seconds": 3.395400285720825
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Entry is free\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2785,
+ "output_tokens": 28,
+ "cost_usd": 0.00585,
+ "seconds": 3.701076030731201
+}

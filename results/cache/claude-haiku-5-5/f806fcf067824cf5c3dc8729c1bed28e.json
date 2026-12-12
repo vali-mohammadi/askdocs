@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a fault-tolerant, efficient routing method for telecommunication messages\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2240,
+ "output_tokens": 242,
+ "cost_usd": 0.000345,
+ "seconds": 3.259503126144409
+}

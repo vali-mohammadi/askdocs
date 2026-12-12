@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Lothian Chambers (the former Lothian Regional Council headquarters on George IV Bridge, Edinburgh)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 635,
+ "cost_usd": 0.008446,
+ "seconds": 11.295783996582031
+}

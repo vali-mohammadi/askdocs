@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"the amount of time for which they are allowed to speak\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2804,
+ "output_tokens": 181,
+ "cost_usd": 0.007418,
+ "seconds": 3.583008050918579
+}

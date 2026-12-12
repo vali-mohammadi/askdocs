@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"About 3.6% (roughly 28,000 students)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1048,
+ "output_tokens": 319,
+ "cost_usd": 0.005286000000000001,
+ "seconds": 6.907977342605591
+}

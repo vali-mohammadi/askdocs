@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Living labor (labor power) as the source of surplus value\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1056,
+ "output_tokens": 480,
+ "cost_usd": 0.006912000000000001,
+ "seconds": 8.016848087310791
+}

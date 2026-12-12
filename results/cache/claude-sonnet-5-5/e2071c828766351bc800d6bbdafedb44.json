@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The late 19th century (c. 1870s\u20131914), the monopoly-capitalism stage Lenin described in 1916\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1064,
+ "output_tokens": 251,
+ "cost_usd": 0.004638,
+ "seconds": 6.520909786224365
+}

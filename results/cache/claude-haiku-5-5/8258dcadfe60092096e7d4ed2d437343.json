@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not clearly recorded. He was a Confucian scholar-official, though he also wrote about Buddhism and Daoism.\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1063,
+ "output_tokens": 401,
+ "cost_usd": 0.0003068,
+ "seconds": 4.215544700622559
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Secular schools\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1070,
+ "output_tokens": 75,
+ "cost_usd": 0.0001445,
+ "seconds": 2.8698458671569824
+}

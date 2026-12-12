@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Regional towns such as Ballarat, Bendigo, Geelong, Phillip Island, the Yarra Valley, Port Fairy, Daylesford and Mildura\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1073,
+ "output_tokens": 427,
+ "cost_usd": 0.0003208,
+ "seconds": 4.466943979263306
+}

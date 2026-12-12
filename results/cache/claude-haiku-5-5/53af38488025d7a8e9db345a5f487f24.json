@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"from the 1950s\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3064,
+ "output_tokens": 414,
+ "cost_usd": 0.0005134,
+ "seconds": 5.259778022766113
+}

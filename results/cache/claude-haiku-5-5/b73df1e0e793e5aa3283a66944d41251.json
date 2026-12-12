@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Orientalism\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2887,
+ "output_tokens": 208,
+ "cost_usd": 0.00039269999999999995,
+ "seconds": 3.8537919521331787
+}

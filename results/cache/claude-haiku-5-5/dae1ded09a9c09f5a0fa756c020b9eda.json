@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a small island in the Guanabara Bay\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2682,
+ "output_tokens": 360,
+ "cost_usd": 0.00044820000000000005,
+ "seconds": 5.539006948471069
+}

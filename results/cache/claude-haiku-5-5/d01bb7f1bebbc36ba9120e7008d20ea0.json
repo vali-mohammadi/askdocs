@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"even in a state of emergency\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2211,
+ "output_tokens": 393,
+ "cost_usd": 0.0004176,
+ "seconds": 4.984190940856934
+}

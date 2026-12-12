@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"adopted if there are no objections (through a \\\"written procedure\\\" of circulating the proposals)\", \"passage\": 2}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3341,
+ "output_tokens": 719,
+ "cost_usd": 0.0006935999999999999,
+ "seconds": 7.312112808227539
+}

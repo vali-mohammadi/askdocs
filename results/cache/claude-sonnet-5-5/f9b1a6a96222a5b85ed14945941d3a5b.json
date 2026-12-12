@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Oil shock (the 1973 Arab oil embargo)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1042,
+ "output_tokens": 119,
+ "cost_usd": 0.003274,
+ "seconds": 8.89873194694519
+}

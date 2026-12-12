@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Libertarian (free-market, limited-government); often described as center-right or right-leaning on economics\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 106,
+ "cost_usd": 0.00015979999999999998,
+ "seconds": 2.7396159172058105
+}

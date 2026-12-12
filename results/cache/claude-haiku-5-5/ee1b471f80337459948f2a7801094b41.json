@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"indigenous territories\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2504,
+ "output_tokens": 121,
+ "cost_usd": 0.0003109,
+ "seconds": 3.178140878677368
+}

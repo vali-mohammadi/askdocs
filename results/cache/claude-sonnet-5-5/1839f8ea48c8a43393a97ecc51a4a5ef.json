@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The United Kingdom (British Empire)\"}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1057,
+ "output_tokens": 30,
+ "cost_usd": 0.002414,
+ "seconds": 5.088773250579834
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The British Empire (Britain)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2744,
+ "output_tokens": 33,
+ "cost_usd": 0.005818,
+ "seconds": 4.923554182052612
+}

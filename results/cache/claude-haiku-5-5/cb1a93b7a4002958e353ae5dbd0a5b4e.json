@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"an average 182 million tons\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2437,
+ "output_tokens": 81,
+ "cost_usd": 0.0002842,
+ "seconds": 3.103752851486206
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"A Private Bill Committee\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2814,
+ "output_tokens": 32,
+ "cost_usd": 0.005948,
+ "seconds": 5.5626208782196045
+}

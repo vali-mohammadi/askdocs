@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"burial of lead plates\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2659,
+ "output_tokens": 337,
+ "cost_usd": 0.00043440000000000004,
+ "seconds": 4.3948071002960205
+}

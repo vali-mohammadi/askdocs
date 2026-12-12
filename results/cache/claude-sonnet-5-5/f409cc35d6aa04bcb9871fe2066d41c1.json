@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"halving poverty (nearly 60 years)\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2371,
+ "output_tokens": 37,
+ "cost_usd": 0.005111999999999999,
+ "seconds": 4.3682849407196045
+}

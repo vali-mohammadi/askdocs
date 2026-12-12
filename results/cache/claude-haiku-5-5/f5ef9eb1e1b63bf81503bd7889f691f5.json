@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"The Soviet Red Army, in the Battle of Warsaw (1920)\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1068,
+ "output_tokens": 167,
+ "cost_usd": 0.0001903,
+ "seconds": 3.7524328231811523
+}

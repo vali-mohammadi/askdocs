@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Until 15 February 1763, when the Treaty of Hubertusburg ended the European fighting\"}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1071,
+ "output_tokens": 330,
+ "cost_usd": 0.0002721,
+ "seconds": 6.66256308555603
+}

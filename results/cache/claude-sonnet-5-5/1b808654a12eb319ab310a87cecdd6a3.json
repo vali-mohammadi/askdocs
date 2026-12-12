@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Francisco de Orellana\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2805,
+ "output_tokens": 32,
+ "cost_usd": 0.00593,
+ "seconds": 7.728868246078491
+}

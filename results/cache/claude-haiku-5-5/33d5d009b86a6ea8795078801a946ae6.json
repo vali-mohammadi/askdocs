@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Governor Vaudreuil\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2210,
+ "output_tokens": 147,
+ "cost_usd": 0.00029450000000000006,
+ "seconds": 3.2347562313079834
+}

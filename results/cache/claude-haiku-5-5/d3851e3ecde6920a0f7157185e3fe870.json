@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Not specified; the closest figure is 40% for the richest 1%\", \"passage\": 1}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2697,
+ "output_tokens": 501,
+ "cost_usd": 0.0005202000000000001,
+ "seconds": 5.787403106689453
+}

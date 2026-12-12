@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"Carried by Oriental rat fleas living on black rats that were regular passengers on merchant ships\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2255,
+ "output_tokens": 187,
+ "cost_usd": 0.00638,
+ "seconds": 5.7380101680755615
+}

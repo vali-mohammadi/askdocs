@@ -1,0 +1,8 @@
+{
+ "text": "{\"status\": \"answered\", \"answer\": \"a First Minister\", \"passage\": 1}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2517,
+ "output_tokens": 137,
+ "cost_usd": 0.006404,
+ "seconds": 5.8630430698394775
+}
