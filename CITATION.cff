@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "askdocs"
+abstract: "A support assistant that answers from a folder of documents, cites the passage, and refuses when the documents do not answer, with an evaluation on 300 SQuAD 2.0 questions."
+type: software
+authors:
+  - family-names: Mohammadi
+    given-names: Vali Ollah
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/vali-mohammadi/askdocs"
+keywords:
+  - retrieval-augmented-generation
+  - question-answering
+  - squad
+  - llm-evaluation
+  - hallucination
+  - abstention
